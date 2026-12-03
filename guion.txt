@@ -1,65 +1,73 @@
-Buenos días, es miércoles dos de diciembre. Hoy el programa empieza con una despedida. Warren Buffett ha muerto a los noventa y seis años, y con él se va una forma de entender la inversión.
+Buenos días, es jueves tres de diciembre. Hoy es un día grande para Nvidia. Jensen Huang declara en público ante el Senado, y llega en peor posición que hace dos días.
 
-Te cuento quién fue, por qué importa a los mercados y qué ha dicho el mercado al conocer la noticia. Después hablamos de tipos de interés, porque Estados Unidos y Europa van por caminos distintos y eso se nota en el dólar. Repasamos el interrogatorio a Jensen Huang en el Congreso. Y en casa, la sorpresa de Grifols.
+Te cuento por qué. Después vamos a una historia menos ruidosa pero muy reveladora: cómo el mercado de deuda está separando a los ganadores y perdedores de la inteligencia artificial. Pasamos por el dólar, que sigue apretando al euro y al yen. Y en casa, Inditex vuelve a sacar músculo.
 
-Empecemos por Omaha. Berkshire Hathaway confirmó el martes que Warren Buffett murió en paz, a los noventa y seis años. Ya no dirigía la empresa. Dejó el cargo de consejero delegado a finales del año pasado, en manos de Greg Abel. Y en septiembre cedió la presidencia a su hijo mayor, Howard.
+Empecemos por Washington. Ayer te contaba que Huang había pasado casi doce horas respondiendo a puerta cerrada en la Cámara de Representantes. El fondo es su relación con una mujer a la que Estados Unidos acusa de espiar para China. Pekín lo niega.
 
-Para entender su figura hay que volver a mil novecientos sesenta y cinco. Ese año tomó el control de una textil de Nueva Inglaterra que iba mal. Usó la caja de aquel negocio para comprar acciones y empresas. Seis décadas después, Berkshire es un conglomerado valorado en más de un billón de dólares.
+Pues el miércoles le tocó al jefe jurídico de Nvidia, Tim Teter. Y aquí está lo interesante. Los congresistas elogiaron a Teter porque respondió con más franqueza que su jefe. Pero eso, en vez de ayudar a Huang, le ha dejado peor.
 
-Dentro hay de todo: la aseguradora Geico, el ferrocarril BNSF, empresas de energía, Dairy Queen. Y participaciones enormes en Coca-Cola, American Express o Apple. La pieza clave fue el seguro. Como explica Associated Press, las primas que cobraba le daban dinero para invertir hasta que tocaba pagar siniestros.
+Según recoge Reuters, el republicano Brian Mast dijo que Teter conocía todas las respuestas. Y añadió que sus explicaciones contradecían las de Huang en varios puntos. Un ejemplo muy gráfico: Huang dijo que viajaba a China con su propio portátil y su propio teléfono. Teter, en cambio, usaba dispositivos prestados.
 
-Su método era casi aburrido, y él lo contaba gratis. Estudiar mucho, buscar buenos negocios a precio razonable, comprarlos y quedárselos. Y no tocar lo que no entendía. Por eso se quedó fuera de la burbuja tecnológica de los noventa. Le criticaron mucho, hasta que la burbuja estalló.
+El demócrata Gregory Meeks fue más allá. Según él, Huang señaló a Teter como responsable del cumplimiento de las restricciones a la exportación. Y Teter respondió que en realidad no era él. La conclusión de Meeks es que en Nvidia no había nadie realmente al mando de ese control.
 
-Pero hay otra faceta que destaca hoy Breakingviews, la columna de opinión de Reuters. Para ellos, su gran legado en finanzas fue el de inversor de último recurso. Cuando llegaba una crisis, su desconfianza hacia la banca de inversión daba paso al apoyo.
+Hay un matiz importante para no exagerar. El fiscal general, Todd Blanche, dijo en Fox News que Nvidia está colaborando y que no es objetivo de ninguna investigación. Es decir, la empresa sigue siendo testigo, no investigada.
 
-El ejemplo más claro es dos mil ocho. Con el crédito congelado, Buffett prestó miles de millones a Goldman Sachs y a General Electric, a tipos muy altos. Era un salvavidas, pero también un sello de confianza. David Solomon, el jefe de Goldman, lo ha recordado así en su homenaje.
+¿Y el mercado? Ayer te decía que había decidido separar el escándalo del negocio. Esa separación ya no aguanta tan bien. Nvidia cayó en torno a un tres por ciento el miércoles y siguió bajando después del cierre. Fue el valor que más lastró a Wall Street.
 
-Y hay una apuesta menos conocida que ha tenido un efecto enorme. En dos mil veinte compró participaciones en las grandes casas comerciales japonesas. Según Reuters, muchos le atribuyen haber despertado una bolsa japonesa que llevaba décadas dormida.
+Jed Ellerbroek, gestor de Argent Capital, lo resume muy bien en declaraciones a Reuters. Los inversores le habían dado a Huang un pase, pero los legisladores y los reguladores no. Y el mercado no sabe cómo poner precio al enfado del Congreso.
 
-Ahora bien, ¿qué ha hecho el mercado con la noticia? Prácticamente nada. Lo explica Rae Wee en el Morning Bid de Reuters: el relevo estaba hecho y ordenado desde hace meses. Brian Jacobsen, de Annex Wealth Management, lo resume con una frase redonda. Incluso los oráculos son mortales, pero para Berkshire como negocio hoy cambia muy poco.
+Mi lectura es que el riesgo real no es judicial, sino regulatorio. Lo que hay que vigilar es si este caso acelera las leyes para endurecer la venta de chips a China. Eso afectaría a las ventas de Nvidia, y por extensión a toda la cadena de la inteligencia artificial.
 
-La gran incógnita es otra. Associated Press recuerda que Abel tiene fama de gran gestor, pero aún tiene que demostrar si es igual de bueno eligiendo inversiones. Y Ajit Jain, que lleva el negocio de seguros, ya tiene setenta y cinco años.
+Y esto enlaza directamente con la segunda historia. Porque las dudas sobre la inteligencia artificial no solo se ven en la bolsa. También en la deuda, y ahí la lectura es todavía más fina.
 
-Mi lectura es que la noticia llega en un momento con mucha simbología. El mercado lleva semanas discutiendo si la inteligencia artificial es una burbuja. Y se va el inversor que se hizo famoso precisamente por no subirse a las modas que no entendía. Para alguien que trabaja en finanzas corporativas, su lección sigue vigente: caja, paciencia y negocios que se entienden.
+Reuters publica un análisis con datos de LSEG que merece la pena contarte con calma. Para entenderlo hay que recordar cómo se ha financiado el boom. Al principio, las grandes tecnológicas pagaban los centros de datos con su propia caja. Pero la factura ha crecido tanto que cada vez más se paga con deuda.
 
-Cambiamos de tercio, y pasamos a los tipos de interés. Aquí hay una historia de dos orillas que conviene seguir de cerca. En Estados Unidos, los datos del martes salieron fuertes. Las ofertas de empleo subieron en octubre a su nivel más alto en casi dos años y medio.
+El volumen es enorme. La deuda emitida este año ligada a la inteligencia artificial supera los quinientos mil millones de dólares. Y ya no son solo bonos de Microsoft o Amazon. Hay bonos de proyectos concretos, crédito privado y titulizaciones respaldadas por alquileres de centros de datos.
 
-Y la actividad manufacturera se mantuvo cerca de máximos de cuatro años, según la encuesta del sector. Con eso, el mercado da casi por hecha una subida de tipos de la Reserva Federal la semana que viene. El dólar se mantiene cerca de máximos de veintiún meses.
+Desde octubre, esa deuda se ha vendido a la vez que las acciones. Pero no por igual. Y esa es la clave. Los inversores están distinguiendo entre quien se financia con beneficios que ya existen y quien depende de ingresos futuros.
 
-En Europa el cuadro es distinto. La inflación de la zona euro bajó en noviembre al tres coma siete por ciento, menos de lo esperado. Para entenderlo hay que recordar que este año los precios se dispararon por la guerra con Irán. Y la reciente caída del petróleo ha dado un respiro.
+Lo ves muy claro en los diferenciales, es decir, el extra que pide el inversor respecto a un activo seguro. En los bonos de proyectos de centros de datos, ese extra ha subido mucho en tres meses. En las grandes tecnológicas, apenas se ha movido.
 
-Aun así, Reuters cree que el Banco Central Europeo subirá tipos el diecisiete de diciembre, por tercera vez este año. Lo que cambia es lo que venga después. Michael Field, de Morningstar, dice que el dato quita presión al banco central, porque no estamos ante una inflación desbocada.
+Hay dos casos que destacan. El primero es Oracle. Es una de las grandes, pero su deuda es muy alta en relación con la caja que genera. Y el mercado la está tratando mucho peor que a Alphabet, Amazon, Meta o Microsoft.
 
-Pero no todo el mundo lo ve igual. Vincent Stamer, de Commerzbank, cree que el banco tendrá que revisar al alza otra vez su previsión de inflación subyacente. Y eso, para él, justifica más subidas. El mercado descuenta una o dos más después de diciembre.
+El segundo es CoreWeave, una de las llamadas nubes especializadas en inteligencia artificial. Sus bonos sin garantía ya rinden en torno a un diecisiete y medio por ciento. Es territorio de deuda de alto riesgo. La propia empresa ha dicho que no emitirá más deuda de ese tipo a estos precios hasta dos mil veintisiete.
 
-Aquí hay además un ángulo español. Christine Lagarde presidirá su última reunión en febrero, y le sustituirá Pablo Hernández de Cos. Su primera reunión será en marzo, con nuevas previsiones. Reuters cree que el cambio de liderazgo puede influir en el enfoque, aunque no en la dirección general.
+Craig Nicol, de Sona Asset Management, explica que el mayor apalancamiento está en la capa de infraestructura. Por eso es ahí donde se concentra el castigo. Y John Han, de la gestora F M Investments, plantea la pregunta que se hacen muchos gestores. ¿Compensa un pequeño extra de rentabilidad por asumir riesgo de construcción, poca liquidez y estructuras complejas?
 
-Y esto enlaza con el dólar, que es la pieza que más te afecta si tu empresa compra o vende fuera. Reuters publica hoy un análisis muy interesante con una idea central. La inteligencia artificial es a la vez amiga y enemiga del dólar.
+Hay además un ejemplo muy concreto de ese riesgo. La semana pasada, la agencia S and P rebajó la nota de los bonos de un centro de datos en Chicago. ¿El motivo? Retrasos en la conexión eléctrica que empujan su apertura hasta dos mil veintiocho.
 
-Amiga, porque el boom de inversión atrae capital extranjero a las bolsas estadounidenses. Según Deutsche Bank, esas entradas ya son la principal fuente de financiación del déficit de Estados Unidos. Brad Setser, del Council on Foreign Relations, añade que el boom sostiene tipos más altos y, con ellos, un dólar fuerte.
+Para alguien de finanzas corporativas, esta historia tiene una lección muy práctica. El mercado de crédito está mirando lo de siempre: caja, plazos de ejecución y calidad del inquilino. Mi lectura es que esto es más sano que una venta indiscriminada. No es el pinchazo de la burbuja, sino el mercado poniendo precio al riesgo de cada eslabón.
 
-Enemiga, porque todo depende de que esa historia siga funcionando. Aneeka Gupta, de WisdomTree, teme que la Reserva Federal suba tipos justo cuando la economía se enfríe. Derek Halpenny, de MUFG, duda de que la fortaleza del dólar sea sostenible con tanta volatilidad. Y Stephen Jen, de Eurizon, avisa de que si la inteligencia artificial falla de verdad, el dólar caería con las bolsas.
+Cambiamos de tercio, y vamos con el dólar, que sigue en modo apisonadora. Ayer te contaba que estaba cerca de máximos de veintiún meses. Esta madrugada ha ido a más. Frente al euro está en su nivel más fuerte desde abril del año pasado, y la libra ha perdido la barrera de un dólar con treinta.
 
-Lo que yo vigilaría es esa diferencia de ritmo entre los dos bancos centrales. Mientras la Reserva Federal apriete más que el Banco Central Europeo, el euro débil encarece todo lo que pagas en dólares. Si tienes compras en esa divisa en los próximos meses, es buen momento para revisar coberturas.
+El motivo es el mismo que ayer: el mercado da por hecha una subida de tipos de la Reserva Federal la semana que viene. Ni siquiera el dato de empleo privado de ADP, algo más flojo de lo esperado, ha cambiado esa idea. Nick Twidale, de ATFX Global, lo describe como tráfico en una sola dirección.
 
-Y vamos con la tercera historia, que ya conoces de días anteriores. Jensen Huang pasó el martes casi doce horas respondiendo a puerta cerrada ante dos comités de la Cámara de Representantes. El fondo del asunto es su relación con una mujer que Estados Unidos acusa de espiar para China, algo que Pekín niega.
+Pero la novedad está en Japón. El yen ha vuelto a la zona de ciento sesenta por dólar. Y esta tarde la ministra de Finanzas japonesa, Satsuki Katayama, hablará con el secretario del Tesoro estadounidense, Scott Bessent. El mercado lo lee como una posible antesala de una intervención para frenar la caída del yen.
 
-Huang dijo antes de entrar que no creía haber compartido información sensible ni que ella fuera espía. Pero los legisladores salieron muy críticos. John Moolenaar, presidente del comité sobre China, afirmó que su credibilidad en seguridad nacional ha quedado seriamente dañada.
+Hay un precedente reciente. En julio, Japón intervino cuando el dólar se acercaba a ciento sesenta y cuatro yenes, y lo hizo coordinado con Estados Unidos. Jamie McGeever, columnista de Reuters, recuerda que funcionó un tiempo, pero no mucho. Y se pregunta si Washington tiene hoy el mismo apetito por ayudar.
 
-Según los congresistas, Huang alegó desconocimiento en asuntos clave. Entre ellos, si sabía que una empresa de esa mujer en Singapur se usaba para desviar chips avanzados a China. Y esta madrugada se ha sabido, por una fuente citada por Reuters, que el Departamento de Justicia ha enviado citaciones a Nvidia. Ojo al matiz: la trata como testigo, no como investigada.
+¿Hasta cuándo dura la fuerza del dólar? Aquí los analistas de TD Securities ponen el contrapunto. Creen que el dólar tocará techo en el primer trimestre del año que viene. Y avisan de que si el ajuste de la inteligencia artificial se convierte en un frenazo de la economía estadounidense, el dólar podría girarse.
 
-¿Y por qué importa al mercado? Porque varios legisladores de ambos partidos quieren endurecer las ventas de chips a China. Lo harían por la vía de la ley anual de defensa. Eso supondría más costes de cumplimiento y menos margen para que futuros gobiernos relajen las restricciones.
+Lo que yo vigilaría, si tu empresa paga en dólares, es que el euro débil ya no es algo puntual. Lleva semanas así. Y si el viernes el dato oficial de empleo sale fuerte, la presión puede ir a más.
 
-Lo curioso es que Wall Street subió con fuerza el martes. El índice de semiconductores se disparó y Nvidia recuperó terreno. La directora financiera de la compañía, Colette Kress, aseguró que sus planes de crecimiento siguen intactos. Y BlackRock elevó su recomendación sobre la bolsa estadounidense, al ver en la caída de noviembre una oportunidad de compra.
+Y ahora sí, vamos a casa, con la historia empresarial del día en España. Inditex presentó sus resultados de los nueve primeros meses y volvió a hacer récord. El beneficio roza los cinco mil millones de euros. Y lo más importante: las ventas se aceleraron en el tercer trimestre.
 
-Pero en Asia el ánimo se torció de madrugada, en parte por el escepticismo del Congreso, según Reuters. Mi lectura es que el mercado ha decidido separar el escándalo del negocio. El jueves, con la comparecencia pública ante el Senado, veremos si esa separación aguanta.
+Pero lo que de verdad miraba el mercado era noviembre. Entre el uno y el veintiocho del mes, las ventas crecieron un ocho por ciento a tipo de cambio constante. Reuters lo interpreta como una buena campaña de Black Friday.
 
-Vamos con un repaso rápido a España. El Ibex empezó diciembre con una subida moderada. Ayer te contaba que el petróleo había vivido un noviembre muy malo. Pues el martes rebotó con fuerza por las tensiones en Oriente Próximo, y el Brent de febrero volvió a rondar los noventa y cinco dólares.
+¿Por qué tiene mérito? Porque el contexto no ayudaba. Un otoño muy caluroso en Europa frenó la venta de abrigos. Y la guerra en Oriente Próximo ha encarecido mucho el transporte. Aun así, Inditex creció con fuerza, mientras su rival sueca H y M apenas avanzó en su último trimestre.
 
-La noticia empresarial catalana es Grifols. Su consejo acordó por unanimidad no renovar al consejero delegado, Nacho Abia, cuando venza su contrato a finales de marzo. Abia llegó en abril de dos mil veinticuatro, en plena crisis por el ataque del fondo bajista Gotham City. Aún no hay sucesor.
+Los analistas lo han recibido bien, con matices. En JPMorgan califican el resultado de impresionante, porque algunos mercados clave, incluida España, se frenaron al final del trimestre. En Barclays, Matthew Clements cree que los mayores costes de distribución son pasajeros. Y aplaude que la empresa priorice tener el producto en tienda.
 
-Fuentes de la empresa citadas por El Mundo aseguran que no es una salida repentina y que la compañía necesita otro perfil. El consejo mantiene sus previsiones para este año. Pero la acción fue la que más cayó del Ibex, ante los rumores de cambios en la cúpula. Por lo demás, en los hechos relevantes de la CNMV no hay nada destacable, y en startups no he encontrado nada que merezca la pena contarte.
+El punto débil es el margen. El director financiero, Andrés Sánchez Iglesias, avisó de que los costes de transporte seguirán pesando en el cuarto trimestre si la situación no cambia. Aun así, la empresa mantiene su previsión de margen bruto estable para el año.
 
-Para cerrar, lo que conviene vigilar. Hoy se publica el paro de la zona euro y, por la tarde, el informe de empleo privado ADP en Estados Unidos, la antesala del dato oficial del viernes. Y mañana jueves, la comparecencia pública de Jensen Huang ante el Senado.
+La acción subió casi un dos por ciento y tiró del Ibex, en un día bueno para toda Europa. Según Reuters, las bolsas europeas cerraron en máximos de dos semanas, con la defensa al frente. El empujón vino de la noticia de que la francesa Safran negocia comprar la griega Theon.
 
-Gracias por escucharme. Que tengas un buen miércoles. Mañana, más.
+Un apunte para dimensionar a Inditex: Reuters calcula que ya vale en bolsa unos ciento ochenta mil millones de euros. Ha superado a Hermès y se acerca a LVMH. Mi lectura es que el mercado ya no la valora como una textil, sino casi como una empresa de lujo por su capacidad de crecer en un entorno difícil.
+
+En el resto de España, una actualización de Grifols, de la que te hablé ayer. La acción volvió a caer con fuerza el miércoles, alrededor de un nueve por ciento, tras confirmarse que no renovará a su consejero delegado, Nacho Abia. En Renta Cuatro recuerdan que Abia estaba muy bien valorado y había mejorado el gobierno corporativo. Y temen que su salida siembre dudas sobre los objetivos a medio plazo. Sabadell también ve presión a corto plazo, aunque ambos mantienen la recomendación de compra.
+
+En los hechos relevantes de la CNMV, lo más destacado es el informe del consejo de Azkoyen sobre la opa de Ohmnia Electronics. Y en startups, una barcelonesa: Fermat, que aplica inteligencia artificial al diseño de moda, ha levantado unos ocho millones de dólares. La ronda la lideran Kibo Ventures y Lunar Ventures, y servirá para abrir oficina en Nueva York, de donde ya sale un tercio de sus ingresos.
+
+Para cerrar, lo que conviene vigilar hoy. Primero, la comparecencia pública de Jensen Huang ante el Comité Bancario del Senado, después de un martes y un miércoles que le han dejado en mala posición. A la vez, la conversación entre Katayama y Bessent, por si anuncia una intervención en el yen. Y el índice de servicios ISM en Estados Unidos, la última pista antes del dato de empleo del viernes.
+
+Gracias por escucharme. Que tengas un buen jueves. Mañana, más.
