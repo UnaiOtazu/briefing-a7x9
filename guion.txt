@@ -1,59 +1,75 @@
-Buenos días, es miércoles nueve de diciembre. Hoy es uno de esos días en los que el mercado mira el reloj dos veces.
+Buenos días, es jueves diez de diciembre. Ayer te decía que el mercado miraba el reloj dos veces, por la Reserva Federal y por Nvidia. Pues las dos citas se han resuelto, y ninguna de las dos ha cerrado del todo el capítulo.
 
-La primera, por Nvidia, que tiene hasta el final del día para presentar sus cuentas trimestrales retrasadas. La segunda, por la Reserva Federal, que esta tarde decide los tipos. Te cuento las novedades de ambas, hacemos una parada en China, donde hay un problema de deuda que conviene no perder de vista, y cerramos con España.
+Hoy te cuento qué ha decidido la Fed y, sobre todo, qué ha dejado entrever para el año que viene. Después vamos con el informe de Nvidia, que llegó en el último minuto y trae más de lo que parece. Y terminamos en Europa, con un acuerdo sobre el euro digital que te afecta más de lo que crees.
 
-Empezamos por Nvidia. Ayer te contaba que algunos consejeros preferían tomarse más tiempo antes de presentar el informe. Pues desde entonces ha pasado algo que complica bastante el cuadro. El Departamento de Justicia estadounidense ha presentado una acusación formal contra un empresario chino, Shuwei Shao.
+Empezamos por la Fed. Subió los tipos un cuarto de punto, como se esperaba, y los deja entre el cuatro y el cuatro y cuarto por ciento. Es la segunda subida del año. Y la votación fue unánime, algo que no conviene pasar por alto.
 
-¿De qué se le acusa? Según la acusación, que recoge Reuters, financió la compra de servidores con tecnología de Nvidia para Megaspeed y sus clientes, y coordinó su envío a China. Eso viola las leyes de exportación estadounidenses. Megaspeed, recuerda, es esa empresa de Singapur en el centro del escándalo que rodea a Jensen Huang.
+¿Por qué es importante la unanimidad? Porque llega con Donald Trump presionando en sentido contrario. Según contó la CNBC, una asesora de la Casa Blanca llegó a escribir a los gobernadores pidiendo una bajada de tipos. Warsh dijo que él no recibió ese correo, y que sus colegas no le dieron mucha importancia. Trump respondió por la tarde acusando a la Fed de intentar hundir la economía.
 
-Y aquí está lo delicado. Es el vínculo más directo hasta ahora entre Megaspeed y el desvío ilegal de chips a China. Y llega solo días después de que Huang dijera que no había visto pruebas de ese desvío. Según el escrito, Shao conspiró con dos personas ligadas al fabricante de servidores Super Micro. Entre los tres habrían desviado servidores por valor de unos dos mil quinientos millones de dólares.
+Pero lo de ayer no fue la subida en sí. Lo relevante es lo que viene después. Las nuevas previsiones de los miembros de la Fed apuntan a al menos dos subidas más en dos mil veintisiete. Y según Reuters, ocho de los dieciocho participantes ven incluso una tercera. Es decir, el comité se quedó a un voto de señalar tres.
 
-Hay un detalle que Reuters destaca. Uno de los clientes que recibió esos servidores aparece descrito de una forma que apunta a Alibaba. Alibaba no ha respondido. Nvidia, por su parte, dice que coopera con el Gobierno.
+Warsh lo resumió en una frase muy directa: la inflación es demasiado alta y nuestro trabajo es bajarla. Para entender por qué, hay que recordar que la inflación lleva más de cinco años por encima del objetivo del dos por ciento. En octubre, el indicador preferido de la Fed estaba cerca del doble de esa meta.
 
-Con este telón de fondo, hoy vence el plazo. Y la pregunta que se hace todo el mundo es: ¿qué pasa si no llega? JPMorgan lo ha explicado con detalle a sus clientes de renta fija. Esta prórroga es la última posible. Si Nvidia no presenta hoy, el informe queda oficialmente en mora ante el regulador.
+Ahora bien, Warsh también dejó un matiz que suaviza algo el mensaje. Dijo que la inflación es elevada, pero que no cree que se esté deteriorando. Y añadió que las condiciones financieras para empresas y familias ya se han endurecido desde la subida de septiembre.
 
-El Nasdaq enviaría entonces un aviso, y la empresa tendría unos dos meses para presentar un plan antes de hablar de exclusión. Pero ojo, porque esto no dispara un impago de sus bonos. Según JPMorgan, antes tendría que pasar un largo proceso de notificaciones y plazos de subsanación.
+Hay otro detalle que interesa a quien sigue de cerca a la Fed. Warsh anticipó una práctica distinta con el gráfico de puntos el año que viene. Ese gráfico, donde cada miembro marca dónde ve los tipos, podría tener los días contados. Ayer te contaba que Warsh da pocas pistas en sus ruedas de prensa. Pues esto va en la misma dirección.
 
-Aun así, el banco mantiene su recomendación de infraponderar los bonos de Nvidia. Su argumento es que los diferenciales todavía no compensan meses de escrutinio. Y el riesgo que ve no es una quiebra repentina, sino un goteo de hallazgos durante mucho tiempo. Bloomberg añade otro ángulo: lo que está en juego no es solo la confianza. Un retraso pondría en riesgo una herramienta clave de Nvidia para captar financiación en el mercado.
+¿Cómo lo leen los analistas? En Barclays han movido ficha enseguida. Ya esperaban una subida en enero, y ahora añaden otra en marzo. Después, creen que la Fed se quedará quieta mucho tiempo, hasta ver la inflación bajar con claridad.
 
-En bolsa, Nvidia cayó ayer por quinta sesión seguida, aunque ya de forma mucho más suave. En las cuatro anteriores se había dejado más de un dieciséis por ciento. Y esta madrugada el contagio ha llegado a Asia. La japonesa Tokyo Electron, que fabrica equipos para hacer chips, se ha desplomado cerca de un nueve por ciento. Los futuros del Nasdaq caen alrededor de un uno por ciento.
+Seema Shah, de Principal Asset Management, va más lejos. Cree que el riesgo real es que el mercado, e incluso la propia Fed, estén infravalorando el ciclo de subidas. Su argumento es que las fuerzas que debían bajar la inflación parecen cada vez menos fiables.
 
-Kyle Rodda, analista de Capital.com, lo resume así: la cautela pesa porque el riesgo regulatorio afecta a Nvidia y a todo el ecosistema de la inteligencia artificial. Y mañana Huang comparece ante el comité de inteligencia de la Cámara de Representantes.
+Desde Société Générale, Jan Groen pone el foco en los datos. Dice que, si la inflación se resiste, el techo de tipos podría acabar más arriba de lo que su banco prevé ahora. Y los futuros que recoge la herramienta de CME dan alrededor de un setenta y cinco por ciento de opciones a otra subida en enero.
 
-Mi lectura es que, paradójicamente, presentar hoy un informe con información incómoda puede ser lo menos malo. El mercado ya está poniendo precio a la incertidumbre. Lo que yo vigilaría es si el informe reclasifica ingresos ligados a Megaspeed. Eso ya no sería un problema de gobierno corporativo, sino de cifras.
+La reacción en bolsa, curiosamente, fue tranquila. Wall Street cayó tras el anuncio, pero se recuperó y cerró casi plano. El dólar sí se ha fortalecido algo esta madrugada y vuelve a acercarse a su nivel más alto en veintiún meses.
 
-Y esto nos lleva a la segunda cita del día. Esta tarde, a las ocho hora española, la Reserva Federal anuncia su decisión. El mercado da por hecha una subida de un cuarto de punto, que dejaría los tipos entre el cuatro y el cuatro y cuarto por ciento.
+¿Y qué significa todo esto para ti, desde Barcelona? Hay dos piezas que te tocan. La primera es el dólar: una Fed que sigue subiendo lo mantiene fuerte, y eso encarece lo que tu empresa compre o deba en esa moneda. La segunda es el coste de financiarse en dólares, que no va a bajar pronto.
 
-Para entender por qué sube pese al mal dato de empleo, hay que volver a la inflación. Lleva más de cinco años por encima del objetivo, empujada por los aranceles, por la inversión en inteligencia artificial y, últimamente, por el petróleo. Vishal Khanduja, de Morgan Stanley Investment Management, lo dice claro: con un mercado laboral estable, la Fed va a centrar toda su atención en la inflación.
+Y no es solo Estados Unidos. Warsh lo dijo así: no estamos actuando solos. El Banco de Canadá y el de Nueva Zelanda también subieron tipos ayer. Mi lectura es que el mundo se ha metido en una fase de endurecimiento coordinado. Lo que yo vigilaría es cuánto tarda en notarse en Europa.
 
-Así que la subida no es la noticia. La noticia es lo que venga después. Y aquí hay una complicación: Kevin Warsh ha recortado mucho las pistas sobre sus próximos pasos. Sus ruedas de prensa dan bastante menos detalle que las de su predecesor. Los economistas de Bank of America esperan que suene duro, pero admiten que tienen poca convicción por su estilo tan poco comunicativo.
+Cambiamos de tercio y vamos con Nvidia. Ayer te contaba que vencía el plazo para presentar su informe trimestral. Pues lo presentó, y lo hizo apurando al máximo, ya por la tarde en Nueva York, el último día de la prórroga.
 
-Por eso todo el mundo mirará el gráfico de puntos, donde cada miembro de la Fed marca dónde ve los tipos. Lindsay Rosner, de Goldman Sachs Asset Management, espera que muestre al menos una subida más en dos mil veintisiete. Bank of America va más allá. Cree que la mayoría concluirá que la Fed va por detrás de la curva y no puede permitirse subir solo cada trimestre.
+La primera lectura fue de alivio. Las cifras no han cambiado respecto a lo que la empresa adelantó en noviembre. Armina Rosenberg, de la gestora australiana Minotaur Capital, accionista de Nvidia, lo dijo así a Reuters: mi principal sensación fue de alivio, los números aguantaron.
 
-Y luego está el debate que te contaba ayer, el de las condiciones financieras. Nomura apunta a una pregunta concreta para la rueda de prensa. ¿Mantendrá Warsh que las condiciones actuales no son restrictivas, o reconocerá que el mercado ya ha hecho parte del trabajo?
+Pero el informe trae bastante letra pequeña. El titular más llamativo es que Jensen Huang cobrará un dólar al año de sueldo. Además, renunció a acciones pendientes de consolidar por valor de unos ciento ochenta y nueve millones de dólares. Tampoco cobrará bonus en efectivo hasta el ejercicio dos mil veintiocho.
 
-Porque el mercado sí lo está haciendo. Según los datos de cierre que recoge Investing.com, la rentabilidad del bono estadounidense a diez años superó ayer el cinco por ciento. Eso encarece la financiación de empresas y familias sin que la Fed haya movido aún un dedo. Chris Weston, de Pepperstone, lo plantea así: la duda es si la Fed transmitirá suficiente urgencia como para justificar el endurecimiento que ya descuenta la curva.
+Más importante para el inversor es otro dato. Nvidia revela que hace ya un año, en diciembre de dos mil veinticinco, recibió una citación de un gran jurado en California. Pedía información sobre Megaspeed, esa empresa de Singapur en el centro del escándalo.
 
-¿Y qué significa esto para ti, desde Barcelona? La pieza que más te toca es el dólar. Está fuerte, y el euro sigue cerca de su nivel más bajo en diecinueve meses frente a la divisa estadounidense. Si tu empresa compra en dólares o tiene deuda en esa moneda, la decisión de esta tarde importa directamente.
+¿Por qué importa esto? Porque Huang ha mantenido que no creía que Megaspeed estuviera desviando chips a China. Y ahora sabemos que la investigación judicial llevaba un año en marcha. Las pesquisas, según la propia empresa, incluyen a la SEC, al Departamento de Justicia, al de Comercio y a varios estados.
 
-Mi lectura es que una Fed dura con un bono por encima del cinco por ciento deja poco margen para que el euro respire. Si tienes coberturas de divisa por renovar, yo esperaría a ver el tono de Warsh antes de mover ficha. Y no es solo la Fed: el banco central de Nueva Zelanda subió tipos esta madrugada, y se espera que el de Canadá lo haga hoy.
+Hay más. Nvidia admite que podría enfrentarse a multas importantes por ciertas entregas de productos controlados en Taiwán a un cliente que no identifica. Y dice que todavía no puede estimar el impacto. También reconoce debilidades materiales en sus controles internos, aunque insiste en que no han afectado a las cuentas ya publicadas.
 
-Cambiamos de tercio y nos vamos a China, con una historia que ha pasado algo desapercibida. Huafa, un conglomerado propiedad del Gobierno local de Zhuhai, tiene problemas para pagar sus deudas. Era una empresa con la máxima calificación crediticia, centrada en la promoción inmobiliaria y el desarrollo urbano.
+Para hacerte una idea del cambio, el apartado de riesgos ocupa ahora catorce páginas. Según Reuters, es más del doble que el trimestre anterior. Y por primera vez incluye las relaciones personales de su consejero delegado.
 
-Según Reuters, Huafa no pagó uno de sus productos fiduciarios que vencía el mes pasado y ha pedido prórrogas en algunos préstamos bancarios. Y el problema se ha extendido. Desde que se conoció el caso, empresas chinas han cancelado más de cien emisiones de bonos previstas. Es la mayor oleada de cancelaciones desde dos mil veintidós.
+Pero hay un punto que, para mí, es el más interesante de todo el informe. Nvidia advierte por primera vez de que sus socios de centros de datos tienen dificultades para conseguir capital, terrenos y energía. Y explica que ha dado garantías para financiar equipos y suministro eléctrico.
 
-Para entender por qué importa, hay que saber qué son los vehículos de financiación de los gobiernos locales. Son sociedades que los ayuntamientos y provincias chinas usan para financiar infraestructuras y obras. Y los inversores siempre han dado por hecho que, si uno tenía problemas, Pekín lo rescataría.
+Si esos clientes no pagan, Nvidia podría tener que asumir pagos importantes. La propia Rosenberg cree que este es el verdadero tema de fondo. Los problemas de gobierno corporativo costarán tiempo y dinero. Pero lo que más le preocupa es cómo se está financiando el boom de la inteligencia artificial.
 
-Christopher Beddor, de Gavekal Dragonomics, explica que estos vehículos dejan de pagar a bancos con frecuencia, pero nunca han impagado un bono público. Su prueba de fuego es sencilla: ¿permitirán las autoridades que uno lo haga? Wei Li, de BNP Paribas, va en la misma línea. Dice que el apoyo implícito del Estado se está volviendo a valorar.
+En el mercado, la reacción fue algo confusa. Reuters habla de subidas tras el cierre en un primer momento, y de una ligera caída más tarde. Hoy Huang comparece a puerta cerrada ante el comité de inteligencia de la Cámara de Representantes.
 
-El Gobierno de Zhuhai insiste en que los problemas son temporales y promete apoyo total. Pero Fitch es más pesimista sobre el conjunto del sector. Cree que estos vehículos tendrán que pasar por la misma reestructuración dolorosa que sufrieron las promotoras inmobiliarias.
+Y no todo fueron malas noticias en el sector. Broadcom dio anoche unas previsiones por encima de lo esperado. Y la taiwanesa TSMC ha publicado esta madrugada unos ingresos de noviembre muy fuertes, empujados por la demanda de inteligencia artificial. La demanda de chips, por tanto, sigue ahí.
 
-Mi lectura es que esto todavía no es un riesgo inmediato para Europa. Pero sí es una pieza más de una tendencia que se repite estos días: el mercado está revisando qué garantías eran reales y cuáles solo se daban por supuestas.
+Mi lectura es que el informe cierra la duda inmediata, la de las cifras, pero abre otra más incómoda. Lo que yo vigilaría no es tanto el escándalo personal, sino esas garantías a clientes que se financian con dificultad. Ahí puede haber un riesgo que todavía no está en el precio.
 
-Vamos a España. El Ibex cerró ayer con una caída de algo más de medio punto y perdió los diecinueve mil cuatrocientos puntos. Empezó subiendo, pero se dio la vuelta cuando los bancos frenaron, en una sesión de festivo y con poco volumen. Iberdrola estuvo entre los peores, y entre los grandes solo subió Telefónica. En la web de la CNMV no aparece ningún hecho relevante en los últimos tres días.
+Y ahora nos vamos a Europa, con una noticia que pasará más desapercibida pero que tiene recorrido. Esta madrugada, el Consejo de la Unión Europea ha anunciado un acuerdo con el Parlamento Europeo sobre el euro digital.
 
-En el ecosistema emprendedor, una cita que encaja con lo que hemos hablado hoy. Arranca en Barcelona ChipNation, el encuentro del sector español de semiconductores, en el World Trade Center hasta el jueves. Según El Referente, reúne a más de cuatrocientas cincuenta personas inscritas y a cuarenta y cuatro empresas. En plena tormenta sobre los chips y su control, es un buen termómetro de dónde puede encajar España.
+¿Qué es exactamente? Una forma digital de dinero en efectivo emitida por el Banco Central Europeo. Servirá para pagar en tiendas y por internet, incluso sin conexión. Y los servicios básicos serán gratuitos para los consumidores.
 
-Para cerrar, lo que conviene vigilar hoy. Lo primero, si Nvidia presenta su informe antes de que acabe el día y qué dice sobre Megaspeed. Después, a las ocho de la tarde, la Fed, y sobre todo el gráfico de puntos y el tono de Warsh. Y mañana llegan el dato de inflación estadounidense y la comparecencia de Huang en el Congreso.
+Para entender por qué Europa le da tanta importancia, hay que mirar quién controla hoy los pagos. Según recoge El Español, los sistemas internacionales de tarjetas, como Visa y Mastercard, concentran más de la mitad de los pagos con tarjeta. Y la mayoría de países del euro no tiene un sistema nacional propio.
 
-Gracias por escucharme. Que tengas un buen miércoles. Mañana, más.
+El ministro irlandés de Finanzas, cuyo país preside ahora la Unión, lo ha llamado un acuerdo histórico. Pero hay una pieza clave pensada para los bancos. Christine Lagarde explicó el miércoles que cada persona podrá tener como máximo unos tres mil euros digitales.
+
+¿Por qué ese límite? Porque la banca temía una fuga de depósitos hacia el Banco Central Europeo. Con ese tope, en palabras de Lagarde, no es una cantidad especialmente significativa en términos de captación de depósitos.
+
+Y aquí viene la parte que más te puede tocar. Según Reuters, las empresas tendrán dieciocho meses desde el lanzamiento para empezar a aceptarlo en sus puntos de venta físicos. Además, el paquete obliga a los comercios a aceptar billetes y monedas, con pocas excepciones, y prohíbe los carteles de no se acepta efectivo.
+
+Los plazos, eso sí, siguen siendo largos. El Banco Central Europeo prevé una prueba piloto en dos mil veintisiete. Pero en su último informe ya no mencionaba la fecha de dos mil veintinueve para el lanzamiento. Y los textos todavía deben aprobarse formalmente.
+
+Mi lectura es que, si tu empresa vende al consumidor, esto entra en el radar de los próximos presupuestos de sistemas. No es urgente, pero sí conviene saber que llegará y que no será opcional.
+
+Vamos con España. El Ibex cerró ayer con una subida moderada, de algo más de un tercio de punto, a la espera de la Fed. Según Finanzas punto com, Indra lideró las alzas y Repsol las caídas. En la web de la CNMV no aparece ningún hecho relevante en los últimos tres días.
+
+En el ecosistema emprendedor, una operación pequeña pero con un nombre propio detrás. Airway Shield, una startup que desarrolla un dispositivo para facilitar las intubaciones en hospitales, ha cerrado una ronda de unos trescientos cincuenta mil euros. La lidera Angels, la sociedad de inversión de Juan Roig.
+
+Para cerrar, lo que conviene vigilar hoy. A las dos y media de la tarde, hora española, llega el dato de inflación de noviembre en Estados Unidos. Reuters espera que la bajada de la gasolina dé algo de alivio, aunque probablemente no cambie los planes de la Fed. También estará la comparecencia de Huang en el Congreso. Y ojo, porque la financiación del Gobierno estadounidense expira el viernes a medianoche.
+
+Gracias por escucharme. Que tengas un buen jueves. Mañana, más.
