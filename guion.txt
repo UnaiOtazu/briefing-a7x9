@@ -1,75 +1,65 @@
-Buenos días, es jueves diez de diciembre. Ayer te decía que el mercado miraba el reloj dos veces, por la Reserva Federal y por Nvidia. Pues las dos citas se han resuelto, y ninguna de las dos ha cerrado del todo el capítulo.
+Buenos días, es viernes once de diciembre. Ayer te contaba que en el informe de Nvidia había una advertencia escondida en la letra pequeña. Hablaba de clientes con problemas para financiar sus centros de datos. Pues no ha hecho falta esperar mucho: ayer esa advertencia tuvo nombre y apellidos, y el mercado se asustó de verdad.
 
-Hoy te cuento qué ha decidido la Fed y, sobre todo, qué ha dejado entrever para el año que viene. Después vamos con el informe de Nvidia, que llegó en el último minuto y trae más de lo que parece. Y terminamos en Europa, con un acuerdo sobre el euro digital que te afecta más de lo que crees.
+Hoy el programa va casi entero de eso: de quién paga la fiesta de la inteligencia artificial. Después hablamos del dólar, que vuelve a apretar al euro. Y en España, una refinanciación que cualquier director financiero querría firmar.
 
-Empezamos por la Fed. Subió los tipos un cuarto de punto, como se esperaba, y los deja entre el cuatro y el cuatro y cuarto por ciento. Es la segunda subida del año. Y la votación fue unánime, algo que no conviene pasar por alto.
+Empezamos por el tema del día. Wall Street vivió ayer su peor jornada en semanas. Los tres grandes índices cayeron alrededor de un tres por ciento. El Dow Jones tuvo su mayor caída diaria desde principios de noviembre. Y esta madrugada el golpe ha llegado a Asia, con Corea del Sur y Taiwán cayendo cerca de un cinco por ciento.
 
-¿Por qué es importante la unanimidad? Porque llega con Donald Trump presionando en sentido contrario. Según contó la CNBC, una asesora de la Casa Blanca llegó a escribir a los gobernadores pidiendo una bajada de tipos. Warsh dijo que él no recibió ese correo, y que sus colegas no le dieron mucha importancia. Trump respondió por la tarde acusando a la Fed de intentar hundir la economía.
+¿Qué lo provocó? Una empresa que seguramente no conocías: Nscale. Es una compañía británica, respaldada por Nvidia, de las que en el sector llaman neoclouds. Para entendernos, son empresas que construyen centros de datos, los llenan de chips y alquilan esa capacidad de cálculo a quien entrena modelos de inteligencia artificial.
 
-Pero lo de ayer no fue la subida en sí. Lo relevante es lo que viene después. Las nuevas previsiones de los miembros de la Fed apuntan a al menos dos subidas más en dos mil veintisiete. Y según Reuters, ocho de los dieciocho participantes ven incluso una tercera. Es decir, el comité se quedó a un voto de señalar tres.
+Nscale anunció el miércoles por la noche que paraliza las obras de un gran campus en Virginia Occidental. No es un proyecto cualquiera. Según Reuters, ese campus es la pieza central de un contrato de computación con Anthropic de unos cuarenta y cinco mil millones de dólares. Y el motivo de la pausa es tan simple como inquietante: no tienen cerrada la financiación.
 
-Warsh lo resumió en una frase muy directa: la inflación es demasiado alta y nuestro trabajo es bajarla. Para entender por qué, hay que recordar que la inflación lleva más de cinco años por encima del objetivo del dos por ciento. En octubre, el indicador preferido de la Fed estaba cerca del doble de esa meta.
+La propia empresa lo dijo así: la financiación completa todavía no está asegurada y las condiciones actuales del mercado hacen que lleve más tiempo. Insiste en que es una pausa temporal, que no vende el terreno y que espera retomar las obras en el primer trimestre del año que viene.
 
-Ahora bien, Warsh también dejó un matiz que suaviza algo el mensaje. Dijo que la inflación es elevada, pero que no cree que se esté deteriorando. Y añadió que las condiciones financieras para empresas y familias ya se han endurecido desde la subida de septiembre.
+Pero el contexto no ayuda. El mismo miércoles Nscale renunció a comprar una startup de software. Antes ya había retrasado su salida a bolsa. Bloomberg habla directamente de una crisis de liquidez, agravada porque no termina de cerrar una garantía de crédito con Nvidia.
 
-Hay otro detalle que interesa a quien sigue de cerca a la Fed. Warsh anticipó una práctica distinta con el gráfico de puntos el año que viene. Ese gráfico, donde cada miembro marca dónde ve los tipos, podría tener los días contados. Ayer te contaba que Warsh da pocas pistas en sus ruedas de prensa. Pues esto va en la misma dirección.
+Y aquí está lo interesante. Esto enlaza directamente con lo que te contaba ayer. En su informe trimestral, Nvidia advertía por primera vez de que sus socios tenían problemas para conseguir capital, terreno y energía. Y reconocía haber dado garantías para financiar parte de esos proyectos. Veinticuatro horas después, el mercado tuvo un ejemplo concreto delante.
 
-¿Cómo lo leen los analistas? En Barclays han movido ficha enseguida. Ya esperaban una subida en enero, y ahora añaden otra en marzo. Después, creen que la Fed se quedará quieta mucho tiempo, hasta ver la inflación bajar con claridad.
+El contagio fue inmediato y llegó a sitios que quizá no esperarías. Caterpillar, el fabricante de maquinaria, se hundió casi un ocho por ciento. ¿Por qué? Porque es uno de los grandes proveedores de quienes construyen centros de datos. Las otras neoclouds, como CoreWeave o Nebius, también cayeron con fuerza. Y en Europa sufrió Aker, el grupo noruego que respalda a Nscale.
 
-Seema Shah, de Principal Asset Management, va más lejos. Cree que el riesgo real es que el mercado, e incluso la propia Fed, estén infravalorando el ciclo de subidas. Su argumento es que las fuerzas que debían bajar la inflación parecen cada vez menos fiables.
+Nvidia, por su parte, perdió más de un cinco por ciento. Es su sexta sesión en negativo de las últimas siete. Encima, Jensen Huang pasó casi tres horas a puerta cerrada ante el comité de inteligencia de la Cámara. Anunció que Nvidia conservará la propiedad de algunos chips que envía a clientes extranjeros, para saber siempre dónde están. A los congresistas no les bastó. El demócrata Jim Himes lo llamó cerrar la puerta del establo cuando el caballo ya se ha escapado.
 
-Desde Société Générale, Jan Groen pone el foco en los datos. Dice que, si la inflación se resiste, el techo de tipos podría acabar más arriba de lo que su banco prevé ahora. Y los futuros que recoge la herramienta de CME dan alrededor de un setenta y cinco por ciento de opciones a otra subida en enero.
+¿Cómo lo leen los analistas? Dave Mazza, de Roundhill Investments, lo resumió muy bien para Bloomberg. Dice que el mercado ha dejado de preguntarse si la demanda de inteligencia artificial es real. Ahora se pregunta quién está firmando de verdad los cheques.
 
-La reacción en bolsa, curiosamente, fue tranquila. Wall Street cayó tras el anuncio, pero se recuperó y cerró casi plano. El dólar sí se ha fortalecido algo esta madrugada y vuelve a acercarse a su nivel más alto en veintiún meses.
+Gil Luria, de D. A. Davidson, va un paso más allá. Explica a Reuters que estas empresas dependen ahora de garantías o pagos por adelantado de sus grandes clientes. Y eso, en su opinión, suele venir con márgenes mucho más bajos y rentabilidades pobres.
 
-¿Y qué significa todo esto para ti, desde Barcelona? Hay dos piezas que te tocan. La primera es el dólar: una Fed que sigue subiendo lo mantiene fuerte, y eso encarece lo que tu empresa compre o deba en esa moneda. La segunda es el coste de financiarse en dólares, que no va a bajar pronto.
+En AJ Bell, Russ Mould pone el foco en la cadena completa. Si se cierra el grifo de la financiación, dice, la demanda puede resentirse en toda la cadena de la inteligencia artificial. Salvo que estas empresas consigan capital en bolsa o crédito a un precio razonable. Y en el sector ya se habla de consolidación: los grandes podrían quedarse con activos de los pequeños en apuros.
 
-Y no es solo Estados Unidos. Warsh lo dijo así: no estamos actuando solos. El Banco de Canadá y el de Nueva Zelanda también subieron tipos ayer. Mi lectura es que el mundo se ha metido en una fase de endurecimiento coordinado. Lo que yo vigilaría es cuánto tarda en notarse en Europa.
+Pero no todo el mundo cree que esto sea solo cosa de la inteligencia artificial. Jeff Schulze, de Franklin Templeton, ve dos fuerzas que se suman. La primera es el miedo a una economía más lenta por culpa de una Fed que sigue subiendo tipos. La segunda, las dudas sobre la financiación de la inteligencia artificial, que amplifican la primera.
 
-Cambiamos de tercio y vamos con Nvidia. Ayer te contaba que vencía el plazo para presentar su informe trimestral. Pues lo presentó, y lo hizo apurando al máximo, ya por la tarde en Nueva York, el último día de la prórroga.
+Carol Schleif, de BMO, usa una imagen muy gráfica. Dice que se ha abierto el armario de las preocupaciones y que todo lo que había dentro ha caído de golpe. Y añade un factor técnico: a final de año muchos inversores venden lo que pierde para compensar impuestos, y eso acelera las caídas.
 
-La primera lectura fue de alivio. Las cifras no han cambiado respecto a lo que la empresa adelantó en noviembre. Armina Rosenberg, de la gestora australiana Minotaur Capital, accionista de Nvidia, lo dijo así a Reuters: mi principal sensación fue de alivio, los números aguantaron.
+Hablando de la Fed, ayer también se publicó la inflación de noviembre en Estados Unidos. Salió exactamente como se esperaba. Los precios bajaron algo en el mes gracias a la gasolina, pero la tasa anual sigue cerca del cuatro por ciento. Es decir, nada que haga cambiar de idea a la Fed. Los futuros siguen dando muchas opciones a otra subida en enero.
 
-Pero el informe trae bastante letra pequeña. El titular más llamativo es que Jensen Huang cobrará un dólar al año de sueldo. Además, renunció a acciones pendientes de consolidar por valor de unos ciento ochenta y nueve millones de dólares. Tampoco cobrará bonus en efectivo hasta el ejercicio dos mil veintiocho.
+Y fíjate en un detalle. En plena tormenta en bolsa, los bonos del Tesoro americano subieron y sus rentabilidades bajaron. Es el clásico movimiento de refugio. El oro, en cambio, cayó, presionado por un dólar cada vez más fuerte.
 
-Más importante para el inversor es otro dato. Nvidia revela que hace ya un año, en diciembre de dos mil veinticinco, recibió una citación de un gran jurado en California. Pedía información sobre Megaspeed, esa empresa de Singapur en el centro del escándalo.
+Mi lectura es esta. Durante dos años, el mercado ha dado por hecho que el dinero para la inteligencia artificial era infinito. Lo que vimos ayer es el primer aviso serio de que no lo es, justo cuando los tipos suben. No digo que el ciclo de inversión se haya acabado: Broadcom subió ayer y TSMC presentó ventas de noviembre muy fuertes. Lo que yo vigilaría es la deuda que sostiene todo esto.
 
-¿Por qué importa esto? Porque Huang ha mantenido que no creía que Megaspeed estuviera desviando chips a China. Y ahora sabemos que la investigación judicial llevaba un año en marcha. Las pesquisas, según la propia empresa, incluyen a la SEC, al Departamento de Justicia, al de Comercio y a varios estados.
+¿Y por qué te importa desde Barcelona? Porque cuando el crédito se encarece, los proyectos más apalancados son los primeros en pararse. Eso vale para los centros de datos en Virginia y para cualquier plan de inversión que dependa de financiación barata.
 
-Hay más. Nvidia admite que podría enfrentarse a multas importantes por ciertas entregas de productos controlados en Taiwán a un cliente que no identifica. Y dice que todavía no puede estimar el impacto. También reconoce debilidades materiales en sus controles internos, aunque insiste en que no han afectado a las cuentas ya publicadas.
+Cambiamos de tercio, aunque no mucho, porque esto también viene de la Fed. El dólar sigue imparable. Ayer el euro cayó a su nivel más bajo frente al dólar desde marzo del año pasado, por debajo del uno con ocho. Y en lo que va de año, según Reuters, el dólar es la divisa que mejor se ha comportado entre las grandes economías.
 
-Para hacerte una idea del cambio, el apartado de riesgos ocupa ahora catorce páginas. Según Reuters, es más del doble que el trimestre anterior. Y por primera vez incluye las relaciones personales de su consejero delegado.
+La razón es sencilla. La Fed sube tipos y promete más subidas. Eso hace más atractivo tener dinero en dólares. Y cuando el mercado se asusta, como ayer, el dólar además funciona como refugio. Se juntan las dos cosas.
 
-Pero hay un punto que, para mí, es el más interesante de todo el informe. Nvidia advierte por primera vez de que sus socios de centros de datos tienen dificultades para conseguir capital, terrenos y energía. Y explica que ha dado garantías para financiar equipos y suministro eléctrico.
+Donde más duele es en Japón. El yen está en su nivel más débil desde julio, y esta mañana el responsable de divisas japonés, Atsushi Mimura, ha lanzado un aviso. Ha dicho que ve una reacción exagerada a noticias que ya se esperaban, y que los movimientos excesivos se corregirán solos. En el mercado eso se lee como una amenaza de intervención.
 
-Si esos clientes no pagan, Nvidia podría tener que asumir pagos importantes. La propia Rosenberg cree que este es el verdadero tema de fondo. Los problemas de gobierno corporativo costarán tiempo y dinero. Pero lo que más le preocupa es cómo se está financiando el boom de la inteligencia artificial.
+Y en Europa la semana que viene es clave. El Banco Central Europeo se reúne el jueves y, según Reuters, se espera que suba los tipos un cuarto de punto para cerrar el año. La gran pregunta es si será la última subida del ciclo. Y Standard Chartered cree que el Banco de Inglaterra también subirá la semana que viene.
 
-En el mercado, la reacción fue algo confusa. Reuters habla de subidas tras el cierre en un primer momento, y de una ligera caída más tarde. Hoy Huang comparece a puerta cerrada ante el comité de inteligencia de la Cámara de Representantes.
+Para tu empresa, la lectura es clara. Si compras en dólares, cada mes te cuesta un poco más. Si vendes en dólares, el viento sopla a favor. Mi interpretación es que, con la Fed tan agresiva, es difícil ver un giro del euro a corto plazo. Es buen momento para revisar coberturas.
 
-Y no todo fueron malas noticias en el sector. Broadcom dio anoche unas previsiones por encima de lo esperado. Y la taiwanesa TSMC ha publicado esta madrugada unos ingresos de noviembre muy fuertes, empujados por la demanda de inteligencia artificial. La demanda de chips, por tanto, sigue ahí.
+Vamos con España. El Ibex no se libró del contagio y cayó algo más de un uno por ciento, con la banca entre los valores más castigados. Además, el comité técnico anunció que Técnicas Reunidas vuelve al índice el veintiuno de diciembre, en lugar de Acciona Energía.
 
-Mi lectura es que el informe cierra la duda inmediata, la de las cifras, pero abre otra más incómoda. Lo que yo vigilaría no es tanto el escándalo personal, sino esas garantías a clientes que se financian con dificultad. Ahí puede haber un riesgo que todavía no está en el precio.
+Pero la noticia empresarial que más te puede interesar es la de Dia. La cadena de supermercados comunicó anoche a la CNMV que ha refinanciado su deuda con seis bancos, entre ellos BBVA, Santander y CaixaBank. Es una historia de libro para cualquiera que trabaje en finanzas corporativas.
 
-Y ahora nos vamos a Europa, con una noticia que pasará más desapercibida pero que tiene recorrido. Esta madrugada, el Consejo de la Unión Europea ha anunciado un acuerdo con el Parlamento Europeo sobre el euro digital.
+Para entenderla hay que volver a hace dos años. Entonces Dia firmó una financiación muy cara, con garantías sobre sus activos y con prohibición de pagar dividendos. Según Cinco Días, pagaba un tipo cercano al diez por ciento. Ahora pagará alrededor de la mitad.
 
-¿Qué es exactamente? Una forma digital de dinero en efectivo emitida por el Banco Central Europeo. Servirá para pagar en tiendas y por internet, incluso sin conexión. Y los servicios básicos serán gratuitos para los consumidores.
+La operación combina un préstamo nuevo con caja propia para amortizar el crédito anterior. Su deuda bancaria baja más de un cuarenta por ciento. Desaparecen las garantías y los covenants, que se sustituyen por un único límite de endeudamiento. Y los vencimientos se alargan hasta dos mil treinta y uno. Además, el nuevo préstamo se puede amortizar antes sin coste.
 
-Para entender por qué Europa le da tanta importancia, hay que mirar quién controla hoy los pagos. Según recoge El Español, los sistemas internacionales de tarjetas, como Visa y Mastercard, concentran más de la mitad de los pagos con tarjeta. Y la mayoría de países del euro no tiene un sistema nacional propio.
+¿El efecto en la cuenta de resultados? La empresa calcula un ahorro de unos treinta y dos millones de euros al año en gastos financieros. Y Cinco Días recuerda que la gestora Oddo esperaba algo así más tarde y con menos ahorro. El consejero delegado, Martín Tolcachir, lo resume así: hemos recuperado la capacidad de pagar dividendo. Eso sí, el consejo todavía tiene que decidir cuándo y cómo.
 
-El ministro irlandés de Finanzas, cuyo país preside ahora la Unión, lo ha llamado un acuerdo histórico. Pero hay una pieza clave pensada para los bancos. Christine Lagarde explicó el miércoles que cada persona podrá tener como máximo unos tres mil euros digitales.
+Mi lectura es que esto muestra cómo ha cambiado la percepción de riesgo sobre Dia tras salir de Argentina. Y es un buen recordatorio: cuando el negocio se estabiliza, renegociar la deuda puede crear tanto valor como vender más.
 
-¿Por qué ese límite? Porque la banca temía una fuga de depósitos hacia el Banco Central Europeo. Con ese tope, en palabras de Lagarde, no es una cantidad especialmente significativa en términos de captación de depósitos.
+Otra operación del día: OHLA vende su negocio en la República Checa a la francesa Vinci por unos trescientos millones de euros. Sus acciones se dispararon más de un diecisiete por ciento. En el mundo startup, en cambio, no he encontrado ninguna ronda en las últimas veinticuatro horas que merezca tu tiempo.
 
-Y aquí viene la parte que más te puede tocar. Según Reuters, las empresas tendrán dieciocho meses desde el lanzamiento para empezar a aceptarlo en sus puntos de venta físicos. Además, el paquete obliga a los comercios a aceptar billetes y monedas, con pocas excepciones, y prohíbe los carteles de no se acepta efectivo.
+Para cerrar, lo que conviene vigilar hoy. Lo primero, si la venta de ayer se extiende a Europa en la apertura, como apuntan los futuros. Lo segundo, Washington: la financiación del Gobierno federal caduca esta medianoche. Según Reuters, el Senado se inclina por aprobar la prórroga que ya pasó la Cámara, pero el voto aún no se ha producido. Y ya con la vista en la semana que viene, el Banco Central Europeo y el de Japón.
 
-Los plazos, eso sí, siguen siendo largos. El Banco Central Europeo prevé una prueba piloto en dos mil veintisiete. Pero en su último informe ya no mencionaba la fecha de dos mil veintinueve para el lanzamiento. Y los textos todavía deben aprobarse formalmente.
-
-Mi lectura es que, si tu empresa vende al consumidor, esto entra en el radar de los próximos presupuestos de sistemas. No es urgente, pero sí conviene saber que llegará y que no será opcional.
-
-Vamos con España. El Ibex cerró ayer con una subida moderada, de algo más de un tercio de punto, a la espera de la Fed. Según Finanzas punto com, Indra lideró las alzas y Repsol las caídas. En la web de la CNMV no aparece ningún hecho relevante en los últimos tres días.
-
-En el ecosistema emprendedor, una operación pequeña pero con un nombre propio detrás. Airway Shield, una startup que desarrolla un dispositivo para facilitar las intubaciones en hospitales, ha cerrado una ronda de unos trescientos cincuenta mil euros. La lidera Angels, la sociedad de inversión de Juan Roig.
-
-Para cerrar, lo que conviene vigilar hoy. A las dos y media de la tarde, hora española, llega el dato de inflación de noviembre en Estados Unidos. Reuters espera que la bajada de la gasolina dé algo de alivio, aunque probablemente no cambie los planes de la Fed. También estará la comparecencia de Huang en el Congreso. Y ojo, porque la financiación del Gobierno estadounidense expira el viernes a medianoche.
-
-Gracias por escucharme. Que tengas un buen jueves. Mañana, más.
+Gracias por escucharme. Que tengas un buen viernes y un buen fin de semana. El lunes, más.
