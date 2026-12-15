@@ -1,67 +1,65 @@
-Buenos días, es lunes catorce de diciembre. Empieza una semana de las que marcan el año. Entre el jueves y el viernes deciden tipos el Banco Central Europeo, el Banco de Inglaterra y el Banco de Japón. Y lo previsible es que los tres suban.
+Buenos días, es martes quince de diciembre. Ayer te decía que la noche de Oracle iba a ser un examen para la inteligencia artificial. Pues ya tenemos la nota, y es más ambigua de lo que parece.
 
-De eso va sobre todo el programa de hoy. Pero también del petróleo, que el viernes cayó a mínimos desde agosto por dos noticias políticas que quizá se te pasaron. Y de la inteligencia artificial, que esta noche pasa un examen importante con Oracle.
+Hoy hablamos sobre todo de eso. También de un movimiento sorprendente de Nvidia con China, que conecta con la cena de esta noche entre Trump y Xi Jinping en Florida. Y de por qué esa cena importa más de lo que sugiere el protocolo.
 
-Empezamos por los bancos centrales, y en concreto por el que más te afecta: el BCE. El jueves subirá los tipos un cuarto de punto. En la encuesta de Reuters, los setenta y tres economistas consultados lo dan por hecho. El tipo de depósito quedará en el dos coma setenta y cinco por ciento.
+Empezamos por Oracle. Sobre el papel, los resultados fueron buenos. Los ingresos del trimestre crecieron casi un cuarenta por ciento y superaron lo que esperaba el mercado. El negocio de infraestructura en la nube, el que alquila capacidad de cálculo para inteligencia artificial, más que se duplicó.
 
-Para entender por qué sube hay que volver a finales de febrero, cuando empezó la guerra de Estados Unidos e Israel con Irán. Desde entonces el petróleo se ha encarecido con fuerza. La inflación de la zona euro está en torno al doble del objetivo. Y Europa entra en el invierno con las reservas de gas en su nivel más bajo para estas fechas en al menos quince años.
+Y la previsión para el próximo trimestre también quedó por encima del consenso. Así que, ¿por qué no hubo fiesta? La acción subió algo en el mercado fuera de hora, pero poco. Y esta mañana las bolsas asiáticas han caído a mínimos de tres semanas.
 
-Con ese cuadro, la subida del jueves no es la pregunta. La pregunta es si será la última. Y ahí los expertos están partidos casi por la mitad. En la encuesta de Reuters, una ligera mayoría ve otra subida en marzo. Casi la otra mitad cree que el ciclo se cierra en diciembre.
+Para entenderlo hay que recordar qué es lo que el mercado le pregunta a Oracle. No le pregunta si vende. Le pregunta si puede pagar lo que está construyendo. Oracle se ha endeudado mucho para levantar centros de datos, y su deuda ronda ya los ciento treinta y cinco mil millones de dólares.
 
-Te cuento las dos visiones. Simon Wells, de HSBC, cree que con la energía todavía filtrándose a los precios y una economía que aguanta, habrá una última subida en marzo. En Deutsche Asset Management piensan lo mismo: Ulrike Kastens recuerda que el crédito a empresas sigue creciendo.
+Y en este trimestre hubo dos datos que no gustaron. El primero, la cartera de contratos firmados pendientes de facturar. Bajó respecto al trimestre anterior, hasta unos seiscientos treinta y ocho mil millones. Los analistas esperaban que subiera.
 
-En el otro lado está Carsten Brzeski, de ING. Dice que no ve necesidad de subir más en dos mil veintisiete, y que hacerlo haría más daño que bien. Matthew Ryan, de Ebury, coincide. Su argumento es que la inflación sigue siendo sobre todo energética y no se ven efectos de segunda ronda en salarios.
+La explicación de la empresa tiene interés. Su directora financiera, Hilary Maxson, dijo que tuvieron que retirar algunos contratos por una nueva norma del Departamento de Comercio. Esa norma exige licencias para dar acceso a chips avanzados en centros de datos que sirven a grandes clientes chinos. Y aun así firmaron contratos nuevos con Google, Meta y otros por unos cuarenta y dos mil millones.
 
-Hay además un cambio de guardia. Christine Lagarde deja la presidencia en febrero y la relevará Pablo Hernández de Cos, exgobernador del Banco de España. De Cos ha dicho que respalda el endurecimiento actual, al que llama medido. Y los analistas que cita la agencia EFE no esperan que su llegada cambie el rumbo.
+El segundo dato es la caja. En el trimestre, Oracle quemó unos veinticuatro mil millones de dólares de flujo de caja libre. La empresa lo atribuye a que adelantó obras para entregar capacidad antes de tiempo. De hecho, ha terminado su gran campus de Abilene, en Texas.
 
-Al mismo tiempo, la Reserva Federal americana echó más leña al fuego el viernes. El gobernador Christopher Waller calificó de señal muy dura la previsión de dos o tres subidas más el año que viene. Y añadió que era lo que necesitaba ver. Lisa Cook dijo directamente que esas subidas están justificadas.
+Aquí viene lo que yo creo que es la parte más reveladora del día. Oracle asegura que tiene financiado todo su plan de inversión hasta dos mil treinta, sin ampliar capital ni emitir deuda nueva salvo refinanciaciones. ¿Cómo lo consigue? Apoyándose en clientes y proveedores.
 
-Y Austan Goolsbee, de la Fed de Chicago, habló de una subida casi inquietante en los precios de los servicios. Bruce Kasman, economista jefe de JPMorgan, lo resume así. Tras seis años de inflación por encima del objetivo, los bancos centrales tienen prisa por terminar el trabajo antes de perder credibilidad.
+Según explicó la compañía, va a diferir más de cien mil millones de salidas de caja. Una parte son pagos anticipados de clientes. Otra, equipos que aportan los propios clientes. Y otra, financiación de proveedores. Maxson anunció una línea comprometida de un proveedor de casi dieciséis mil millones, pero no dijo cuál.
 
-¿Y qué significa esto para ti? Lo más inmediato, el coste de la financiación. Si el mercado acaba creyendo que habrá otra subida en marzo, el euríbor lo descontará antes de que ocurra. Mi lectura es que lo importante del jueves no será la subida, sino el tono de Lagarde sobre lo que viene.
+En TechCrunch lo resumían sin rodeos: Oracle se apoya en clientes y proveedores para financiar su expansión. Brian Mulberry, de Zacks Investment Management, señala dos preocupaciones pendientes, la quema de caja y la caída inesperada de la cartera. Y añade que todo vuelve al mismo problema: la concentración en pocos clientes, empezando por OpenAI.
 
-Hay también una consecuencia en la tesorería. Según Expansión, algunas entidades como Banca March o Banco BiG han vuelto a mejorar sus depósitos a corto plazo antes de la reunión. Si tienes excedentes de caja, merece la pena comparar.
+La otra lectura llega desde Asia. Charu Chanana, de Saxo Bank, cree que los resultados tranquilizan sobre la demanda. Pero advierte que un solo informe no resuelve las dudas sobre financiación, gobierno corporativo y rentabilidad de todo el sector. En Barron's, en cambio, titulaban que la gran apuesta de Oracle empieza a dar frutos.
 
-Y no te olvides del dólar. Los tipos en Europa y Japón seguirán por debajo de los americanos. Por eso el dólar sigue cerca de máximos de casi dos años frente a muchas divisas. Y el euro está en la zona más baja desde la primavera del año pasado.
+Mi lectura es que el mercado ha dejado de premiar el crecimiento si no viene acompañado de caja. Y para alguien que trabaja en finanzas corporativas, el caso Oracle es casi un manual. Pagos anticipados, financiación de proveedores, activos aportados por el cliente: es trasladar el balance a otros. Funciona mientras los socios estén sanos.
 
-En Japón, por cierto, también se espera una subida el viernes. El propio Banco de Japón publicó esta mañana su encuesta empresarial, y la confianza de los grandes fabricantes está en máximos desde mil novecientos noventa y uno. Y en el Reino Unido la decisión está más ajustada, aunque Goldman Sachs espera una subida.
+Y eso enlaza con el contexto que contaba ayer Reuters. Barclays calcula que las seis mayores tecnológicas gastarán este año unos setecientos setenta mil millones de dólares en infraestructura de inteligencia artificial. Y bastante más el año que viene. El gasto sigue, pero el dinero para los actores más pequeños es cada vez más caro.
 
-Cambiamos de tercio, aunque enseguida verás que está todo conectado. El viernes el petróleo se desplomó. El Brent, el contrato de referencia en Europa, cayó un seis por ciento en un solo día. El contrato con entrega en febrero cerró por debajo de los ochenta y cinco dólares, en mínimos desde agosto.
+Cambiamos a Nvidia, porque esta madrugada Reuters ha publicado una exclusiva importante. Según dos fuentes, Nvidia ha comunicado a sus clientes chinos que suspende el envío de varios chips. Y no son los prohibidos, sino modelos que sí cumplen los controles de exportación estadounidenses.
 
-¿Qué pasó? Dos noticias políticas del jueves que el mercado leyó como un paso hacia el final de la guerra con Irán. La primera, en Israel. Gadi Eisenkot, antiguo jefe del ejército, sustituyó a Benjamin Netanyahu como primer ministro. Lo hizo al frente de un gobierno en minoría que la propia Reuters describe como frágil.
+Además, habría cancelado unos envíos de prueba previstos para diciembre de un chip nuevo. Reuters informó en octubre de que ByteDance, Alibaba y Tencent habían pedido de ese modelo más de tres millones de unidades. Las fuentes no explican el motivo ni la duración, y Nvidia no ha comentado.
 
-Eisenkot tiene un perfil más moderado. Según los analistas que cita Reuters, eso podría reducir la presión israelí para que Washington vuelva a bombardear Irán. Netanyahu, en cambio, venía presionando en esa dirección desde las elecciones israelíes.
+¿Por qué es relevante? Porque supone darle la vuelta a su estrategia en China. Desde dos mil veintidós, Nvidia vendía allí versiones rebajadas que cumplían las normas. Y le iba muy bien: sus ingresos de clientes chinos casi se cuadruplicaron en un año.
 
-La segunda noticia llegó del Congreso americano. La Cámara de Representantes aprobó por muy poco una resolución para frenar la guerra salvo que el Congreso la autorice. Y hay que recordar que, tras las elecciones de noviembre, los demócratas controlarán las dos cámaras a partir de enero.
+El giro llega en plena tormenta. Como te he ido contando, Jensen Huang está bajo escrutinio en el Congreso por el posible desvío de chips a China. Ayer la acción cayó cerca de un tres por ciento y arrastró al resto de Wall Street. Y el jueves comparece en el Senado el secretario de Comercio, Howard Lutnick, precisamente por este asunto.
 
-Pero cuidado con dar la guerra por terminada. Vandana Hari, de Vanda Insights, lo matiza bien. Cree que el cambio en Israel puede rebajar la presión sobre Trump. Pero advierte de que no reduce la amenaza creciente sobre los petroleros en el estrecho de Ormuz.
+Lo que yo vigilaría aquí es si la suspensión es un gesto para calmar a Washington antes del jueves o algo más duradero. Si fuera lo segundo, una fuente de crecimiento muy importante de Nvidia quedaría en el aire. No he podido confirmar cuál de las dos cosas es.
 
-Y el fin de semana le ha dado la razón. Los hutíes de Yemen dicen haber atacado el puerto saudí de Yeda y una estación de bombeo de un oleoducto. Irán asegura que cinco petroleros chocaron con minas en Ormuz, algo que el mando militar estadounidense niega. Y Trump ha amenazado con vetar el presupuesto de defensa si limita su margen de acción en Irán.
+Y esto nos lleva a Florida. Esta noche, al cierre de la cumbre del G veinte en Miami, Trump y Xi Jinping cenan juntos. Es su cuarto encuentro este año. Y sobre la mesa está la tregua comercial firmada hace un año, que caduca el diez de enero.
 
-Resultado: esta mañana el crudo rebota algo más de un uno por ciento. Toshitaka Tazawa, de Fujitomi Securities, cree que el mercado ya ha digerido las noticias políticas. Y añade que ahora pesa otra preocupación: que la subida de tipos frene el crecimiento y, con él, la demanda de petróleo.
+Esa tregua es importante. Limita los aranceles de Trump a los productos chinos y ha permitido que vuelvan a llegar las tierras raras chinas, que Pekín había cortado en plena escalada. Si no se prorroga, el año empezaría con un nuevo frente comercial abierto.
 
-Hay un dato más que va en dirección contraria. La Agencia Internacional de la Energía ha recortado en más de un tercio el exceso de oferta que esperaba para el año que viene. Es decir, el mercado podría estar menos sobrado de crudo de lo que se pensaba.
+Ayer, en la apertura de la cumbre, quedó clara la distancia. Trump defendió sus aranceles como motor de la inversión en Estados Unidos. Y Xi, que habló justo después, respondió que el proteccionismo no protege industrias ni empleos. Pidió un comercio sin trabas.
 
-Lo que yo vigilaría aquí es la relación con lo anterior. Si el petróleo se mantiene en estos niveles, la inflación energética se irá moderando. Y eso daría argumentos a quienes piensan que el BCE puede parar tras el jueves. Para una empresa española con mucho gasto energético, sería un alivio doble.
+Aun así, la Casa Blanca rebaja expectativas. Un alto funcionario explicó que la cena será más un repaso de lo acordado que una negociación. Se mostró confiado en que la tregua se prorrogará si China cumple sus compromisos. Trump llegó a decir la semana pasada que la extenderían, aunque no lo repitió el fin de semana.
 
-Vamos con la inteligencia artificial, y con la continuación de lo que te contaba el viernes sobre Nscale. El viernes hubo respiro: los fabricantes de chips recuperaron buena parte de lo perdido el jueves. Pero las llamadas neoclouds, como CoreWeave, siguieron cayendo. Y Nvidia cerró la semana con pérdidas de más de un ocho por ciento.
+Thomas Duesterberg, del Instituto Hudson, no espera gran cosa. Cree que ambos preferirán vender una imagen de fuerza y cooperación antes que una ruptura. Pero recuerda que Trump tiene ahora más presión interna para endurecerse con China, por las elecciones y por el escándalo de Nvidia.
 
-Pongámoslo en perspectiva. Según Reuters, Nvidia ha perdido casi la mitad de su valor desde su máximo de octubre. Eso equivale aproximadamente al producto interior bruto de Italia.
+Y hay un dato de esta misma mañana que da contexto. China ha publicado sus cifras de noviembre y son flojas. Las ventas minoristas apenas crecieron, y la inversión acumula una caída de casi el nueve por ciento en lo que va de año. La industria también creció menos de lo previsto.
 
-Esta noche, tras el cierre de Wall Street, presenta resultados Oracle. Es uno de los grandes constructores de centros de datos para inteligencia artificial, y también uno de los más endeudados. Morningstar señala dos cosas a vigilar: si su plan de financiación sigue intacto y si la nueva capacidad llega a tiempo.
+Lynn Song, economista de ING para China, lo interpreta como una falta de confianza en casi todos los sectores. Y en Capital Economics advierten de otra cosa: China depende tanto de la demanda exterior que el enfriamiento de la inteligencia artificial pesará en su industria el año que viene.
 
-La lógica es la misma que con Nscale. Si las obras se retrasan, llegan menos ingresos y hace falta más deuda, justo cuando los tipos suben. Matt Orton, de Raymond James, dice que el mercado tiene un problema de ánimo y que está preparado para que todo salga mal. Nick Giorgi, de Alpine Macro, cree que hoy no le da a la inteligencia artificial el beneficio de la duda.
+¿Qué significa esto para Europa? Reuters recuerda que la Unión Europea estudia medidas comerciales más duras contra China. Mi lectura es que una China con poca demanda interna seguirá buscando colocar fuera lo que produce. Si Estados Unidos cierra puertas, Europa es el destino natural. Y eso afecta a la industria española que compite con importaciones chinas.
 
-Y el jueves hay otro capítulo. El secretario de Comercio, Howard Lutnick, comparece ante el Senado por el control de las exportaciones de chips de Nvidia a China. El senador republicano Thom Tillis dijo ayer que todos los caminos llevan a Lutnick. Dan Ives, de Yorkville Ives, va más lejos y cree que esa audiencia puede pesar en el futuro de Jensen Huang al frente de Nvidia.
+Antes de ir a España, un apunte sobre divisas que te afecta directamente. El euro bajó ayer por debajo de uno coma cero ocho dólares, en mínimos desde marzo del año pasado. El dólar sigue funcionando como refugio cada vez que la bolsa tiembla. Si tu empresa importa en dólares, conviene revisar coberturas antes del BCE del jueves.
 
-Vamos con España. El Ibex cayó un uno por ciento el viernes y cerró la semana con pérdidas, aunque salvó los diecinueve mil puntos. Cinco Días lo explica bien: la bolsa española, que había resistido, acabó contagiándose de las dudas sobre la inteligencia artificial y los tipos.
+Vamos con España. El Ibex cerró ayer prácticamente plano, con una ligera caída, y suma cuatro sesiones seguidas a la baja. Telefónica fue de lo mejor del día. En Europa la noticia empresarial fue Stellantis, que se hundió tras anunciar recortes de producción en nueve plantas.
 
-En lo político, hoy a las diez Pedro Sánchez y Alberto Núñez Feijóo se reúnen en la Moncloa para empezar el traspaso de poderes. La investidura está prevista para mediados de enero. Y ya hay sectores pidiendo cosas al nuevo Gobierno: BlackRock reclama, en Expansión, que se mantenga la nueva cuenta de ahorro e inversión.
+En lo político, la reunión entre Pedro Sánchez y Alberto Núñez Feijóo en la Moncloa duró más de dos horas. Según fuentes de Moncloa, en un clima de cordialidad. Acordaron un equipo para el traspaso de poderes, que por parte del Gobierno encabezará el jefe de gabinete de Sánchez, Diego Rubio.
 
-La página de hechos relevantes de la CNMV no me ha mostrado nada nuevo desde el viernes. Y como es lunes, repaso de startups de la semana. La más destacada es barcelonesa: Factorial ha acordado comprar Kenjo, una empresa de recursos humanos de Berlín, y Agyn, especializada en agentes de inteligencia artificial. Con la primera gana peso en Alemania; con la segunda abre un laboratorio de inteligencia artificial en Barcelona que empezará por la nómina.
+La página de hechos relevantes de la CNMV no me muestra comunicaciones nuevas en los últimos tres días. Y en startups, hoy no he encontrado nada que merezca la pena contarte.
 
-Y en Madrid, Dimas Gimeno, el expresidente de El Corte Inglés, busca hasta treinta millones de euros para su proyecto de tiendas Wow. Entre sus planes está abrir su primera tienda en Barcelona.
+Para cerrar, lo que conviene vigilar. Esta tarde se publican los precios de producción de Estados Unidos, que darán pistas sobre la inflación y sobre la Reserva Federal. Esta noche, la cena entre Trump y Xi, y cualquier señal sobre la tregua. Y el jueves, el día grande: el BCE, Lutnick en el Senado y los resultados de Micron.
 
-Para cerrar, lo que conviene vigilar. Hoy, los resultados de Oracle esta noche, que dirán mucho sobre el ánimo con la inteligencia artificial. Y el jueves, el día grande: el BCE y el tono de Lagarde sobre marzo, el Banco de Inglaterra y la comparecencia de Lutnick, todo en la misma jornada.
-
-Gracias por escucharme. Que tengas un buen lunes y buena semana. Mañana, más.
+Gracias por escucharme. Que tengas un buen martes. Mañana, más.
