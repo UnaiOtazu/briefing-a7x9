@@ -1,65 +1,71 @@
-Buenos días, es martes quince de diciembre. Ayer te decía que la noche de Oracle iba a ser un examen para la inteligencia artificial. Pues ya tenemos la nota, y es más ambigua de lo que parece.
+Buenos días, es miércoles dieciséis de diciembre. Ayer te contaba que Oracle iba a ser el examen de la inteligencia artificial. Pues Oracle aprobó con nota en bolsa, y aun así Wall Street tuvo un día malo.
 
-Hoy hablamos sobre todo de eso. También de un movimiento sorprendente de Nvidia con China, que conecta con la cena de esta noche entre Trump y Xi Jinping en Florida. Y de por qué esa cena importa más de lo que sugiere el protocolo.
+Hoy el gran tema es ese: un mercado que ya no se mueve solo por la inteligencia artificial, sino sobre todo por los tipos de interés. Después hablamos del ciberataque a Redsys, que ayer castigó a la banca española. Y cerramos con la cena entre Trump y Xi.
 
-Empezamos por Oracle. Sobre el papel, los resultados fueron buenos. Los ingresos del trimestre crecieron casi un cuarenta por ciento y superaron lo que esperaba el mercado. El negocio de infraestructura en la nube, el que alquila capacidad de cálculo para inteligencia artificial, más que se duplicó.
+Empecemos por lo que pasó ayer en Nueva York. El S and P quinientos y el Dow Jones cerraron en su nivel más bajo desde abril. Cayeron los once sectores del índice, sin excepción. Y el Dow encadena cinco sesiones a la baja y ya pierde en el conjunto del año.
 
-Y la previsión para el próximo trimestre también quedó por encima del consenso. Así que, ¿por qué no hubo fiesta? La acción subió algo en el mercado fuera de hora, pero poco. Y esta mañana las bolsas asiáticas han caído a mínimos de tres semanas.
+Lo curioso es que el día empezó bien. Oracle subió cerca de un diez por ciento, gracias a su previsión de ingresos y a los nuevos contratos firmados con Google y Meta. Pero ese optimismo no contagió al resto de tecnológicas. Y por la tarde todo se dio la vuelta.
 
-Para entenderlo hay que recordar qué es lo que el mercado le pregunta a Oracle. No le pregunta si vende. Le pregunta si puede pagar lo que está construyendo. Oracle se ha endeudado mucho para levantar centros de datos, y su deuda ronda ya los ciento treinta y cinco mil millones de dólares.
+¿Qué pasó? Para entenderlo hay que recordar en qué punto está la Reserva Federal. Este año la Fed no ha bajado tipos, los ha subido. Lo hizo en septiembre y otra vez la semana pasada, hasta una horquilla de entre el cuatro y el cuatro y cuarto por ciento.
 
-Y en este trimestre hubo dos datos que no gustaron. El primero, la cartera de contratos firmados pendientes de facturar. Bajó respecto al trimestre anterior, hasta unos seiscientos treinta y ocho mil millones. Los analistas esperaban que subiera.
+¿Y por qué sube tipos? Por la inflación. El encarecimiento del petróleo tras la guerra con Irán ha dejado los precios muy por encima del objetivo. Y la propia Fed ya anticipa al menos otras dos subidas el año que viene.
 
-La explicación de la empresa tiene interés. Su directora financiera, Hilary Maxson, dijo que tuvieron que retirar algunos contratos por una nueva norma del Departamento de Comercio. Esa norma exige licencias para dar acceso a chips avanzados en centros de datos que sirven a grandes clientes chinos. Y aun así firmaron contratos nuevos con Google, Meta y otros por unos cuarenta y dos mil millones.
+Ayer habló John Williams, el presidente de la Fed de Nueva York, que es una de las voces que más pesan dentro del banco central. Dijo que la inflación es persistentemente demasiado alta y que los riesgos apuntan al alza. Y añadió que la economía, si acaso, se está fortaleciendo.
 
-El segundo dato es la caja. En el trimestre, Oracle quemó unos veinticuatro mil millones de dólares de flujo de caja libre. La empresa lo atribuye a que adelantó obras para entregar capacidad antes de tiempo. De hecho, ha terminado su gran campus de Abilene, en Texas.
+Lo más llamativo fue el calendario. Williams cree ahora que la inflación no volverá al dos por ciento hasta dos mil veintinueve. Hace solo un mes hablaba de dos mil veintiocho. Es decir, la Fed se ve más tiempo luchando contra los precios.
 
-Aquí viene lo que yo creo que es la parte más reveladora del día. Oracle asegura que tiene financiado todo su plan de inversión hasta dos mil treinta, sin ampliar capital ni emitir deuda nueva salvo refinanciaciones. ¿Cómo lo consigue? Apoyándose en clientes y proveedores.
+La reacción no tardó. Goldman Sachs ha adelantado esta madrugada su previsión de la próxima subida de tipos de marzo a enero. Según explica en su nota, el discurso de Williams sugiere que la cúpula de la Fed ya no quiere ir subiendo una reunión sí y otra no. El mercado de futuros da ya una probabilidad de más del ochenta por ciento a esa subida de enero.
 
-Según explicó la compañía, va a diferir más de cien mil millones de salidas de caja. Una parte son pagos anticipados de clientes. Otra, equipos que aportan los propios clientes. Y otra, financiación de proveedores. Maxson anunció una línea comprometida de un proveedor de casi dieciséis mil millones, pero no dijo cuál.
+Y aquí está lo interesante, porque el otro gran movimiento del día parece ir en sentido contrario. El petróleo cayó a su nivel más bajo en cuatro meses. El Brent, el contrato de futuros de referencia en Europa, cerró en torno a ochenta y tres dólares por barril.
 
-En TechCrunch lo resumían sin rodeos: Oracle se apoya en clientes y proveedores para financiar su expansión. Brian Mulberry, de Zacks Investment Management, señala dos preocupaciones pendientes, la quema de caja y la caída inesperada de la cartera. Y añade que todo vuelve al mismo problema: la concentración en pocos clientes, empezando por OpenAI.
+Un petróleo más barato debería aliviar la inflación, ¿no? En parte sí. Pero ayer se leyó como una mala señal. Tamas Varga, de la consultora PVM, lo explica así: el mercado percibe que el año que viene sobrará crudo porque la oferta crecerá más que el consumo. Y apunta que la propia inflación está frenando la demanda.
 
-La otra lectura llega desde Asia. Charu Chanana, de Saxo Bank, cree que los resultados tranquilizan sobre la demanda. Pero advierte que un solo informe no resuelve las dudas sobre financiación, gobierno corporativo y rentabilidad de todo el sector. En Barron's, en cambio, titulaban que la gran apuesta de Oracle empieza a dar frutos.
+O sea, el petróleo no cae porque se haya resuelto la tensión en Oriente Próximo. De hecho, ayer siguieron los incidentes con petroleros en el estrecho de Ormuz. Cae porque se teme una economía mundial más floja. Y por eso las petroleras fueron las que más cayeron en Wall Street.
 
-Mi lectura es que el mercado ha dejado de premiar el crecimiento si no viene acompañado de caja. Y para alguien que trabaja en finanzas corporativas, el caso Oracle es casi un manual. Pagos anticipados, financiación de proveedores, activos aportados por el cliente: es trasladar el balance a otros. Funciona mientras los socios estén sanos.
+Hay un tercer ingrediente, del que te hablo casi a diario: Nvidia. Ayer cayó en torno a un tres y medio por ciento, tras la exclusiva de Reuters sobre la suspensión de envíos de chips a China. La acción ya vale la mitad que en su máximo de octubre.
 
-Y eso enlaza con el contexto que contaba ayer Reuters. Barclays calcula que las seis mayores tecnológicas gastarán este año unos setecientos setenta mil millones de dólares en infraestructura de inteligencia artificial. Y bastante más el año que viene. El gasto sigue, pero el dinero para los actores más pequeños es cada vez más caro.
+Jamie McGeever, columnista de Reuters, añade una señal que conviene no perder de vista: el crédito. Los diferenciales de los bonos basura con mejor calificación se han ensanchado bastante desde que la Fed empezó a subir tipos en septiembre. Su lectura es que la tensión ya no se queda en las empresas más débiles, sino que se extiende.
 
-Cambiamos a Nvidia, porque esta madrugada Reuters ha publicado una exclusiva importante. Según dos fuentes, Nvidia ha comunicado a sus clientes chinos que suspende el envío de varios chips. Y no son los prohibidos, sino modelos que sí cumplen los controles de exportación estadounidenses.
+Él mismo matiza que el consenso sigue siendo optimista y que esos niveles están lejos de los de dos mil veintidós. Pero el coste del capital empieza a morder. Y eso enlaza directamente con la inteligencia artificial, que se ha financiado en buena parte con deuda.
 
-Además, habría cancelado unos envíos de prueba previstos para diciembre de un chip nuevo. Reuters informó en octubre de que ByteDance, Alibaba y Tencent habían pedido de ese modelo más de tres millones de unidades. Las fuentes no explican el motivo ni la duración, y Nvidia no ha comentado.
+¿Cómo lo ven los estrategas? Hay división clara. JPMorgan y Jefferies han recortado sus objetivos para el S and P quinientos a final del año que viene. JPMorgan habla de un mercado en modo descubrimiento de beneficios y no descarta una ligera recesión de beneficios en dos mil veintiocho.
 
-¿Por qué es relevante? Porque supone darle la vuelta a su estrategia en China. Desde dos mil veintidós, Nvidia vendía allí versiones rebajadas que cumplían las normas. Y le iba muy bien: sus ingresos de clientes chinos casi se cuadruplicaron en un año.
+En Capital Economics van más lejos: creen que el boom bursátil de la inteligencia artificial ya ha tocado techo. Y prevén más caídas el año que viene en los índices más tecnológicos, como el de Estados Unidos, Corea o Taiwán.
 
-El giro llega en plena tormenta. Como te he ido contando, Jensen Huang está bajo escrutinio en el Congreso por el posible desvío de chips a China. Ayer la acción cayó cerca de un tres por ciento y arrastró al resto de Wall Street. Y el jueves comparece en el Senado el secretario de Comercio, Howard Lutnick, precisamente por este asunto.
+En el otro lado está Mike Wilson, de Morgan Stanley. Su equipo sostiene que ya hemos visto el pico del tono duro de la Fed, al menos en el ritmo de subidas. Y recomienda aprovechar las caídas para comprar. HSBC y Oppenheimer también siguen esperando fuertes subidas para dos mil veintisiete.
 
-Lo que yo vigilaría aquí es si la suspensión es un gesto para calmar a Washington antes del jueves o algo más duradero. Si fuera lo segundo, una fuente de crecimiento muy importante de Nvidia quedaría en el aire. No he podido confirmar cuál de las dos cosas es.
+Esta mañana, Asia ha vuelto a abrir con fuertes caídas, hasta mínimos de más de ocho meses. Después han aparecido compradores y gran parte de las pérdidas se han recortado. Los futuros europeos, en cambio, apuntan a una apertura en negativo.
 
-Y esto nos lleva a Florida. Esta noche, al cierre de la cumbre del G veinte en Miami, Trump y Xi Jinping cenan juntos. Es su cuarto encuentro este año. Y sobre la mesa está la tregua comercial firmada hace un año, que caduca el diez de enero.
+Mi lectura es que el mercado ha cambiado de pregunta. Durante meses la duda era si la inteligencia artificial daría beneficios. Ahora la duda es cuánto costará financiarla con tipos más altos durante más tiempo. Y esa segunda pregunta afecta a todas las empresas, no solo a las tecnológicas.
 
-Esa tregua es importante. Limita los aranceles de Trump a los productos chinos y ha permitido que vuelvan a llegar las tierras raras chinas, que Pekín había cortado en plena escalada. Si no se prorroga, el año empezaría con un nuevo frente comercial abierto.
+Para alguien en finanzas corporativas en España, hay dos derivadas prácticas. La primera, el dólar. Ayer el euro llegó a caer a su nivel más bajo desde marzo del año pasado frente al dólar. La segunda, el coste de refinanciar deuda, que no va a abaratarse pronto.
 
-Ayer, en la apertura de la cumbre, quedó clara la distancia. Trump defendió sus aranceles como motor de la inversión en Estados Unidos. Y Xi, que habló justo después, respondió que el proteccionismo no protege industrias ni empleos. Pidió un comercio sin trabas.
+Y aquí entra Europa. Mañana jueves se reúne el Banco Central Europeo, y el consenso de analistas espera una subida de un cuarto de punto. Llevaría la facilidad de depósito al dos coma setenta y cinco por ciento. Será además la penúltima rueda de prensa de Christine Lagarde, a quien sustituirá Pablo Hernández de Cos en febrero. Como recuerda Morningstar, la subida está descontada, así que lo importante será lo que se diga sobre marzo y después.
 
-Aun así, la Casa Blanca rebaja expectativas. Un alto funcionario explicó que la cena será más un repaso de lo acordado que una negociación. Se mostró confiado en que la tregua se prorrogará si China cumple sus compromisos. Trump llegó a decir la semana pasada que la extenderían, aunque no lo repitió el fin de semana.
+Cambiamos de tercio, y nos vamos a España. Redsys, la empresa que gestiona la infraestructura de pagos con tarjeta en España, reconoció el lunes por la noche un ciberataque. Ocurrió entre el veintisiete y el treinta de noviembre, en pleno Black Friday.
 
-Thomas Duesterberg, del Instituto Hudson, no espera gran cosa. Cree que ambos preferirán vender una imagen de fuerza y cooperación antes que una ruptura. Pero recuerda que Trump tiene ahora más presión interna para endurecerse con China, por las elecciones y por el escándalo de Nvidia.
+Según la propia Redsys, quedaron expuestos los datos de unas quinientas mil tarjetas. Y no solo el número: también la fecha de caducidad y el código de seguridad. Afectó a compras online en las que el cliente teclea los datos de su tarjeta. No a pagos en tienda ni a Bizum.
 
-Y hay un dato de esta misma mañana que da contexto. China ha publicado sus cifras de noviembre y son flojas. Las ventas minoristas apenas crecieron, y la inversión acumula una caída de casi el nueve por ciento en lo que va de año. La industria también creció menos de lo previsto.
+Como cuenta El País, Redsys es propiedad de los propios bancos españoles. Según fuentes bancarias, algo menos de cuatrocientas mil de esas tarjetas son de entidades españolas. El resto serían de bancos extranjeros, fintech y grandes cadenas.
 
-Lynn Song, economista de ING para China, lo interpreta como una falta de confianza en casi todos los sectores. Y en Capital Economics advierten de otra cosa: China depende tanto de la demanda exterior que el enfriamiento de la inteligencia artificial pesará en su industria el año que viene.
+Las entidades aseguran que no han registrado ningún fraude asociado al ataque. Y cada una está actuando a su manera. Expansión explica que BBVA y Santander han bloqueado operaciones sospechosas, mientras que CaixaBank no ha bloqueado ninguna tarjeta. Kutxabank, en cambio, ha optado por sustituir todas las potencialmente afectadas.
 
-¿Qué significa esto para Europa? Reuters recuerda que la Unión Europea estudia medidas comerciales más duras contra China. Mi lectura es que una China con poca demanda interna seguirá buscando colocar fuera lo que produce. Si Estados Unidos cierra puertas, Europa es el destino natural. Y eso afecta a la industria española que compite con importaciones chinas.
+La parte más polémica es el retraso en contarlo, de unas dos semanas. Redsys lo justifica por seguridad, para no dar a los delincuentes una ventana para lanzar campañas de fraude. Y asegura que informó a tiempo al Banco de España y a la Agencia de Protección de Datos. Asociaciones de consumidores como ADICAE piden explicaciones sobre esos plazos.
 
-Antes de ir a España, un apunte sobre divisas que te afecta directamente. El euro bajó ayer por debajo de uno coma cero ocho dólares, en mínimos desde marzo del año pasado. El dólar sigue funcionando como refugio cada vez que la bolsa tiembla. Si tu empresa importa en dólares, conviene revisar coberturas antes del BCE del jueves.
+En bolsa, la reacción fue clara. La banca fue el gran lastre del Ibex, que cerró con una caída cercana al uno por ciento. Unicaja, Bankinter, CaixaBank y BBVA cayeron con fuerza, aunque en el caso de Unicaja también pesó el descuento de un dividendo.
 
-Vamos con España. El Ibex cerró ayer prácticamente plano, con una ligera caída, y suma cuatro sesiones seguidas a la baja. Telefónica fue de lo mejor del día. En Europa la noticia empresarial fue Stellantis, que se hundió tras anunciar recortes de producción en nueve plantas.
+¿Por qué importa más allá de las tarjetas? Porque el regulador ya estaba preocupado. Según El País, el BCE ha intensificado la vigilancia sobre ciberseguridad y planea una oleada de inspecciones. Su temor es que los nuevos modelos de inteligencia artificial faciliten encontrar y explotar vulnerabilidades.
 
-En lo político, la reunión entre Pedro Sánchez y Alberto Núñez Feijóo en la Moncloa duró más de dos horas. Según fuentes de Moncloa, en un clima de cordialidad. Acordaron un equipo para el traspaso de poderes, que por parte del Gobierno encabezará el jefe de gabinete de Sánchez, Diego Rubio.
+Lo que yo vigilaría aquí no es tanto el coste directo, que de momento parece contenido. Es la factura de la ciberseguridad. En Reuters, Mike Dolan advertía ayer de que el coste de defenderse puede comerse parte de los beneficios de la inteligencia artificial. Y si diriges las finanzas de una empresa con venta online, es buen momento para preguntar a tu proveedor de pagos qué ha cambiado.
 
-La página de hechos relevantes de la CNMV no me muestra comunicaciones nuevas en los últimos tres días. Y en startups, hoy no he encontrado nada que merezca la pena contarte.
+Un apunte breve sobre China. La cena de anoche entre Trump y Xi Jinping en Miami duró unas dos horas y media. Y terminó sin declaraciones de ninguno de los dos. Así que seguimos sin saber si se prorrogará la tregua comercial, que caduca el diez de enero. Cuando haya algo concreto, te lo cuento.
 
-Para cerrar, lo que conviene vigilar. Esta tarde se publican los precios de producción de Estados Unidos, que darán pistas sobre la inflación y sobre la Reserva Federal. Esta noche, la cena entre Trump y Xi, y cualquier señal sobre la tregua. Y el jueves, el día grande: el BCE, Lutnick en el Senado y los resultados de Micron.
+Más cosas de España. La inflación de noviembre se confirmó en el cuatro por ciento, su nivel más bajo desde julio, gracias al abaratamiento de los carburantes. Sigue siendo el doble del objetivo del BCE, pero la tendencia ayuda.
 
-Gracias por escucharme. Que tengas un buen martes. Mañana, más.
+En empresas, Santander prevé superar los quince mil millones de euros de beneficio subyacente este año. Y lanza una oferta de canje por el diez por ciento de su filial brasileña que todavía no controla. Acerinox fue el mejor valor del Ibex, por sus planes de sacar a bolsa en Estados Unidos su filial North American Stainless.
+
+La página de hechos relevantes de la CNMV no me ha devuelto comunicaciones de los últimos tres días, así que no he podido revisarla. Y en startups, hoy no he encontrado nada con peso suficiente para contártelo.
+
+Para cerrar, lo que conviene vigilar. Hoy se publican los índices PMI de diciembre en Europa y Estados Unidos, y las ventas minoristas americanas, que dirán si la economía aguanta las subidas de tipos. Y mañana llega el BCE, en una semana en la que el Banco de Inglaterra y el Banco de Japón también tienen una subida de tipos sobre la mesa.
+
+Gracias por escucharme. Que tengas un buen miércoles. Mañana, más.
