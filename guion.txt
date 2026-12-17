@@ -1,71 +1,63 @@
-Buenos días, es miércoles dieciséis de diciembre. Ayer te contaba que Oracle iba a ser el examen de la inteligencia artificial. Pues Oracle aprobó con nota en bolsa, y aun así Wall Street tuvo un día malo.
+Buenos días, es jueves diecisiete de diciembre. Ayer te decía que el mercado había cambiado de pregunta, y que ahora todo gira alrededor de los tipos de interés. Pues hoy llega el gran examen de esa pregunta.
 
-Hoy el gran tema es ese: un mercado que ya no se mueve solo por la inteligencia artificial, sino sobre todo por los tipos de interés. Después hablamos del ciberataque a Redsys, que ayer castigó a la banca española. Y cerramos con la cena entre Trump y Xi.
+En las próximas horas suben tipos el Banco Central Europeo y el Banco de Inglaterra, y mañana lo hará el Banco de Japón. Ese es el gran tema del día. Después hablamos del rebote de Wall Street gracias a los chips. Y en España, de la quinta caída seguida del Ibex y de un ajuste contable de Ferrovial que tiene mucho que ver con todo esto.
 
-Empecemos por lo que pasó ayer en Nueva York. El S and P quinientos y el Dow Jones cerraron en su nivel más bajo desde abril. Cayeron los once sectores del índice, sin excepción. Y el Dow encadena cinco sesiones a la baja y ya pierde en el conjunto del año.
+Empecemos por Fráncfort. El BCE anunciará su decisión a las dos y cuarto de la tarde, hora española. Y aquí no hay suspense. Los setenta y tres analistas consultados por Reuters esperan una subida de un cuarto de punto. Eso dejaría la facilidad de depósito en el dos coma setenta y cinco por ciento.
 
-Lo curioso es que el día empezó bien. Oracle subió cerca de un diez por ciento, gracias a su previsión de ingresos y a los nuevos contratos firmados con Google y Meta. Pero ese optimismo no contagió al resto de tecnológicas. Y por la tarde todo se dio la vuelta.
+Para entender por qué sube, hay que volver al origen de todo esto: la guerra con Irán. El encarecimiento del petróleo y del gas disparó la inflación en la zona euro hasta el doble del objetivo. Y el BCE, que empezó el año con los tipos en el dos por ciento, empezó a subirlos en junio. Luego repitió en septiembre, y hoy cierra el año con la tercera subida.
 
-¿Qué pasó? Para entenderlo hay que recordar en qué punto está la Reserva Federal. Este año la Fed no ha bajado tipos, los ha subido. Lo hizo en septiembre y otra vez la semana pasada, hasta una horquilla de entre el cuatro y el cuatro y cuarto por ciento.
+Hay un matiz importante que explica Expansión. Hasta ahora se consideraba que los tipos estaban en terreno neutral, ni frenando ni empujando la economía. Con este nivel, el propio BCE entiende que entra en terreno restrictivo. Es decir, empieza a enfriar la actividad de forma deliberada.
 
-¿Y por qué sube tipos? Por la inflación. El encarecimiento del petróleo tras la guerra con Irán ha dejado los precios muy por encima del objetivo. Y la propia Fed ya anticipa al menos otras dos subidas el año que viene.
+¿Y por qué apretar ahora, si la economía ya se está frenando? Esa es exactamente la discusión. Por un lado, la inflación bajó en noviembre al tres coma siete por ciento, algo menos de lo previsto. El Brent ha caído mucho desde los máximos de octubre. Y el crecimiento de la zona euro se ha moderado claramente, con Francia en apuros y Alemania perdiendo fuelle.
 
-Ayer habló John Williams, el presidente de la Fed de Nueva York, que es una de las voces que más pesan dentro del banco central. Dijo que la inflación es persistentemente demasiado alta y que los riesgos apuntan al alza. Y añadió que la economía, si acaso, se está fortaleciendo.
+Por otro lado, los más duros del consejo no quieren bajar la guardia. Joachim Nagel, presidente del Bundesbank, lo dice sin rodeos: hay que ir a una política monetaria más restrictiva. Y el BCE ya ha avisado de que subirá su previsión de inflación para el año que viene.
 
-Lo más llamativo fue el calendario. Williams cree ahora que la inflación no volverá al dos por ciento hasta dos mil veintinueve. Hace solo un mes hablaba de dos mil veintiocho. Es decir, la Fed se ve más tiempo luchando contra los precios.
+Así que lo importante hoy no es la subida, que está descontada. Lo importante es qué dice Christine Lagarde sobre lo que viene después. Y ahí los analistas están partidos casi por la mitad.
 
-La reacción no tardó. Goldman Sachs ha adelantado esta madrugada su previsión de la próxima subida de tipos de marzo a enero. Según explica en su nota, el discurso de Williams sugiere que la cúpula de la Fed ya no quiere ir subiendo una reunión sí y otra no. El mercado de futuros da ya una probabilidad de más del ochenta por ciento a esa subida de enero.
+En BNP Paribas creen que Lagarde no repetirá su frase de octubre, aquella de que la dirección del viaje está clara. Su argumento es que no tiene sentido atar las manos a su sucesor. Si la repite, dicen, sería una sorpresa dura. Greg Fuzesi, de JPMorgan, lo ve de otra manera: cree que las nuevas previsiones indican que la dirección sigue siendo al alza.
 
-Y aquí está lo interesante, porque el otro gran movimiento del día parece ir en sentido contrario. El petróleo cayó a su nivel más bajo en cuatro meses. El Brent, el contrato de futuros de referencia en Europa, cerró en torno a ochenta y tres dólares por barril.
+En el bando contrario están ING y Pimco. Los analistas de ING no ven necesarias más subidas el año que viene, y lo resumen con una frase muy gráfica: harán más mal que bien. Konstantin Veit, de Pimco, añade que los argumentos a favor de una pausa están ganando fuerza.
 
-Un petróleo más barato debería aliviar la inflación, ¿no? En parte sí. Pero ayer se leyó como una mala señal. Tamas Varga, de la consultora PVM, lo explica así: el mercado percibe que el año que viene sobrará crudo porque la oferta crecerá más que el consumo. Y apunta que la propia inflación está frenando la demanda.
+Y el mercado está igual de dividido. Según recoge El País, los futuros dan una probabilidad de algo más del sesenta por ciento a otra subida entre enero y marzo. Poco más que lanzar una moneda al aire.
 
-O sea, el petróleo no cae porque se haya resuelto la tensión en Oriente Próximo. De hecho, ayer siguieron los incidentes con petroleros en el estrecho de Ormuz. Cae porque se teme una economía mundial más floja. Y por eso las petroleras fueron las que más cayeron en Wall Street.
+Y aquí entra un nombre español. Ayer, los líderes europeos nombraron oficialmente a Pablo Hernández de Cos como próximo presidente del BCE. Tomará posesión el ocho de febrero. Como cuenta El Mundo, logró un apoyo unánime, incluido el de los Países Bajos, cuyo candidato era su rival. En su comparecencia ante el Parlamento Europeo se presentó como un halcón dispuesto a actuar con contundencia contra la inflación.
 
-Hay un tercer ingrediente, del que te hablo casi a diario: Nvidia. Ayer cayó en torno a un tres y medio por ciento, tras la exclusiva de Reuters sobre la suspensión de envíos de chips a China. La acción ya vale la mitad que en su máximo de octubre.
+Eso significa que la decisión sobre marzo, la primera reunión que presidirá, será suya. Por eso Lagarde intentará hoy no comprometer nada. Mi lectura es que De Cos llega con un incentivo para demostrar dureza, precisamente por ser del sur de Europa. Pero hereda una economía más fría de lo que esperaba el propio BCE.
 
-Jamie McGeever, columnista de Reuters, añade una señal que conviene no perder de vista: el crédito. Los diferenciales de los bonos basura con mejor calificación se han ensanchado bastante desde que la Fed empezó a subir tipos en septiembre. Su lectura es que la tensión ya no se queda en las empresas más débiles, sino que se extiende.
+¿Qué significa esto para ti, si trabajas en finanzas corporativas en España? Primero, que el coste de la deuda variable seguirá alto un buen tiempo. Si hoy Lagarde mantiene la puerta abierta, el euríbor lo notará rápido. Segundo, el tipo de cambio: el euro ha perdido los uno coma cero siete dólares, en mínimos de casi dos años, y una Lagarde más suave lo debilitaría todavía más.
 
-Él mismo matiza que el consenso sigue siendo optimista y que esos niveles están lejos de los de dos mil veintidós. Pero el coste del capital empieza a morder. Y eso enlaza directamente con la inteligencia artificial, que se ha financiado en buena parte con deuda.
+Media hora antes que el BCE, a la una de la tarde, decide el Banco de Inglaterra. Y allí el dilema es todavía más incómodo. Se espera una segunda subida en seis semanas, pero justo esta semana los datos han dado la vuelta: el paro sube, la actividad privada casi se ha parado y la inflación de noviembre salió más baja de lo que esperaba el propio banco.
 
-¿Cómo lo ven los estrategas? Hay división clara. JPMorgan y Jefferies han recortado sus objetivos para el S and P quinientos a final del año que viene. JPMorgan habla de un mercado en modo descubrimiento de beneficios y no descarta una ligera recesión de beneficios en dos mil veintiocho.
+Por eso la votación puede ser muy ajustada. La mayoría de economistas consultados por Reuters prevé un cinco a cuatro. Zara Nokes, de JPMorgan Asset Management, cree que subir sería directamente un error. Matt Swannell, del ITEM Club, piensa que subirán igualmente para no sorprender a un mercado que ya lo da por hecho.
 
-En Capital Economics van más lejos: creen que el boom bursátil de la inteligencia artificial ya ha tocado techo. Y prevén más caídas el año que viene en los índices más tecnológicos, como el de Estados Unidos, Corea o Taiwán.
+Y mañana, el Banco de Japón cerrará la ronda llevando sus tipos al nivel más alto en treinta y un años. Desde Reuters lo resumen así: cuatro bancos centrales, tres sustos de crecimiento y pocas palomas nerviosas. Mientras tanto, el dólar sigue cerca de máximos de casi dos años. Según datos de Bank of America, apostar por el dólar es ya la operación más concurrida entre los inversores por primera vez en tres años.
 
-En el otro lado está Mike Wilson, de Morgan Stanley. Su equipo sostiene que ya hemos visto el pico del tono duro de la Fed, al menos en el ritmo de subidas. Y recomienda aprovechar las caídas para comprar. HSBC y Oppenheimer también siguen esperando fuertes subidas para dos mil veintisiete.
+Cambiamos de tercio, y volvemos a Wall Street. Ayer te contaba que el S and P quinientos había cerrado en mínimos desde abril. Pues anoche rebotó con fuerza, con su mayor subida desde finales de noviembre. Y el motor fueron los semiconductores.
 
-Esta mañana, Asia ha vuelto a abrir con fuertes caídas, hasta mínimos de más de ocho meses. Después han aparecido compradores y gran parte de las pérdidas se han recortado. Los futuros europeos, en cambio, apuntan a una apertura en negativo.
+El protagonista fue Micron, el gran fabricante estadounidense de memorias. Firmó con Apple un acuerdo de unos ocho mil quinientos millones de dólares para fabricar en Estados Unidos chips de memoria avanzada. Estos chips irán en los módems que diseña la propia Apple, y la producción arrancará en dos mil veintiocho en su planta de Virginia.
 
-Mi lectura es que el mercado ha cambiado de pregunta. Durante meses la duda era si la inteligencia artificial daría beneficios. Ahora la duda es cuánto costará financiarla con tipos más altos durante más tiempo. Y esa segunda pregunta afecta a todas las empresas, no solo a las tecnológicas.
+¿Por qué importa? Porque encaja en la presión de la Casa Blanca para traer fabricación a suelo americano. Y porque da a Micron algo que el mercado valora mucho ahora. Jacob Bourne, analista de Emarketer, lo explica: le da diversificación ante la incertidumbre sobre el ritmo de construcción de centros de datos de inteligencia artificial.
 
-Para alguien en finanzas corporativas en España, hay dos derivadas prácticas. La primera, el dólar. Ayer el euro llegó a caer a su nivel más bajo desde marzo del año pasado frente al dólar. La segunda, el coste de refinanciar deuda, que no va a abaratarse pronto.
+El segundo empujón vino de Washington. Según la agencia oficial china Xinhua, Trump le dijo a Xi Jinping en su cena del martes que Estados Unidos está dispuesto a exportar más chips a China. No se concretó qué productos, y tampoco se habló de prorrogar la tregua comercial que caduca el diez de enero. Pero bastó para que Nvidia rebotara con fuerza.
 
-Y aquí entra Europa. Mañana jueves se reúne el Banco Central Europeo, y el consenso de analistas espera una subida de un cuarto de punto. Llevaría la facilidad de depósito al dos coma setenta y cinco por ciento. Será además la penúltima rueda de prensa de Christine Lagarde, a quien sustituirá Pablo Hernández de Cos en febrero. Como recuerda Morningstar, la subida está descontada, así que lo importante será lo que se diga sobre marzo y después.
+¿Es el suelo? En Wall Street no todos lo tienen claro. Tim Ghriskey, de Ingalls and Snyder, habla de un proceso de formación de suelo, pero admite que no se sabe si llegarán nuevas malas noticias. Y los datos macro no cambiaron el guion: las ventas minoristas se estancaron en noviembre y el mercado sigue dando más de un ochenta por ciento de probabilidad a una subida de la Fed en enero.
 
-Cambiamos de tercio, y nos vamos a España. Redsys, la empresa que gestiona la infraestructura de pagos con tarjeta en España, reconoció el lunes por la noche un ciberataque. Ocurrió entre el veintisiete y el treinta de noviembre, en pleno Black Friday.
+Mi lectura es prudente. Un buen día no cambia el fondo de la historia, que sigue siendo el coste del dinero. Esta noche publica resultados la propia Micron, y será una prueba mejor para saber si el rebote tiene recorrido. De momento, Asia ha abierto con fuertes subidas y los futuros europeos apuntan a una apertura en positivo.
 
-Según la propia Redsys, quedaron expuestos los datos de unas quinientas mil tarjetas. Y no solo el número: también la fecha de caducidad y el código de seguridad. Afectó a compras online en las que el cliente teclea los datos de su tarjeta. No a pagos en tienda ni a Bizum.
+Un apunte sobre el petróleo, que enlaza con lo que te contaba ayer. Cayó a mínimos de cuatro meses por miedo a un exceso de oferta. Pero ayer subió con fuerza y esta madrugada sigue al alza. El motivo: nuevos ataques con drones contra petroleros cerca del puerto emiratí de Fujairah. Esta mañana, el contrato de futuros del Brent ronda los ochenta y ocho dólares por barril. Es un recordatorio de que el riesgo geopolítico no ha desaparecido.
 
-Como cuenta El País, Redsys es propiedad de los propios bancos españoles. Según fuentes bancarias, algo menos de cuatrocientas mil de esas tarjetas son de entidades españolas. El resto serían de bancos extranjeros, fintech y grandes cadenas.
+Y una operación corporativa grande en Europa. Altria, la dueña de Marlboro en Estados Unidos, y Japan Tobacco han mejorado por tercera vez su oferta por la británica Imperial Brands. La valoran en unos treinta y seis mil millones de dólares. Según Reuters, a algunos accionistas les sabe a poco, y el analista de RBC James Edwardes Jones cree que habrá más rondas. Tienen hasta el veinticuatro de diciembre para presentar una oferta firme.
 
-Las entidades aseguran que no han registrado ningún fraude asociado al ataque. Y cada una está actuando a su manera. Expansión explica que BBVA y Santander han bloqueado operaciones sospechosas, mientras que CaixaBank no ha bloqueado ninguna tarjeta. Kutxabank, en cambio, ha optado por sustituir todas las potencialmente afectadas.
+Vamos con España. El Ibex encadenó ayer su quinta caída seguida y cerró cerca de los dieciocho mil seiscientos cincuenta puntos. Como explica Expansión, el castigo volvió a venir de la banca, en vísperas del BCE. Un dato curioso del día: Inditex superó en valor bursátil a la francesa LVMH por primera vez desde dos mil diecisiete.
 
-La parte más polémica es el retraso en contarlo, de unas dos semanas. Redsys lo justifica por seguridad, para no dar a los delincuentes una ventana para lanzar campañas de fraude. Y asegura que informó a tiempo al Banco de España y a la Agencia de Protección de Datos. Asociaciones de consumidores como ADICAE piden explicaciones sobre esos plazos.
+Y anoche Ferrovial comunicó a la CNMV un deterioro de unos trescientos treinta millones de euros en su inversión en la nueva terminal del aeropuerto JFK de Nueva York. Equivale a más de una cuarta parte de lo que valía ese activo en sus libros. La empresa insiste en que no afecta a la caja.
 
-En bolsa, la reacción fue clara. La banca fue el gran lastre del Ibex, que cerró con una caída cercana al uno por ciento. Unicaja, Bankinter, CaixaBank y BBVA cayeron con fuerza, aunque en el caso de Unicaja también pesó el descuento de un dividendo.
+Las razones son dos, y las dos son interesantes. Una, el tráfico: el JFK ha perdido pasajeros este año, y la falta de controladores aéreos frenará el arranque de la terminal. La otra, la tasa de descuento, que ha subido por el entorno de tipos más altos. Es decir, los tipos ya se están colando en las valoraciones de las empresas.
 
-¿Por qué importa más allá de las tarjetas? Porque el regulador ya estaba preocupado. Según El País, el BCE ha intensificado la vigilancia sobre ciberseguridad y planea una oleada de inspecciones. Su temor es que los nuevos modelos de inteligencia artificial faciliten encontrar y explotar vulnerabilidades.
+Si haces tests de deterioro para el cierre del ejercicio, esto te toca de cerca. Lo que yo vigilaría es cuántas empresas se ven obligadas a hacer ajustes parecidos este cierre de año, sobre todo en infraestructuras e inmobiliario.
 
-Lo que yo vigilaría aquí no es tanto el coste directo, que de momento parece contenido. Es la factura de la ciberseguridad. En Reuters, Mike Dolan advertía ayer de que el coste de defenderse puede comerse parte de los beneficios de la inteligencia artificial. Y si diriges las finanzas de una empresa con venta online, es buen momento para preguntar a tu proveedor de pagos qué ha cambiado.
+En startups, hoy no he encontrado nada con peso suficiente para contártelo.
 
-Un apunte breve sobre China. La cena de anoche entre Trump y Xi Jinping en Miami duró unas dos horas y media. Y terminó sin declaraciones de ninguno de los dos. Así que seguimos sin saber si se prorrogará la tregua comercial, que caduca el diez de enero. Cuando haya algo concreto, te lo cuento.
+Para cerrar, lo que conviene vigilar hoy. A la una, el Banco de Inglaterra y cómo se reparten los votos. A las dos y cuarto, el BCE, y sobre todo el tono de Lagarde en su rueda de prensa, media hora después. Y esta noche, los resultados de Micron, que dirán si el rebote de los chips tiene base.
 
-Más cosas de España. La inflación de noviembre se confirmó en el cuatro por ciento, su nivel más bajo desde julio, gracias al abaratamiento de los carburantes. Sigue siendo el doble del objetivo del BCE, pero la tendencia ayuda.
-
-En empresas, Santander prevé superar los quince mil millones de euros de beneficio subyacente este año. Y lanza una oferta de canje por el diez por ciento de su filial brasileña que todavía no controla. Acerinox fue el mejor valor del Ibex, por sus planes de sacar a bolsa en Estados Unidos su filial North American Stainless.
-
-La página de hechos relevantes de la CNMV no me ha devuelto comunicaciones de los últimos tres días, así que no he podido revisarla. Y en startups, hoy no he encontrado nada con peso suficiente para contártelo.
-
-Para cerrar, lo que conviene vigilar. Hoy se publican los índices PMI de diciembre en Europa y Estados Unidos, y las ventas minoristas americanas, que dirán si la economía aguanta las subidas de tipos. Y mañana llega el BCE, en una semana en la que el Banco de Inglaterra y el Banco de Japón también tienen una subida de tipos sobre la mesa.
-
-Gracias por escucharme. Que tengas un buen miércoles. Mañana, más.
+Gracias por escucharme. Que tengas un buen jueves. Mañana, más.
