@@ -1,63 +1,71 @@
-Buenos días, es jueves diecisiete de diciembre. Ayer te decía que el mercado había cambiado de pregunta, y que ahora todo gira alrededor de los tipos de interés. Pues hoy llega el gran examen de esa pregunta.
+Buenos días, es viernes dieciocho de diciembre. Ayer te decía que llegaba el gran examen de los bancos centrales. Pues el examen ya está hecho, y el resultado es más interesante de lo que parecía. Tres bancos centrales, tres decisiones distintas, y una idea de fondo: el ciclo de subidas de tipos en Europa podría estar tocando techo.
 
-En las próximas horas suben tipos el Banco Central Europeo y el Banco de Inglaterra, y mañana lo hará el Banco de Japón. Ese es el gran tema del día. Después hablamos del rebote de Wall Street gracias a los chips. Y en España, de la quinta caída seguida del Ibex y de un ajuste contable de Ferrovial que tiene mucho que ver con todo esto.
+Ese es el gran tema de hoy. Después hablamos del rebote espectacular de Wall Street y de los resultados de Micron, que fueron récord y aun así no convencieron. Y en España, dos operaciones corporativas de peso: Acciona y FCC.
 
-Empecemos por Fráncfort. El BCE anunciará su decisión a las dos y cuarto de la tarde, hora española. Y aquí no hay suspense. Los setenta y tres analistas consultados por Reuters esperan una subida de un cuarto de punto. Eso dejaría la facilidad de depósito en el dos coma setenta y cinco por ciento.
+Empecemos por Fráncfort. El BCE cumplió el guion y subió los tipos un cuarto de punto. La facilidad de depósito queda en el dos coma setenta y cinco por ciento, el nivel más alto en casi dos años. Es la tercera subida del año, todas con el mismo origen: la guerra con Irán y el encarecimiento de la energía.
 
-Para entender por qué sube, hay que volver al origen de todo esto: la guerra con Irán. El encarecimiento del petróleo y del gas disparó la inflación en la zona euro hasta el doble del objetivo. Y el BCE, que empezó el año con los tipos en el dos por ciento, empezó a subirlos en junio. Luego repitió en septiembre, y hoy cierra el año con la tercera subida.
+Pero lo importante no era la subida, sino el mensaje. Y el mensaje fue más suave de lo que temían algunos. En su comunicado, el BCE dice que los riesgos de más inflación están ahora más equilibrados. En lenguaje de banco central, eso es casi una invitación a parar.
 
-Hay un matiz importante que explica Expansión. Hasta ahora se consideraba que los tipos estaban en terreno neutral, ni frenando ni empujando la economía. Con este nivel, el propio BCE entiende que entra en terreno restrictivo. Es decir, empieza a enfriar la actividad de forma deliberada.
+Lagarde lo explicó así en la rueda de prensa: estamos bajo una nube de incertidumbre, y eso refuerza la idea de no comprometernos con ninguna senda. Reconoció que el golpe de la energía ha sido más alto y más largo de lo esperado. Pero añadió algo clave: apenas se ven efectos de segunda ronda.
 
-¿Y por qué apretar ahora, si la economía ya se está frenando? Esa es exactamente la discusión. Por un lado, la inflación bajó en noviembre al tres coma siete por ciento, algo menos de lo previsto. El Brent ha caído mucho desde los máximos de octubre. Y el crecimiento de la zona euro se ha moderado claramente, con Francia en apuros y Alemania perdiendo fuelle.
+¿Qué significa eso? Que la energía ha subido los precios, pero de momento no se ha contagiado a los salarios ni al resto de la economía. Y ese contagio es justo lo que justificaría seguir subiendo tipos.
 
-Por otro lado, los más duros del consejo no quieren bajar la guardia. Joachim Nagel, presidente del Bundesbank, lo dice sin rodeos: hay que ir a una política monetaria más restrictiva. Y el BCE ya ha avisado de que subirá su previsión de inflación para el año que viene.
+Eso sí, las nuevas previsiones no son cómodas. El BCE espera una inflación media de algo más del tres por ciento este año y también el que viene. Y no la ve volver al objetivo del dos por ciento hasta dos mil veintinueve. Curiosamente, también mejora su previsión de crecimiento para este año, gracias a la inversión en inteligencia artificial y al gasto público.
 
-Así que lo importante hoy no es la subida, que está descontada. Lo importante es qué dice Christine Lagarde sobre lo que viene después. Y ahí los analistas están partidos casi por la mitad.
+Los analistas no se ponen de acuerdo sobre lo que viene. Mark Wall, economista jefe para Europa de Deutsche Bank, cree que esta ha sido la última subida del ciclo. Su argumento: no hay pruebas de contagio, las condiciones financieras ya se han endurecido y la economía va justa de fuerzas. Pero añade un matiz: quien decidirá si es la última será Pablo Hernández de Cos.
 
-En BNP Paribas creen que Lagarde no repetirá su frase de octubre, aquella de que la dirección del viaje está clara. Su argumento es que no tiene sentido atar las manos a su sucesor. Si la repite, dicen, sería una sorpresa dura. Greg Fuzesi, de JPMorgan, lo ve de otra manera: cree que las nuevas previsiones indican que la dirección sigue siendo al alza.
+En Goldman Sachs Asset Management lo ven distinto. Simon Dangoor cree que el BCE podría volver a subir en marzo, pese a las señales de debilidad. Y la encuesta de Reuters refleja esa división casi al milímetro: treinta y ocho economistas esperan otra subida, y treinta y cuatro creen que se acabó.
 
-En el bando contrario están ING y Pimco. Los analistas de ING no ven necesarias más subidas el año que viene, y lo resumen con una frase muy gráfica: harán más mal que bien. Konstantin Veit, de Pimco, añade que los argumentos a favor de una pausa están ganando fuerza.
+Y aquí está lo curioso. Marzo será precisamente la primera reunión de De Cos. Lagarde preside su última reunión en febrero. Así que la gran decisión de dos mil veintisiete llevará firma española.
 
-Y el mercado está igual de dividido. Según recoge El País, los futuros dan una probabilidad de algo más del sesenta por ciento a otra subida entre enero y marzo. Poco más que lanzar una moneda al aire.
+Poco antes, el Banco de Inglaterra dio la sorpresa del día. El mercado daba por hecha una subida, con una probabilidad de alrededor del ochenta por ciento. Y no subió. La votación fue de cinco a cuatro, y el voto decisivo fue del propio gobernador, Andrew Bailey.
 
-Y aquí entra un nombre español. Ayer, los líderes europeos nombraron oficialmente a Pablo Hernández de Cos como próximo presidente del BCE. Tomará posesión el ocho de febrero. Como cuenta El Mundo, logró un apoyo unánime, incluido el de los Países Bajos, cuyo candidato era su rival. En su comparecencia ante el Parlamento Europeo se presentó como un halcón dispuesto a actuar con contundencia contra la inflación.
+¿Por qué este giro? Porque los datos de la semana cambiaron el panorama. La inflación de noviembre salió más baja de lo previsto, el paro subió y la actividad casi se paró. Además, el petróleo ha bajado mucho desde la última reunión. Como resultado, el banco ha recortado con fuerza su previsión del pico de inflación para el año que viene.
 
-Eso significa que la decisión sobre marzo, la primera reunión que presidirá, será suya. Por eso Lagarde intentará hoy no comprometer nada. Mi lectura es que De Cos llega con un incentivo para demostrar dureza, precisamente por ser del sur de Europa. Pero hereda una economía más fría de lo que esperaba el propio BCE.
+No todos en el comité lo ven igual. El economista jefe, Huw Pill, que votó por subir, habló de una oportunidad perdida. Y el banco deja la puerta abierta a subir en febrero. La libra lo notó y cayó frente al euro.
 
-¿Qué significa esto para ti, si trabajas en finanzas corporativas en España? Primero, que el coste de la deuda variable seguirá alto un buen tiempo. Si hoy Lagarde mantiene la puerta abierta, el euríbor lo notará rápido. Segundo, el tipo de cambio: el euro ha perdido los uno coma cero siete dólares, en mínimos de casi dos años, y una Lagarde más suave lo debilitaría todavía más.
+Y esta madrugada ha cerrado la ronda el Banco de Japón. Ha subido los tipos al uno coma cinco por ciento, el nivel más alto desde mil novecientos noventa y cinco. Es su tercera subida del año, algo que no pasaba desde mil novecientos ochenta y nueve. Dos de los nueve miembros votaron en contra.
 
-Media hora antes que el BCE, a la una de la tarde, decide el Banco de Inglaterra. Y allí el dilema es todavía más incómodo. Se espera una segunda subida en seis semanas, pero justo esta semana los datos han dado la vuelta: el paro sube, la actividad privada casi se ha parado y la inflación de noviembre salió más baja de lo que esperaba el propio banco.
+Aquí no hubo sorpresa. Tai Hui, de JPMorgan Asset Management, cree que el mercado ya lo tenía descontado y espera un impacto limitado en el yen y en la bolsa japonesa. Su escenario es una subida más hacia marzo y luego una pausa. En EFG International son algo más duros y esperan dos subidas en el primer semestre.
 
-Por eso la votación puede ser muy ajustada. La mayoría de economistas consultados por Reuters prevé un cinco a cuatro. Zara Nokes, de JPMorgan Asset Management, cree que subir sería directamente un error. Matt Swannell, del ITEM Club, piensa que subirán igualmente para no sorprender a un mercado que ya lo da por hecho.
+Ahora juntemos las piezas, porque es lo verdaderamente relevante. La Reserva Federal subió tipos el nueve de diciembre y dejó la puerta abierta a dos subidas más el año que viene. Europa, en cambio, empieza a mirar hacia la pausa. Reuters lo resume así: estas decisiones pueden preparar el terreno para una divergencia con la Fed en dos mil veintisiete.
 
-Y mañana, el Banco de Japón cerrará la ronda llevando sus tipos al nivel más alto en treinta y un años. Desde Reuters lo resumen así: cuatro bancos centrales, tres sustos de crecimiento y pocas palomas nerviosas. Mientras tanto, el dólar sigue cerca de máximos de casi dos años. Según datos de Bank of America, apostar por el dólar es ya la operación más concurrida entre los inversores por primera vez en tres años.
+Y esa divergencia ya se ve en las divisas. El euro acumula nueve semanas seguidas de caídas frente al dólar, su peor racha en más de tres años. Esta semana tocó mínimos de veintiún meses. El dólar, por su parte, va camino de su octava semana consecutiva de subidas.
 
-Cambiamos de tercio, y volvemos a Wall Street. Ayer te contaba que el S and P quinientos había cerrado en mínimos desde abril. Pues anoche rebotó con fuerza, con su mayor subida desde finales de noviembre. Y el motor fueron los semiconductores.
+Mi lectura para ti, si trabajas en finanzas corporativas, es doble. Por un lado, el coste de la deuda en euros podría estar cerca de su techo. Eso da algo de visibilidad para planificar la financiación de dos mil veintisiete. Por otro lado, el tipo de cambio es ahora el riesgo más vivo. Si tu empresa compra en dólares, quizá sea buen momento para revisar sus coberturas.
 
-El protagonista fue Micron, el gran fabricante estadounidense de memorias. Firmó con Apple un acuerdo de unos ocho mil quinientos millones de dólares para fabricar en Estados Unidos chips de memoria avanzada. Estos chips irán en los módems que diseña la propia Apple, y la producción arrancará en dos mil veintiocho en su planta de Virginia.
+Cambiamos de tercio y cruzamos el Atlántico. Ayer te contaba que Wall Street rebotaba con los chips y que no estaba claro si era el suelo. Pues anoche el rebote se convirtió en una de las mejores sesiones del año. El S and P quinientos firmó su segunda mayor subida de dos mil veintiséis, y el Nasdaq subió más de un cuatro por ciento.
 
-¿Por qué importa? Porque encaja en la presión de la Casa Blanca para traer fabricación a suelo americano. Y porque da a Micron algo que el mercado valora mucho ahora. Jacob Bourne, analista de Emarketer, lo explica: le da diversificación ante la incertidumbre sobre el ritmo de construcción de centros de datos de inteligencia artificial.
+El protagonista fue otra vez Nvidia, que se disparó casi un doce por ciento. Para entenderlo, hay que recordar de dónde viene. El martes cerraba a la mitad de su máximo de octubre. La castigaba un escándalo de seguridad nacional por sospechas de contrabando de chips hacia China.
 
-El segundo empujón vino de Washington. Según la agencia oficial china Xinhua, Trump le dijo a Xi Jinping en su cena del martes que Estados Unidos está dispuesto a exportar más chips a China. No se concretó qué productos, y tampoco se habló de prorrogar la tregua comercial que caduca el diez de enero. Pero bastó para que Nvidia rebotara con fuerza.
+Ayer declaraba en el Senado el secretario de Comercio, Howard Lutnick, sobre ese caso. Pero los analistas citados por Reuters dicen que la subida no tuvo que ver con su comparecencia. La explicación es más simple: los semiconductores estaban muy castigados y los inversores salieron a por ellos.
 
-¿Es el suelo? En Wall Street no todos lo tienen claro. Tim Ghriskey, de Ingalls and Snyder, habla de un proceso de formación de suelo, pero admite que no se sabe si llegarán nuevas malas noticias. Y los datos macro no cambiaron el guion: las ventas minoristas se estancaron en noviembre y el mercado sigue dando más de un ochenta por ciento de probabilidad a una subida de la Fed en enero.
+Anthony Saglimbene, de Ameriprise, lo explica así: es la zona que más sufrió con el cambio de sentimiento sobre la inteligencia artificial. Y estaba tan sobrevendida que los inversores decidieron empujarla. De hecho, el índice de semiconductores de Filadelfia encadena su mayor subida en dos días desde dos mil dos.
 
-Mi lectura es prudente. Un buen día no cambia el fondo de la historia, que sigue siendo el coste del dinero. Esta noche publica resultados la propia Micron, y será una prueba mejor para saber si el rebote tiene recorrido. De momento, Asia ha abierto con fuertes subidas y los futuros europeos apuntan a una apertura en positivo.
+Pero ojo, que la incertidumbre sigue ahí. El secretario del Tesoro, Scott Bessent, descartó vender a China chips más avanzados que el modelo H doscientos de Nvidia. Y el mercado sigue esperando más subidas de tipos de la Fed.
 
-Un apunte sobre el petróleo, que enlaza con lo que te contaba ayer. Cayó a mínimos de cuatro meses por miedo a un exceso de oferta. Pero ayer subió con fuerza y esta madrugada sigue al alza. El motivo: nuevos ataques con drones contra petroleros cerca del puerto emiratí de Fujairah. Esta mañana, el contrato de futuros del Brent ronda los ochenta y ocho dólares por barril. Es un recordatorio de que el riesgo geopolítico no ha desaparecido.
+Y luego llegó Micron, tras el cierre. Sus resultados fueron récord. Sus ingresos se han multiplicado por más de cuatro en un año, batió las previsiones de los analistas y anticipó otro trimestre récord. Además, ha vendido toda su memoria de alto rendimiento para dos mil veintisiete y amplía con fuerza su programa de recompra de acciones.
 
-Y una operación corporativa grande en Europa. Altria, la dueña de Marlboro en Estados Unidos, y Japan Tobacco han mejorado por tercera vez su oferta por la británica Imperial Brands. La valoran en unos treinta y seis mil millones de dólares. Según Reuters, a algunos accionistas les sabe a poco, y el analista de RBC James Edwardes Jones cree que habrá más rondas. Tienen hasta el veinticuatro de diciembre para presentar una oferta firme.
+¿Y qué hizo la acción? Cayó en torno a un seis por ciento fuera de hora. ¿Por qué? Yahoo Finance apunta a que el mercado esperaba unas previsiones todavía mejores, y a la recogida de beneficios. La acción había subido un veinte por ciento en cinco sesiones y casi se había triplicado en el año.
 
-Vamos con España. El Ibex encadenó ayer su quinta caída seguida y cerró cerca de los dieciocho mil seiscientos cincuenta puntos. Como explica Expansión, el castigo volvió a venir de la banca, en vísperas del BCE. Un dato curioso del día: Inditex superó en valor bursátil a la francesa LVMH por primera vez desde dos mil diecisiete.
+Hay un segundo detalle que recoge Investing. Micron dice que vigila los permisos de exportación, la financiación de los centros de datos y la debilidad del consumo, factores que afectan a su visión de la demanda. Mi lectura es que el mercado ha escuchado esa frase con más atención que los récords. La pregunta de fondo no es si la inteligencia artificial vende, sino quién financia todo ese gasto.
 
-Y anoche Ferrovial comunicó a la CNMV un deterioro de unos trescientos treinta millones de euros en su inversión en la nueva terminal del aeropuerto JFK de Nueva York. Equivale a más de una cuarta parte de lo que valía ese activo en sus libros. La empresa insiste en que no afecta a la caja.
+Vamos con España, donde el Ibex rompió ayer una racha de cinco caídas seguidas y subió alrededor de un uno por ciento. Pero la noticia está en dos operaciones corporativas.
 
-Las razones son dos, y las dos son interesantes. Una, el tráfico: el JFK ha perdido pasajeros este año, y la falta de controladores aéreos frenará el arranque de la terminal. La otra, la tasa de descuento, que ha subido por el entorno de tipos más altos. Es decir, los tipos ya se están colando en las valoraciones de las empresas.
+La primera es Acciona. La matriz va a absorber a su filial de renovables, Acciona Energía, de la que ya controla más del noventa por ciento. Los minoritarios recibirán acciones de Acciona a cambio, sin dinero en efectivo. La filial dejará de cotizar, previsiblemente en abril.
 
-Si haces tests de deterioro para el cierre del ejercicio, esto te toca de cerca. Lo que yo vigilaría es cuántas empresas se ven obligadas a hacer ajustes parecidos este cierre de año, sobre todo en infraestructuras e inmobiliario.
+Para entender por qué, hay que volver a febrero. Entonces, José Manuel Entrecanales abrió una revisión estratégica porque creía que la bolsa no valoraba bien la filial. Se interesaron fondos como Brookfield, KKR o BlackRock, y al final solo quedaron EQT y Ardian. Pero la oferta que buscaba Acciona no llegó.
 
-En startups, hoy no he encontrado nada con peso suficiente para contártelo.
+Como cuenta Cinco Días, el canje valora Acciona Energía en unos seis mil cuatrocientos millones de euros. Es un veintiséis por ciento menos que el precio de su salida a bolsa en dos mil veintiuno. Acciona había pedido a los fondos una valoración de entre nueve mil y diez mil millones.
 
-Para cerrar, lo que conviene vigilar hoy. A la una, el Banco de Inglaterra y cómo se reparten los votos. A las dos y cuarto, el BCE, y sobre todo el tono de Lagarde en su rueda de prensa, media hora después. Y esta noche, los resultados de Micron, que dirán si el rebote de los chips tiene base.
+La compañía defiende que con un solo balance tendrá más capacidad para invertir en proyectos que combinan energía e infraestructuras, como redes eléctricas, centros de datos o desaladoras. Al mercado no le gustó: ambas acciones cayeron en torno a un cuatro por ciento. Mi lectura es que la operación certifica algo incómodo: el castigo a las renovables en bolsa no lo han querido corregir ni los grandes fondos.
 
-Gracias por escucharme. Que tengas un buen jueves. Mañana, más.
+La segunda operación es FCC. La constructora vende al fondo australiano IFM el cincuenta y uno por ciento que le quedaba de Aqualia, su filial de agua. Cobrará unos dos mil novecientos millones de euros en efectivo, y el fondo asume además un préstamo de unos ochocientos millones. Expansión lo enmarca en una estrategia más amplia: Carlos Slim está haciendo caja en FCC con ventas de activos.
+
+Contrasta con lo de Acciona. Unos no encuentran comprador al precio que quieren, y otros sí, en un negocio regulado y muy estable como el agua. Los fondos de infraestructuras siguen pagando bien por activos predecibles.
+
+En startups, un apunte breve. La aseguradora Santalucía lanza un fondo de capital riesgo de treinta millones de euros para invertir en una veintena de startups en España y Europa. Se centrará en hogar, movilidad, longevidad, mascotas e inteligencia artificial, y ofrecerá a las startups probar sus productos con su base de clientes.
+
+Para cerrar, lo que conviene vigilar hoy. Primero, cómo abre Micron y si el rebote de los chips aguanta un día más, o si los resultados lo enfrían. Segundo, el yen y las palabras del gobernador del Banco de Japón, Kazuo Ueda, sobre el ritmo de subidas del año que viene. Y tercero, el euro: si su racha de caídas se alarga una semana más, el debate sobre la divergencia con la Fed ganará fuerza.
+
+Gracias por escucharme toda la semana. Que tengas un buen viernes y un buen fin de semana. El lunes, más.
