@@ -1,71 +1,67 @@
-Buenos días, es viernes dieciocho de diciembre. Ayer te decía que llegaba el gran examen de los bancos centrales. Pues el examen ya está hecho, y el resultado es más interesante de lo que parecía. Tres bancos centrales, tres decisiones distintas, y una idea de fondo: el ciclo de subidas de tipos en Europa podría estar tocando techo.
+Buenos días, es lunes veintiuno de diciembre. Empieza la última semana completa del año, y llega con poco ambiente navideño. El gran tema de hoy es Washington: el Congreso de Estados Unidos está a un paso de aprobar una ley que endurece la exportación de chips a China. Y no solo afecta a Nvidia.
 
-Ese es el gran tema de hoy. Después hablamos del rebote espectacular de Wall Street y de los resultados de Micron, que fueron récord y aun así no convencieron. Y en España, dos operaciones corporativas de peso: Acciona y FCC.
+Después hablamos del estrecho de Ormuz, donde el fin de semana ha sido especialmente movido, y de la semana clave para la Reserva Federal. Y en España, el traspaso de poder empieza a notarse en las grandes cotizadas.
 
-Empecemos por Fráncfort. El BCE cumplió el guion y subió los tipos un cuarto de punto. La facilidad de depósito queda en el dos coma setenta y cinco por ciento, el nivel más alto en casi dos años. Es la tercera subida del año, todas con el mismo origen: la guerra con Irán y el encarecimiento de la energía.
+Vamos con la historia principal. El viernes te contaba que Wall Street vivía uno de sus mejores rebotes del año, empujado por los chips. Pues el fin de semana ha cambiado el decorado. El Senado aprobó de madrugada, el domingo y por unanimidad, un paquete de leyes de control de exportaciones. Hoy lo vota la Cámara de Representantes.
 
-Pero lo importante no era la subida, sino el mensaje. Y el mensaje fue más suave de lo que temían algunos. En su comunicado, el BCE dice que los riesgos de más inflación están ahora más equilibrados. En lenguaje de banco central, eso es casi una invitación a parar.
+Para entender por qué ahora, hay que volver a principios de mes. El consejero delegado de Nvidia, Jensen Huang, admitió una relación con una antigua directiva de Megaspeed. Megaspeed es una empresa de Singapur que compró miles de millones en chips avanzados de Nvidia. Y está bajo sospecha de tener vínculos con la inteligencia china.
 
-Lagarde lo explicó así en la rueda de prensa: estamos bajo una nube de incertidumbre, y eso refuerza la idea de no comprometernos con ninguna senda. Reconoció que el golpe de la energía ha sido más alto y más largo de lo esperado. Pero añadió algo clave: apenas se ven efectos de segunda ronda.
+Desde entonces, el caso no ha dejado de crecer. La semana pasada declaró en el Senado el secretario de Comercio, Howard Lutnick. Y en lugar de asumir responsabilidades, señaló al equipo comercial del secretario del Tesoro, Scott Bessent. Según Lutnick, fueron ellos quienes frenaron restricciones más duras mientras negociaban con China.
 
-¿Qué significa eso? Que la energía ha subido los precios, pero de momento no se ha contagiado a los salarios ni al resto de la economía. Y ese contagio es justo lo que justificaría seguir subiendo tipos.
+La CNN cuenta que Bessent montó en cólera. Su versión es la contraria: fue Comercio quien tardó meses en meter a Megaspeed en la lista negra. Trump reunió a ambos en Mar-a-Lago y habló de unidad. Pero los senadores quieren ahora que Bessent declare también.
 
-Eso sí, las nuevas previsiones no son cómodas. El BCE espera una inflación media de algo más del tres por ciento este año y también el que viene. Y no la ve volver al objetivo del dos por ciento hasta dos mil veintinueve. Curiosamente, también mejora su previsión de crecimiento para este año, gracias a la inversión en inteligencia artificial y al gasto público.
+¿Y qué dice exactamente la ley? Reuters explica que hace tres cosas. Da al Congreso poder sobre la exportación de chips avanzados. Obliga a las empresas a rastrear sus chips para combatir el contrabando. Y presiona a los aliados para que restrinjan la venta de maquinaria para fabricar chips a China.
 
-Los analistas no se ponen de acuerdo sobre lo que viene. Mark Wall, economista jefe para Europa de Deutsche Bank, cree que esta ha sido la última subida del ciclo. Su argumento: no hay pruebas de contagio, las condiciones financieras ya se han endurecido y la economía va justa de fuerzas. Pero añade un matiz: quien decidirá si es la última será Pablo Hernández de Cos.
+Y aquí está lo interesante para Europa. Esa maquinaria incluye expresamente los equipos de litografía de ASML, la joya tecnológica holandesa. El gobierno de los Países Bajos ya advirtió en noviembre que una ley así haría daño a Europa. Así que esto no es solo un problema de Nvidia.
 
-En Goldman Sachs Asset Management lo ven distinto. Simon Dangoor cree que el BCE podría volver a subir en marzo, pese a las señales de debilidad. Y la encuesta de Reuters refleja esa división casi al milímetro: treinta y ocho economistas esperan otra subida, y treinta y cuatro creen que se acabó.
+El tono político es durísimo. El líder demócrata en el Senado, Chuck Schumer, dijo que la ley es una señal de stop para Nvidia. Y le acusó de poner sus beneficios por delante de la seguridad del país. El republicano Jim Banks fue más allá: dijo que no se puede confiar ni en Nvidia ni en el secretario de Comercio.
 
-Y aquí está lo curioso. Marzo será precisamente la primera reunión de De Cos. Lagarde preside su última reunión en febrero. Así que la gran decisión de dos mil veintisiete llevará firma española.
+El mercado ya lo ha notado. Las acciones de Nvidia y de AMD cotizaban a la baja en las operaciones fuera de hora, según el Morning Bid de Reuters. Y eso enfría un rebote que venía con mucha fuerza.
 
-Poco antes, el Banco de Inglaterra dio la sorpresa del día. El mercado daba por hecha una subida, con una probabilidad de alrededor del ochenta por ciento. Y no subió. La votación fue de cinco a cuatro, y el voto decisivo fue del propio gobernador, Andrew Bailey.
+Recuerda que los chips venían de su mayor subida en dos días desde dos mil dos. Pero el viernes Micron puso el freno. Su acción cayó más de un seis por ciento pese a unos resultados récord.
 
-¿Por qué este giro? Porque los datos de la semana cambiaron el panorama. La inflación de noviembre salió más baja de lo previsto, el paro subió y la actividad casi se paró. Además, el petróleo ha bajado mucho desde la última reunión. Como resultado, el banco ha recortado con fuerza su previsión del pico de inflación para el año que viene.
+¿Por qué? Porque la propia Micron habló de frenos a la demanda: controles a la exportación, debilidad en China y regulación más estricta de los centros de datos. Kinngai Chan, de Summit Insights, espera que la demanda fuera de la inteligencia artificial se debilite más en el primer semestre. Y Morgan Stanley recortó su precio objetivo.
 
-No todos en el comité lo ven igual. El economista jefe, Huw Pill, que votó por subir, habló de una oportunidad perdida. Y el banco deja la puerta abierta a subir en febrero. La libra lo notó y cayó frente al euro.
+Aun así, Wall Street cerró la semana con fuerza. Las tres últimas sesiones fueron las mejores para el S and P quinientos desde abril de dos mil veinticinco. Stephen Massocca, de Wedbush, lo atribuye a que todo estaba muy sobrevendido. Y a que la venta de acciones para ahorrar impuestos se está moderando.
 
-Y esta madrugada ha cerrado la ronda el Banco de Japón. Ha subido los tipos al uno coma cinco por ciento, el nivel más alto desde mil novecientos noventa y cinco. Es su tercera subida del año, algo que no pasaba desde mil novecientos ochenta y nueve. Dos de los nueve miembros votaron en contra.
+En Citi lo leen de otra forma. Dicen que los semiconductores son los que más sufren porque la tesis de la inteligencia artificial está bajo un escrutinio intenso. Y que el mercado se está alejando de la tecnología con un sesgo defensivo.
 
-Aquí no hubo sorpresa. Tai Hui, de JPMorgan Asset Management, cree que el mercado ya lo tenía descontado y espera un impacto limitado en el yen y en la bolsa japonesa. Su escenario es una subida más hacia marzo y luego una pausa. En EFG International son algo más duros y esperan dos subidas en el primer semestre.
+Mi lectura es que el rebote del viernes descansaba sobre una idea: lo peor del escándalo ya había pasado. La ley de este fin de semana dice lo contrario. Lo que yo vigilaría es la letra pequeña sobre los aliados. Si Washington aprieta a Europa con ASML, el problema pasa a ser también europeo.
 
-Ahora juntemos las piezas, porque es lo verdaderamente relevante. La Reserva Federal subió tipos el nueve de diciembre y dejó la puerta abierta a dos subidas más el año que viene. Europa, en cambio, empieza a mirar hacia la pausa. Reuters lo resume así: estas decisiones pueden preparar el terreno para una divergencia con la Fed en dos mil veintisiete.
+Cambiamos de tercio y nos vamos al golfo Pérsico. El fin de semana ha sido uno de los más tensos en semanas en el estrecho de Ormuz. La Guardia Revolucionaria iraní dijo el sábado que cuatro petroleros sufrieron explosiones. Dos de ellos estaban haciendo transbordos de crudo entre barcos.
 
-Y esa divergencia ya se ve en las divisas. El euro acumula nueve semanas seguidas de caídas frente al dólar, su peor racha en más de tres años. Esta semana tocó mínimos de veintiún meses. El dólar, por su parte, va camino de su octava semana consecutiva de subidas.
+El domingo por la noche, la agencia marítima británica informó de dos impactos más. Un granelero y un petrolero fueron alcanzados por proyectiles desconocidos y ambos se incendiaron. No hubo víctimas, y nadie ha reivindicado el ataque. Irán, por su parte, asegura que otros petroleros chocaron con minas en rutas no autorizadas.
 
-Mi lectura para ti, si trabajas en finanzas corporativas, es doble. Por un lado, el coste de la deuda en euros podría estar cerca de su techo. Eso da algo de visibilidad para planificar la financiación de dos mil veintisiete. Por otro lado, el tipo de cambio es ahora el riesgo más vivo. Si tu empresa compra en dólares, quizá sea buen momento para revisar sus coberturas.
+Ojo con ese matiz. Las afirmaciones de Irán sobre las minas no están confirmadas de forma independiente. El centro de información marítima multinacional no las ha validado, según la agencia France Presse. Lo que sí contaba ese centro el día diecisiete era una docena de buques atacados en el estrecho desde principios de mes.
 
-Cambiamos de tercio y cruzamos el Atlántico. Ayer te contaba que Wall Street rebotaba con los chips y que no estaba claro si era el suelo. Pues anoche el rebote se convirtió en una de las mejores sesiones del año. El S and P quinientos firmó su segunda mayor subida de dos mil veintiséis, y el Nasdaq subió más de un cuatro por ciento.
+Para entender el contexto, recuerda que la guerra con Irán empezó a finales de febrero. El estrecho reabrió en junio, volvió a cerrarse en julio, y Estados Unidos mantiene un bloqueo naval a los puertos iraníes. El secretario de Estado, Marco Rubio, dijo este fin de semana que el flujo de petróleo se ha restablecido en gran medida. Pero admitió que no están más cerca de terminar la guerra.
 
-El protagonista fue otra vez Nvidia, que se disparó casi un doce por ciento. Para entenderlo, hay que recordar de dónde viene. El martes cerraba a la mitad de su máximo de octubre. La castigaba un escándalo de seguridad nacional por sospechas de contrabando de chips hacia China.
+¿Y el petróleo? Esta mañana el Brent sube de forma moderada y sigue en torno a los noventa dólares por barril, en el contrato de futuros de referencia. Lo llamativo es la semana pasada. Al principio tocó mínimos de cuatro meses por el temor a un exceso de oferta. Y terminó con su primera subida semanal en tres semanas.
 
-Ayer declaraba en el Senado el secretario de Comercio, Howard Lutnick, sobre ese caso. Pero los analistas citados por Reuters dicen que la subida no tuvo que ver con su comparecencia. La explicación es más simple: los semiconductores estaban muy castigados y los inversores salieron a por ellos.
+A eso se suman los hutíes de Yemen, que han atacado instalaciones energéticas en el sur de Arabia Saudí. Priyanka Sachdeva, de Phillip Nova, lo resume bien: el problema no es que falten barriles, sino la incertidumbre sobre cómo llegan al mercado. Y Goldman Sachs cree que los costes de transporte seguirán altos mientras dure el conflicto.
 
-Anthony Saglimbene, de Ameriprise, lo explica así: es la zona que más sufrió con el cambio de sentimiento sobre la inteligencia artificial. Y estaba tan sobrevendida que los inversores decidieron empujarla. De hecho, el índice de semiconductores de Filadelfia encadena su mayor subida en dos días desde dos mil dos.
+Para una empresa española esto tiene una lectura práctica. Aunque el precio del crudo no se dispare, el seguro y el flete sí encarecen las importaciones. Si tu empresa depende de la logística marítima desde Asia o el Golfo, conviene revisar esos costes en el presupuesto del año que viene.
 
-Pero ojo, que la incertidumbre sigue ahí. El secretario del Tesoro, Scott Bessent, descartó vender a China chips más avanzados que el modelo H doscientos de Nvidia. Y el mercado sigue esperando más subidas de tipos de la Fed.
+Y esto enlaza con nuestra tercera historia: los tipos de interés. El miércoles se publica el índice subyacente de precios del consumo personal, el indicador de inflación favorito de la Reserva Federal. Los analistas esperan que la tasa anual suba al tres coma cuatro por ciento. Sería el nivel más alto desde finales de dos mil veintitrés.
 
-Y luego llegó Micron, tras el cierre. Sus resultados fueron récord. Sus ingresos se han multiplicado por más de cuatro en un año, batió las previsiones de los analistas y anticipó otro trimestre récord. Además, ha vendido toda su memoria de alto rendimiento para dos mil veintisiete y amplía con fuerza su programa de recompra de acciones.
+El mercado ya da por hecha otra subida de la Fed el veintisiete de enero, con una probabilidad de más del ochenta por ciento. Los analistas de TD Securities son tajantes. Creen que con la inflación por encima del objetivo y la actividad sólida, es muy difícil que la Fed no suba. Y añaden algo revelador: para la Fed, que la bolsa caiga no es un fallo, es parte del plan.
 
-¿Y qué hizo la acción? Cayó en torno a un seis por ciento fuera de hora. ¿Por qué? Yahoo Finance apunta a que el mercado esperaba unas previsiones todavía mejores, y a la recogida de beneficios. La acción había subido un veinte por ciento en cinco sesiones y casi se había triplicado en el año.
+Ese telón de fondo ayuda a entender un análisis que publica hoy Reuters, y que creo que te interesa especialmente. El año que viene, gobiernos y empresas emitirán una cantidad récord de bonos. La firma de datos Debtwire lo estima en unos veintidós billones de dólares, más que este año.
 
-Hay un segundo detalle que recoge Investing. Micron dice que vigila los permisos de exportación, la financiación de los centros de datos y la debilidad del consumo, factores que afectan a su visión de la demanda. Mi lectura es que el mercado ha escuchado esa frase con más atención que los récords. La pregunta de fondo no es si la inteligencia artificial vende, sino quién financia todo ese gasto.
+Detrás hay dos motores. Por un lado, los déficits públicos, el gasto en defensa y una carga de intereses más alta por la guerra. Alemania, por ejemplo, emitirá un volumen récord de deuda, según los cálculos de Commerzbank. Por otro, el gasto de las grandes tecnológicas en inteligencia artificial, financiado cada vez más con deuda.
 
-Vamos con España, donde el Ibex rompió ayer una racha de cinco caídas seguidas y subió alrededor de un uno por ciento. Pero la noticia está en dos operaciones corporativas.
+RJ Gallo, de Federated Hermes, lo dice claro: la competencia por el capital es real. Y afectará al coste de financiación de todos, estén o no en la inteligencia artificial. Pero no todo el mundo es tan pesimista. En Vanguard creen que habrá compradores de sobra, porque la renta fija ofrece ahora rentabilidades muy atractivas.
 
-La primera es Acciona. La matriz va a absorber a su filial de renovables, Acciona Energía, de la que ya controla más del noventa por ciento. Los minoritarios recibirán acciones de Acciona a cambio, sin dinero en efectivo. La filial dejará de cotizar, previsiblemente en abril.
+Mi lectura para ti, desde las finanzas corporativas, es esta. El viernes te decía que el coste de la deuda en euros podría estar cerca de su techo. Eso sigue siendo cierto para los tipos oficiales del BCE. Pero los diferenciales son otra historia. Si el mercado se llena de papel de grandes emisores, los medianos pagarán más por colocarse. Adelantar refinanciaciones a enero puede tener sentido.
 
-Para entender por qué, hay que volver a febrero. Entonces, José Manuel Entrecanales abrió una revisión estratégica porque creía que la bolsa no valoraba bien la filial. Se interesaron fondos como Brookfield, KKR o BlackRock, y al final solo quedaron EQT y Ardian. Pero la oferta que buscaba Acciona no llegó.
+Vamos con España. El Ibex cerró el viernes con una subida cercana al uno por ciento y salvó los diecinueve mil puntos, aunque encadena dos semanas en negativo. Pero la noticia está en el traspaso de poder.
 
-Como cuenta Cinco Días, el canje valora Acciona Energía en unos seis mil cuatrocientos millones de euros. Es un veintiséis por ciento menos que el precio de su salida a bolsa en dos mil veintiuno. Acciona había pedido a los fondos una valoración de entre nueve mil y diez mil millones.
+Según Infobae, el equipo de Feijóo ha enviado a Moncloa un documento con noventa y tres exigencias para la transición. Entre ellas, paralizar nombramientos y frenar operaciones corporativas de la SEPI hasta la investidura, prevista para después de Reyes. Y en el foco están cinco cotizadas del Ibex: Telefónica, Indra, Redeia, Enagás y Aena.
 
-La compañía defiende que con un solo balance tendrá más capacidad para invertir en proyectos que combinan energía e infraestructuras, como redes eléctricas, centros de datos o desaladoras. Al mercado no le gustó: ambas acciones cayeron en torno a un cuatro por ciento. Mi lectura es que la operación certifica algo incómodo: el castigo a las renovables en bolsa no lo han querido corregir ni los grandes fondos.
+En Indra, Expansión publica que su presidente, Ángel Simón, da por hecho el final de su etapa, aunque no lo ha comunicado al consejo. Y en Aena, Maurici Lucena ya ha aplazado la presentación de su plan estratégico hasta que haya nuevo Gobierno. Mi lectura es que, hasta las juntas de primavera, estas compañías vivirán con cierta parálisis en las grandes decisiones.
 
-La segunda operación es FCC. La constructora vende al fondo australiano IFM el cincuenta y uno por ciento que le quedaba de Aqualia, su filial de agua. Cobrará unos dos mil novecientos millones de euros en efectivo, y el fondo asume además un préstamo de unos ochocientos millones. Expansión lo enmarca en una estrategia más amplia: Carlos Slim está haciendo caja en FCC con ventas de activos.
+En startups, como cada lunes, repaso breve de la semana. El Referente destaca que la gestora madrileña Kibo Ventures ha cerrado su cuarto fondo en ciento cincuenta millones de euros, el mayor de su historia. También recoge la ronda de veintitrés millones de euros de Zinco, liderada por Left Lane Capital. Y Unicaja lanza Edge, con la previsión de invertir hasta sesenta millones en startups tecnológicas en cinco años.
 
-Contrasta con lo de Acciona. Unos no encuentran comprador al precio que quieren, y otros sí, en un negocio regulado y muy estable como el agua. Los fondos de infraestructuras siguen pagando bien por activos predecibles.
+Para cerrar, lo que conviene vigilar. Hoy, la votación en la Cámara de Representantes sobre los chips y cómo reaccionan Nvidia y, en Europa, ASML. El miércoles, el dato de inflación que puede confirmar la subida de la Fed en enero. Y de fondo, Ormuz: cada ataque a un petrolero se nota en el precio de la energía.
 
-En startups, un apunte breve. La aseguradora Santalucía lanza un fondo de capital riesgo de treinta millones de euros para invertir en una veintena de startups en España y Europa. Se centrará en hogar, movilidad, longevidad, mascotas e inteligencia artificial, y ofrecerá a las startups probar sus productos con su base de clientes.
-
-Para cerrar, lo que conviene vigilar hoy. Primero, cómo abre Micron y si el rebote de los chips aguanta un día más, o si los resultados lo enfrían. Segundo, el yen y las palabras del gobernador del Banco de Japón, Kazuo Ueda, sobre el ritmo de subidas del año que viene. Y tercero, el euro: si su racha de caídas se alarga una semana más, el debate sobre la divergencia con la Fed ganará fuerza.
-
-Gracias por escucharme toda la semana. Que tengas un buen viernes y un buen fin de semana. El lunes, más.
+Que tengas un buen lunes. Mañana, más.
