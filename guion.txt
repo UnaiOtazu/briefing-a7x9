@@ -1,75 +1,77 @@
-Buenos días, es viernes veinticinco de diciembre. Feliz Navidad. Hoy las bolsas de Europa y Estados Unidos están cerradas, así que hay menos ruido y más tiempo para entender las cosas.
+Buenos días, es lunes veintiocho de diciembre. Es el día de los Inocentes, pero te prometo que lo de hoy va en serio.
 
-El gran tema es uno que ha ido creciendo todo el mes, casi sin que nos diéramos cuenta: la oleada de ciberataques. Ayer lo reconoció Endesa. Después te cuento qué ha decidido Trump con la ley de los chips. También hablamos del Banco Central Europeo, que quiere levantar el pie. Y de una gran compra en el tabaco que tiene a una empresa española en vilo.
+El gran tema es el giro de Trump con la ley de los chips. El jueves decía que la firmaba. Anoche dijo que no, pero que tampoco piensa pararla. Te cuento por qué eso le importa a Europa. Después hablamos de otro aviso que llega de China, el de los precios. También del seguro contra impagos de la inteligencia artificial, que se ha disparado. Y de un mensaje de Washington a Irán que nadie ha contestado todavía.
 
-Empezamos por Endesa. La eléctrica ha avisado a sus clientes de que les han robado datos personales: nombres, teléfonos, correos y números de DNI. Lo sabía desde el nueve de diciembre. La compañía asegura que los datos bancarios están a salvo. Y añade que no le consta ningún uso fraudulento.
+Empezamos por los chips. El viernes te decía que Trump había prometido firmar la ley, y que faltaba ver si lo hacía. Pues ha elegido una tercera vía. La ley entrará en vigor sin su firma.
 
-Pero lo interesante es por dónde entraron. No atacaron a Endesa. Atacaron a un proveedor tecnológico, el que gestionaba la firma digital de los contratos. Es una puerta lateral, y es justo la que muchas empresas vigilan menos.
+En Estados Unidos eso es posible. Si el presidente no firma ni veta dentro de plazo, el texto sale adelante solo. Y el plazo termina el uno de enero.
 
-Endesa no está sola. Expansión ha recopilado los robos de datos y los intentos de este mes, y en la lista aparecen Seur, Sanitas, Indra, Aena, Renfe o la Agencia Tributaria. Según la plataforma Brechas punto es, en los veinte primeros días de diciembre hubo más del doble de incidentes que en noviembre.
+Su explicación, publicada en redes, es muy dura. Dice que la norma es innecesaria, que es hostil e insultante para China, y que es peligrosa para el propio país. Teme que Pekín deje de comprar soja y maíz americanos. Y cree que empujará a los chinos a fabricar antes sus propios chips.
 
-Tampoco es un problema español. Esta misma madrugada, la aduana de Corea del Sur ha reconocido un ataque que puede haber expuesto los datos de unas ochocientas sesenta mil personas. Sospecha que los piratas usaron inteligencia artificial.
+Entonces, ¿por qué no la veta? Porque no le salen las cuentas. El Congreso la aprobó sin un solo voto en contra. Además, los demócratas toman el control de las dos cámaras el tres de enero. Anna Wu, estratega de Floodlines Research, lo resume en Bloomberg: Trump tenía poco margen.
 
-Y en Canadá la historia ha llegado a los cajeros. El Gobierno aconsejó guardar algo de efectivo en casa, por si un ataque tumbaba la banca digital. Mucha gente hizo caso a la vez, y algunas oficinas se han quedado cortas de billetes. Un operador de cajeros lo aclara en la BBC: no es un pánico bancario, es un problema de logística.
+Mi lectura es que el gesto va dirigido a Pekín. Es una forma de decirle a Xi Jinping que esta ley no es suya. La duda es si a China le basta con eso.
 
-En Europa hemos oído un consejo parecido. Lo dio el lunes Anneli Tuominen, del consejo de supervisión del Banco Central Europeo. Recomendó tener en casa una cantidad limitada de efectivo. No porque el dinero vaya a desaparecer, dijo, sino porque puede haber retrasos e interrupciones. Los incidentes que le comunican los bancos se han duplicado este año.
+De momento, el tono no invita al optimismo. El Ministerio de Comercio chino habla de caos en las cadenas de suministro y promete represalias. Pero hay quien rebaja el susto. Kazuyuki Muramatsu, de la gestora japonesa Nagomi Capital, no espera una respuesta agresiva. Eso sí, avisa de que limitar las tierras raras sería un riesgo nuevo para los mercados.
 
-¿Por qué ahora? La BBC señala una herramienta llamada Artex. Nació en julio para ayudar a los expertos en seguridad a probar sus propias defensas. Los delincuentes se la descargaron por miles. Permite que alguien con pocos conocimientos ponga a trabajar a un grupo de agentes de inteligencia artificial, día y noche, buscando puertas abiertas.
+Y aquí está lo que nos toca de cerca. La ley no se queda en las empresas americanas. Pide a los aliados que apliquen los mismos límites, y eso apunta directamente a ASML. Es la compañía más valiosa de Europa, y fabrica las máquinas con las que se hacen los chips.
 
-Aquí te debo una aclaración. Tuominen también dijo que un modelo de Anthropic, Claude Mythos, ha cambiado las reglas del juego para los piratas. Este programa se prepara con un modelo de esa misma empresa, y es justo que lo sepas.
+Sus equipos más avanzados nunca se han vendido a China. Lo nuevo es que la norma alcanza también a máquinas más antiguas y a su mantenimiento. La empresa advierte de que eso puede agravar la escasez de chips.
 
-Ahora bien, no todo el mundo culpa a la inteligencia artificial. El Financial Times recoge la opinión de Marcus Hutchins, un investigador británico que conoce bien ese mundo. Dice que los atacantes la usan sobre todo para algo muy viejo: engañar a la gente para que entregue sus claves. Y en Orange Cyberdefense creen que esta tecnología no causa el problema, sino que destapa el que ya existía.
+La Cámara de Comercio europea en China describe muy bien la trampa. Si una empresa no cumple, puede castigarla Washington. Si cumple, puede castigarla Pekín. El editorial de Cinco Días lo dice con menos diplomacia: Estados Unidos castiga a China y Europa paga los platos rotos.
 
-Mi lectura es que, para una empresa, ese debate importa menos de lo que parece. Con o sin inteligencia artificial, los ataques son más y llegan más rápido. Y el caso de Endesa apunta al sitio que yo miraría primero: los proveedores.
+La historia tiene además un capítulo judicial de esta misma madrugada. Singapur ha presentado cargos contra Megaspeed, la empresa que está en el centro del escándalo de Nvidia. La acusa de conspirar para mover servidores con chips de la marca, obtenidos de forma delictiva. En Estados Unidos también la investigan, por si ayudó a desviarlos a China.
 
-Si trabajas en finanzas, hay tres preguntas que merecen un hueco en enero. Qué proveedores guardan datos de tus clientes. Qué dice el contrato si les atacan a ellos. Y cuántos días podrías cobrar y pagar si se cae uno de esos sistemas.
+¿Y qué hago yo con esto si trabajo en finanzas en España? El viernes te proponía revisar qué componentes dependen de minerales chinos. Hoy añado una segunda pregunta. Qué proveedores tuyos venden a la vez en Estados Unidos y en China. Son los que pueden quedar atrapados en medio.
 
-De la seguridad informática pasamos a la seguridad nacional, que es como Washington ve los chips. Ayer te decía que el titular pendiente era la firma de Trump. Pues ya hay respuesta, o casi. El presidente ha dicho que firmará la ley que endurece la venta de chips avanzados a China.
+Y no nos vamos de China, porque hay otra noticia menos ruidosa y quizá más importante para tu presupuesto. El Financial Times cuenta hoy que se está acabando la época de los productos chinos cada vez más baratos.
 
-Lo dijo sin ningún entusiasmo. Contó a la cadena NBC que la ley puede causar muchos problemas, pero que no la va a vetar. Hasta el momento de preparar este programa no he encontrado confirmación de que haya firmado. Tiene de plazo hasta el uno de enero.
+Para entenderlo hay que volver unos años atrás. Tras la pandemia, China tenía demasiadas fábricas y poca demanda en casa. ¿Qué hizo? Bajar precios y exportar. Para la industria europea fue un dolor de cabeza. Para el consumidor fue un alivio, porque ayudó a contener la inflación.
 
-¿Por qué cede, si no le gusta? Él no lo ha explicado con claridad. Pero hay un dato que ayuda a entenderlo: el Congreso la aprobó por unanimidad. Mi interpretación es que un veto habría sido una batalla perdida.
+Eso se ha dado la vuelta. Lo que la zona euro compra en China se ha encarecido casi un diez por ciento en un año. Y ya van cuatro meses seguidos a ese ritmo. Influyen la energía, más cara, la electrónica ligada a la inteligencia artificial y un yuan más fuerte.
 
-Lo que sí ha hecho es enseñar cómo piensa aplicarla. Dice que protegerá los chips de élite y que el resto quiere venderlos por todo el mundo. Es un matiz importante, porque la ley distingue entre dos niveles. Los más potentes quedan vetados para China. Los de una generación anterior se podrán vender con licencia, avisando antes al Congreso.
+Hay un matiz necesario. Parte de la subida se explica porque China vende ahora productos de más valor. Y en la tienda todavía no se nota: en noviembre, los juguetes y los electrodomésticos aún bajaban de precio en la zona euro. Los pedidos se hacen con meses de antelación, así que el efecto llega con retraso.
 
-Pekín ha respondido con dureza. Su embajada en Washington promete contramedidas firmes. Y ten presente lo que hablamos ayer: Reuters contó que China estudia cortar la exportación de tierras raras si la ley sale adelante. Trump le quita hierro y dice que su relación con Xi Jinping es buena.
+Carsten Brzeski, economista de ING, avisa de lo que puede venir. Cree que el alivio chino era pasajero. Cuanta más cuota de mercado ganan esos fabricantes en Europa, más fácil les resulta subir precios.
 
-Los analistas tampoco van todos a una. Anshel Sag, de la consultora Moor Insights, cree que la norma frenará las ventas en el extranjero. Jay Goldberg, de Seaport, recuerda que los fabricantes se han vuelto muy hábiles buscando resquicios. Y la bolsa americana, de momento, se quedó con la tregua comercial y cerró la Nochebuena en positivo.
+Esto enlaza con lo que hablábamos el viernes del Banco Central Europeo. El gobernador griego, Yannis Stournaras, ve muy probable una pausa en las subidas de tipos. Si los productos importados dejan de ayudar, mi interpretación es que esa pausa será más difícil de defender. No es lo que dice el banco, es lo que yo vigilaría.
 
-Lo que yo vigilaría es el orden de los acontecimientos. Primero la firma, después la respuesta china. Ayer te proponía revisar qué componentes dependen de minerales chinos. Hoy te diría que lo hagas antes, porque el margen puede ser de días y no de meses.
+En la práctica, si compras en Asia, yo no daría por bueno el precio del año pasado. Pediría a compras una estimación nueva antes de cerrar los márgenes de dos mil veintisiete.
 
-Y esto enlaza con los tipos de interés, porque otro golpe al suministro sería más inflación. Es justo lo que menos necesita el Banco Central Europeo.
+Seguimos con dinero, pero cambiamos de tercio. Vamos a la deuda de la inteligencia artificial. Hay un seguro que los inversores compran por si una empresa no devuelve lo que debe. Se llama credit default swap, y funciona como un termómetro. Cuanto más cuesta, más miedo hay.
 
-Yannis Stournaras, gobernador del Banco de Grecia y miembro del consejo que decide los tipos, ha hablado con Reuters. Cree muy probable una pausa en la próxima reunión, después de tres subidas este año. No quiere una respuesta contundente. Quiere bajar la inflación sin hacer daño a la economía ni a los bancos.
+Pues ese termómetro está en máximos para varios gigantes tecnológicos. El Financial Times cita a Oracle, Amazon, Meta, Alphabet, la dueña de Google, o SpaceX, entre otros. En el caso de SoftBank, el gran inversor japonés, no se veía un nivel así desde la crisis financiera.
 
-Lo llamativo es que lo diga ahora. Hace una semana, el propio banco empeoró sus previsiones. Espera que la inflación siga por encima del tres por ciento también el año que viene, y que en dos mil veintiocho todavía no haya vuelto del todo al objetivo.
+¿Significa que van a quebrar? No, y conviene no exagerar. Lo que ha cambiado es la forma de pagar la fiesta. Estas empresas eran máquinas de generar caja. Ahora piden prestado a lo grande para levantar centros de datos. Morgan Stanley espera que esa deuda crezca mucho el año que viene, hasta rozar el billón de dólares.
 
-Entonces, ¿por qué parar? Porque dentro de la casa hay discusión. Reuters contó que varios miembros del consejo creen que los técnicos exageran las subidas de precios futuras. Otros defendieron esas cifras. Stournaras, además, deja una puerta abierta: hay mucha incertidumbre y nadie puede comprometerse de antemano.
+Parte de la subida es, además, pura mecánica. Lo explica Stefan Tsonev, de la gestora Sternlight. Muchos bancos y fondos ya tienen demasiada deuda de los mismos nombres. Compran protección para no pasarse de sus límites. Pero él mismo añade el otro motivo: las dudas sobre si la inteligencia artificial dará el dinero que promete.
 
-El mercado se ha quedado a medio camino. Descuenta una subida más, como muy tarde en junio. Los analistas de LMAX incluso ven sitio para que el banco sorprenda con más dureza, y eso ayudaría al euro.
+En Kutxabank miran un paso más allá. Les preocupa menos que se frene la inversión que un posible contagio al sistema financiero. Aun así, siguen siendo positivos con la bolsa para el año que viene, y prefieren la europea.
 
-Stournaras dejó otra idea que me parece valiosa. Dice que no hemos caído en el estancamiento con inflación gracias a la enorme inversión en inteligencia artificial. Pero esa muleta tiene sus dudas. Cinco Días dedica hoy un análisis a ello, y en la gestora Schroders avisan de que el mayor riesgo es cómo se financia.
+Te recuerdo, por transparencia, que este programa se prepara con un modelo de Anthropic, una empresa que vive de lleno este ciclo de inversión.
 
-Para una empresa española, mi lectura es prudente. Pausa no significa bajada. Si tienes deuda a tipo variable o vencimientos en dos mil veintisiete, yo haría el presupuesto con los tipos donde están. Y guardaría un escenario con una subida más.
+Hay un reverso de esta historia, y es el empleo. Expansión ha sumado los recortes anunciados este año por las grandes empresas del mundo. Salen unos seiscientos mil puestos, el doble que el año pasado. No todo es inteligencia artificial: pesan también el consumo débil y la competencia china, sobre todo en el automóvil.
 
-Cambiamos de tercio y nos vamos al tabaco. El martes te contaba que Imperial Brands se resistía a la oferta de la americana Altria y de Japan Tobacco. En Jefferies pronosticaban acuerdo a un precio algo mayor. Y por ahí va la cosa.
+Pero Oracle reúne las dos caras. Ha planteado recortar hasta treinta mil empleos mientras dispara su inversión en centros de datos. Mi lectura es que el mercado empieza a preguntar lo mismo que preguntaría cualquier director financiero. Cuándo vuelve ese dinero.
 
-Tras rechazar cuatro ofertas, el consejo de Imperial está dispuesto a recomendar la quinta. La valora en unos treinta y seis mil millones de euros. Todavía no es firme: quedan por negociar los permisos y quién asume los riesgos. El nuevo plazo es el quince de enero.
+Y nos queda la energía. Reuters ha sabido, por un alto cargo iraní, que el vicepresidente americano propuso a Teherán hablar cara a cara. El mensaje salió hace tres semanas e incluía hasta un número de WhatsApp. Irán no ha respondido.
 
-La lógica es sencilla. Cada vez se fuma menos en los países ricos, y las tabaqueras buscan tamaño para financiar los productos alternativos. Pero hay accionistas y analistas molestos. Rae Maile, de la firma Peel Hunt, describe la oferta como un caldo aguado para Navidad. En Jefferies, en cambio, creen que los accionistas acabarán aceptando.
+El contexto es una guerra que empezó en febrero y que está en punto muerto. Irán mantiene restricciones en el estrecho de Ormuz, y Estados Unidos bloquea sus puertos. Teherán pone siete condiciones para sentarse, entre ellas levantar ese bloqueo.
 
-¿Y por qué nos importa? Por Logista, la distribuidora española, que es mitad de Imperial. Los compradores quieren bajar del treinta por ciento para no tener que lanzar una opa. Pero hay un segundo problema, del que se habla menos.
+El petróleo ha reaccionado con dudas. Bajó de madrugada, al conocerse la noticia, y luego se frenó. Tiene lógica, porque este mismo fin de semana hubo nuevos ataques a petroleros cerca de Omán.
 
-Logista le presta a Imperial la caja que le sobra, y cobra intereses por ello. En septiembre eran más de dos mil seiscientos millones de euros. Ese acuerdo se renueva en dos mil veintisiete. Bankinter teme que cambien las condiciones y sufra el dividendo, y ha pasado a recomendar vender.
+Donde mejor se ve el problema es en los seguros de los barcos. Cinco Días ha hablado con quienes los negocian. Antes de la guerra, cubrir un petrolero en el Golfo costaba una parte mínima de su valor. Ahora, cruzar Ormuz puede costar entre un cinco y un diez por ciento del barco. Y eso acaba en el precio de lo que compramos.
 
-Me parece una lección de tesorería de primera. Un acuerdo cómodo con tu accionista principal vale mucho, hasta que cambia el accionista.
+¿Se arregla si hay acuerdo? Solo en parte. Fatih Birol, director de la Agencia Internacional de la Energía, cree probable que el final de la crisis esté cerca. Pero dice que sus consecuencias durarán décadas. Los países ya no buscan al proveedor más barato, sino al más fiable.
 
-Seguimos en España, con dos apuntes. Hoy está convocada la primera huelga nacional de repartidores a domicilio. La lidera Comisiones Obreras y la rechazan otros sindicatos, entre ellos UGT, que prefiere seguir negociando. De fondo está un sector que acaba de pasar de autónomos a asalariados y que, según el sindicato convocante, sigue sin unas reglas comunes.
+Para una empresa, yo lo traduciría así. Aunque llegue la paz, no contaría con que transporte y energía vuelvan pronto a los costes de antes.
 
-El segundo apunte es bueno, y va de startups. Según El Referente, la inversión de este año supera los cuatro mil millones de euros, muy por encima del año pasado. Lo curioso es que el número de operaciones apenas ha cambiado. Es decir, hay más dinero, pero repartido en cheques más grandes.
+Vamos con España. Hoy el Rey empieza la ronda de consultas para la investidura. Mañana recibe a Vox, al PSOE y al PP. Feijóo cuenta con el apoyo ya anunciado de Vox, y sitúa su investidura en la semana del once de enero. Falta lo que más interesa a las empresas: el programa. Los dos partidos siguen negociándolo y no dan fechas.
 
-Y desde Barcelona, Kintai ha cerrado esta semana una línea de hasta doscientos cincuenta millones de euros con un fondo británico. Se dedica a adelantar el cobro de facturas a pequeñas empresas. No es capital, es deuda para prestar. En la CNMV, ayer no vi nada relevante.
+En la bolsa, el nombre pendiente es Grifols. Busca consejero delegado, porque Nacho Abia se marcha a finales de marzo. Según El País, la intención es anunciar al sustituto en enero. Fue quien devolvió la calma tras el ataque del fondo Gotham. Alantra teme que el relevo retrase la salida a bolsa del negocio americano, clave para reducir deuda. La compañía sostiene que ese proyecto no se ve afectado.
 
-Para los próximos días, yo miraría tres cosas. La primera, si Trump firma y cómo contesta Pekín. La segunda, la vuelta de las bolsas el lunes, con muy poca gente operando. Y el miércoles, las actas de la Reserva Federal, que pueden aclarar cuánto desacuerdo hay sobre los tipos.
+En la CNMV no consta información privilegiada de los últimos tres días. Y en startups, semana de Navidad, muy tranquila. Me quedo con Davant, que ha captado unos doscientos mil euros. Prepara un asesor financiero con inteligencia artificial y quiere que lo autorice la CNMV. Es una ronda pequeña, pero la idea es interesante: que alguien responda por lo que aconseja la máquina.
 
-Hasta aquí el programa de hoy. Gracias por escucharme también en Navidad. Disfruta del día con los tuyos, y nos oímos el lunes.
+Para hoy, fíjate primero en Pekín, por si contesta a la decisión de Trump. Mira también cómo abren los fabricantes europeos de chips, porque en Asia las bolsas han caído por este asunto. Londres está cerrada, así que habrá poco volumen y los movimientos pueden engañar. Y guarda un hueco el miércoles para las actas de la Reserva Federal.
+
+Hasta aquí el programa de hoy. Gracias por escucharme. Que tengas un buen lunes, y nos oímos mañana.
