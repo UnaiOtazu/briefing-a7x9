@@ -1,77 +1,69 @@
-Buenos días, es lunes veintiocho de diciembre. Es el día de los Inocentes, pero te prometo que lo de hoy va en serio.
+Buenos días, es martes veintinueve de diciembre.
 
-El gran tema es el giro de Trump con la ley de los chips. El jueves decía que la firmaba. Anoche dijo que no, pero que tampoco piensa pararla. Te cuento por qué eso le importa a Europa. Después hablamos de otro aviso que llega de China, el de los precios. También del seguro contra impagos de la inteligencia artificial, que se ha disparado. Y de un mensaje de Washington a Irán que nadie ha contestado todavía.
+El gran tema de hoy está en el Caribe. Estados Unidos bombardeó ayer La Habana, y las bolsas casi ni pestañearon. Te cuento qué busca Trump, por qué el mercado está tan tranquilo y qué factura han pagado ya las hoteleras españolas. Después vamos a Wall Street, donde este año han ganado las empresas aburridas. Y terminamos en casa, con una pregunta que hereda el próximo Gobierno: quién paga la luz de la inteligencia artificial.
 
-Empezamos por los chips. El viernes te decía que Trump había prometido firmar la ley, y que faltaba ver si lo hacía. Pues ha elegido una tercera vía. La ley entrará en vigor sin su firma.
+Empezamos por Cuba. En la madrugada del lunes, cazas estadounidenses atacaron una instalación militar y un astillero en el puerto de La Habana. Según Washington, allí se fabricaban drones y misiles que amenazaban a Estados Unidos. El presidente cubano, Miguel Díaz-Canel, lo niega. Habla de un golpe limitado, pero injustificado, y ha roto relaciones diplomáticas.
 
-En Estados Unidos eso es posible. Si el presidente no firma ni veta dentro de plazo, el texto sale adelante solo. Y el plazo termina el uno de enero.
+El Financial Times lo describe como el ataque americano más importante contra la isla desde Bahía de Cochinos, en mil novecientos sesenta y uno. Y es la tercera gran acción militar de Trump este año, después de Venezuela e Irán.
 
-Su explicación, publicada en redes, es muy dura. Dice que la norma es innecesaria, que es hostil e insultante para China, y que es peligrosa para el propio país. Teme que Pekín deje de comprar soja y maíz americanos. Y cree que empujará a los chinos a fabricar antes sus propios chips.
+¿Por qué ahora? Para entenderlo hay que mirar el año entero. Washington lleva meses cortando el petróleo que llega a la isla. Endureció las sanciones en mayo. Y hubo contactos con el entorno de los Castro que no dieron fruto. El ataque es el siguiente escalón de esa presión.
 
-Entonces, ¿por qué no la veta? Porque no le salen las cuentas. El Congreso la aprobó sin un solo voto en contra. Además, los demócratas toman el control de las dos cámaras el tres de enero. Anna Wu, estratega de Floodlines Research, lo resume en Bloomberg: Trump tenía poco margen.
+También hay una lectura de política interna. Marko Papic, estratega de BCA Research, cree que Trump quiere desviar la atención de Irán, una guerra impopular, hacia un conflicto que puede ganar fácilmente. Es su opinión, pero encaja con el calendario. Los demócratas toman el control del Congreso este domingo y ya anuncian una votación para frenar las operaciones militares.
 
-Mi lectura es que el gesto va dirigido a Pekín. Es una forma de decirle a Xi Jinping que esta ley no es suya. La duda es si a China le basta con eso.
+Ahora bien, ¿por qué el mercado apenas se ha movido? Porque los inversores hacen una pregunta muy fría: qué suministro se puede cortar. Con Ucrania fueron el petróleo y el gas rusos. Con Irán, el estrecho de Ormuz. Cuba no produce energía relevante ni controla ninguna ruta clave. Lo explica así Javier Cabrera, analista de XTB.
 
-De momento, el tono no invita al optimismo. El Ministerio de Comercio chino habla de caos en las cadenas de suministro y promete represalias. Pero hay quien rebaja el susto. Kazuyuki Muramatsu, de la gestora japonesa Nagomi Capital, no espera una respuesta agresiva. Eso sí, avisa de que limitar las tierras raras sería un riesgo nuevo para los mercados.
+El petróleo es la mejor prueba. Subió un momento con la noticia y acabó el día más barato. Solo hubo movimiento en rincones concretos. Cayeron las compañías de cruceros, que hacen su temporada de invierno en el Caribe. Y el dólar se reforzó, como suele pasar cuando hay miedo.
 
-Y aquí está lo que nos toca de cerca. La ley no se queda en las empresas americanas. Pide a los aliados que apliquen los mismos límites, y eso apunta directamente a ASML. Es la compañía más valiosa de Europa, y fabrica las máquinas con las que se hacen los chips.
+Ese dólar fuerte tiene una víctima, el yen. La moneda japonesa ha caído a mínimos desde julio, cuando Tokio y Washington tuvieron que intervenir para sostenerla. Si compras o vendes en Japón, es un cambio que conviene mirar antes de cerrar el año.
 
-Sus equipos más avanzados nunca se han vendido a China. Lo nuevo es que la norma alcanza también a máquinas más antiguas y a su mantenimiento. La empresa advierte de que eso puede agravar la escasez de chips.
+¿Dónde está el riesgo, entonces? En que esto no termine aquí. Trump ha dicho que hay un plazo corto para negociar, y ha llamado a esto la fase uno. En Natixis avisan de que todo cambiaría con una escalada o con la entrada de otros países. Y en Bankinter recuerdan un detalle importante: China es el mayor socio comercial de Cuba.
 
-La Cámara de Comercio europea en China describe muy bien la trampa. Si una empresa no cumple, puede castigarla Washington. Si cumple, puede castigarla Pekín. El editorial de Cinco Días lo dice con menos diplomacia: Estados Unidos castiga a China y Europa paga los platos rotos.
+Para España, la historia tiene otra lectura. El País cuenta que el golpe económico llegó antes que las bombas. Meliá, Iberostar y Barceló se marcharon de la isla este verano. La isla ya estaba sin combustible y casi sin turistas. El golpe final fue una orden de Trump que castigaba a quien hiciera negocios con el conglomerado militar cubano, dueño de muchos de esos hoteles.
 
-La historia tiene además un capítulo judicial de esta misma madrugada. Singapur ha presentado cargos contra Megaspeed, la empresa que está en el centro del escándalo de Nvidia. La acusa de conspirar para mover servidores con chips de la marca, obtenidos de forma delictiva. En Estados Unidos también la investigan, por si ayudó a desviarlos a China.
+Meliá llevaba allí desde mil novecientos noventa. Salir le ha costado casi ochenta millones de euros en sus cuentas. Por eso ayer la noticia apenas la tocó en bolsa: el daño ya estaba reconocido.
 
-¿Y qué hago yo con esto si trabajo en finanzas en España? El viernes te proponía revisar qué componentes dependen de minerales chinos. Hoy añado una segunda pregunta. Qué proveedores tuyos venden a la vez en Estados Unidos y en China. Son los que pueden quedar atrapados en medio.
+Mi lectura es que ahí hay una lección para cualquier director financiero. Las hoteleras no se fueron por un bombardeo. Se fueron porque las sanciones hicieron imposible trabajar. Antes de los misiles suelen llegar las multas, los bancos que no operan y los seguros que no cubren. Yo revisaría el riesgo de sanciones de cada país con la misma seriedad que el riesgo de cambio.
 
-Y no nos vamos de China, porque hay otra noticia menos ruidosa y quizá más importante para tu presupuesto. El Financial Times cuenta hoy que se está acabando la época de los productos chinos cada vez más baratos.
+Y si los inversores no miran a Cuba, ¿a qué miran? A los tipos de interés y a la inteligencia artificial. Eso nos lleva a Wall Street, donde ha pasado algo que no se veía desde el año dos mil.
 
-Para entenderlo hay que volver unos años atrás. Tras la pandemia, China tenía demasiadas fábricas y poca demanda en casa. ¿Qué hizo? Bajar precios y exportar. Para la industria europea fue un dolor de cabeza. Para el consumidor fue un alivio, porque ayudó a contener la inflación.
+El Financial Times cuenta que las llamadas empresas de valor han batido a las de crecimiento por el mayor margen en décadas. Las de valor son las de toda la vida: farmacéuticas, bancos, eléctricas, productos de limpieza. Ganan dinero hoy y cotizan a precios razonables. Las de crecimiento son, sobre todo, las tecnológicas, que cotizan por lo que prometen ganar mañana.
 
-Eso se ha dado la vuelta. Lo que la zona euro compra en China se ha encarecido casi un diez por ciento en un año. Y ya van cuatro meses seguidos a ese ritmo. Influyen la energía, más cara, la electrónica ligada a la inteligencia artificial y un yuan más fuerte.
+Las primeras suben este año más de un veinte por ciento. Las segundas caen. Y la última vez que la distancia fue parecida, estaba pinchando la burbuja de las puntocom.
 
-Hay un matiz necesario. Parte de la subida se explica porque China vende ahora productos de más valor. Y en la tienda todavía no se nota: en noviembre, los juguetes y los electrodomésticos aún bajaban de precio en la zona euro. Los pedidos se hacen con meses de antelación, así que el efecto llega con retraso.
+La primera causa son los tipos. La Reserva Federal los ha subido dos veces este año, porque la guerra de Irán disparó la energía y la inflación. Con el dinero más caro, un beneficio lejano vale menos hoy. Es la misma cuenta que haces tú cuando descuentas los flujos de un proyecto y te suben la tasa.
 
-Carsten Brzeski, economista de ING, avisa de lo que puede venir. Cree que el alivio chino era pasajero. Cuanta más cuota de mercado ganan esos fabricantes en Europa, más fácil les resulta subir precios.
+La segunda causa son las dudas sobre la inteligencia artificial. Ayer te hablaba del seguro contra impagos de las grandes tecnológicas, que está en máximos. Esto es la otra cara de la misma moneda. Los inversores quieren saber cuándo se recupera tanta inversión en centros de datos.
 
-Esto enlaza con lo que hablábamos el viernes del Banco Central Europeo. El gobernador griego, Yannis Stournaras, ve muy probable una pausa en las subidas de tipos. Si los productos importados dejan de ayudar, mi interpretación es que esa pausa será más difícil de defender. No es lo que dice el banco, es lo que yo vigilaría.
+Pero no todo el mundo lo interpreta igual. Max Kettner, estratega de HSBC, dice que no ha sido un triunfo del valor, sino una liquidación del crecimiento. Muchos fondos tuvieron que vender sus tecnológicas a la carrera. Y al deshacer esas posiciones, recompraron las acciones aburridas contra las que habían apostado.
 
-En la práctica, si compras en Asia, yo no daría por bueno el precio del año pasado. Pediría a compras una estimación nueva antes de cerrar los márgenes de dos mil veintisiete.
+¿Y qué se espera para el año que viene? Los estrategas consultados por Reuters siguen viendo subidas para la bolsa americana. El riesgo es que los beneficios decepcionen. O que la Reserva Federal apriete más de la cuenta. Chris Galipeau, de Franklin Templeton, lo dice sin rodeos: la Fed puede romper esto.
 
-Seguimos con dinero, pero cambiamos de tercio. Vamos a la deuda de la inteligencia artificial. Hay un seguro que los inversores compran por si una empresa no devuelve lo que debe. Se llama credit default swap, y funciona como un termómetro. Cuanto más cuesta, más miedo hay.
+El que no está nada contento es Trump. El domingo llamó a la Reserva Federal el enemigo más grande y peligroso del país, por delante de China y de Rusia. Exige bajar los tipos. El banco central, que dirige Kevin Warsh, acaba de subirlos por unanimidad y apunta a más subidas en dos mil veintisiete.
 
-Pues ese termómetro está en máximos para varios gigantes tecnológicos. El Financial Times cita a Oracle, Amazon, Meta, Alphabet, la dueña de Google, o SpaceX, entre otros. En el caso de SoftBank, el gran inversor japonés, no se veía un nivel así desde la crisis financiera.
+Todo esto ya se nota en las operaciones corporativas en España. Expansión adelanta hoy un ejemplo muy claro. El fondo americano TA Associates ha aparcado la venta de esPublico, una empresa española de software para ayuntamientos. Advent y Blackstone hicieron propuestas, pero no llegaron al precio que pedía.
 
-¿Significa que van a quebrar? No, y conviene no exagerar. Lo que ha cambiado es la forma de pagar la fiesta. Estas empresas eran máquinas de generar caja. Ahora piden prestado a lo grande para levantar centros de datos. Morgan Stanley espera que esa deuda crezca mucho el año que viene, hasta rozar el billón de dólares.
+Lo llamativo es que el negocio va muy bien. El problema, según las fuentes del periódico, es que nadie sabe cuánto daño puede hacer la inteligencia artificial a un programa informático tradicional. El vendedor prefiere esperar.
 
-Parte de la subida es, además, pura mecánica. Lo explica Stefan Tsonev, de la gestora Sternlight. Muchos bancos y fondos ya tienen demasiada deuda de los mismos nombres. Compran protección para no pasarse de sus límites. Pero él mismo añade el otro motivo: las dudas sobre si la inteligencia artificial dará el dinero que promete.
+Cinco Días añade otra pieza. Las comisiones de la banca de inversión en España crecen un poco este año, pero se frenaron en seco en otoño. Con la deuda más cara, los fondos tienen menos capacidad para comprar. Si tienes una venta o una refinanciación en el calendario de dos mil veintisiete, yo contaría con más tiempo y con compradores más exigentes.
 
-En Kutxabank miran un paso más allá. Les preocupa menos que se frene la inversión que un posible contagio al sistema financiero. Aun así, siguen siendo positivos con la bolsa para el año que viene, y prefieren la europea.
+Y seguimos con la inteligencia artificial, pero ahora desde el enchufe. El País publica hoy datos de Red Eléctrica. El consumo de luz de la actividad informática y de tratamiento de datos ha crecido en España más de un cincuenta por ciento en un año. Ningún otro sector se le acerca.
 
-Te recuerdo, por transparencia, que este programa se prepara con un modelo de Anthropic, una empresa que vive de lleno este ciclo de inversión.
+Hay que poner ese dato en su sitio. El peso total todavía es pequeño, porque la mayoría de los centros de datos son proyectos y no edificios en marcha. Lo importante es la dirección. Si se construye todo lo anunciado, hará falta mucha más electricidad.
 
-Hay un reverso de esta historia, y es el empleo. Expansión ha sumado los recortes anunciados este año por las grandes empresas del mundo. Salen unos seiscientos mil puestos, el doble que el año pasado. No todo es inteligencia artificial: pesan también el consumo débil y la competencia china, sobre todo en el automóvil.
+El Gobierno saliente aprobó en noviembre un decreto para ordenarlo. En esencia, exige que los centros de datos cubran con energía renovable un ochenta por ciento de lo que consumen. Su argumento es que, sin esa regla, la factura subiría para todos los demás.
 
-Pero Oracle reúne las dos caras. Ha planteado recortar hasta treinta mil empleos mientras dispara su inversión en centros de datos. Mi lectura es que el mercado empieza a preguntar lo mismo que preguntaría cualquier director financiero. Cuándo vuelve ese dinero.
+El sector lo ve de forma muy distinta. Dice que las condiciones son inviables y que ahuyentan la inversión. La consultora Colliers habla de proyectos en pausa. Y la propia CNMC, el regulador, había pedido suavizar el borrador, porque hay horas en las que en España ya sobra energía renovable.
 
-Y nos queda la energía. Reuters ha sabido, por un alto cargo iraní, que el vicepresidente americano propuso a Teherán hablar cara a cara. El mensaje salió hace tres semanas e incluía hasta un número de WhatsApp. Irán no ha respondido.
+El Partido Popular prometió derogar el decreto en cuanto gobierne. Y ese momento se acerca. Feijóo ve hoy al Rey, y la investidura se espera para el once y el doce de enero. Sigue sin saberse si Vox entrará en el Gobierno o si lo apoyará desde fuera.
 
-El contexto es una guerra que empezó en febrero y que está en punto muerto. Irán mantiene restricciones en el estrecho de Ormuz, y Estados Unidos bloquea sus puertos. Teherán pone siete condiciones para sentarse, entre ellas levantar ese bloqueo.
+Mi interpretación es que derogar será la parte fácil. Lo difícil será escribir la norma siguiente, la que decida quién paga las redes y la nueva generación. Y no llega en buen momento, porque la luz en el mercado mayorista se ha encarecido alrededor de un cincuenta por ciento este año. Si tu empresa consume mucha electricidad, esa norma te interesa tanto como a Amazon o a Microsoft.
 
-El petróleo ha reaccionado con dudas. Bajó de madrugada, al conocerse la noticia, y luego se frenó. Tiene lógica, porque este mismo fin de semana hubo nuevos ataques a petroleros cerca de Omán.
+Un apunte rápido sobre dos historias de ayer. China promete contramedidas firmes si entra en vigor la ley de los chips, pero no concreta cuáles. Ha cerrado dos investigaciones comerciales contra Estados Unidos y se guarda el resultado. Asia Times lo interpreta como una forma de tener la respuesta preparada sin romper la tregua.
 
-Donde mejor se ve el problema es en los seguros de los barcos. Cinco Días ha hablado con quienes los negocian. Antes de la guerra, cubrir un petrolero en el Golfo costaba una parte mínima de su valor. Ahora, cruzar Ormuz puede costar entre un cinco y un diez por ciento del barco. Y eso acaba en el precio de lo que compramos.
+Y de Irán ya hay contestación. Te decía que Teherán no había respondido a la propuesta de hablar cara a cara. Pues ayer dijo que no negociará mientras sigan las sanciones y el bloqueo naval. El mismo día, otros dos petroleros fueron alcanzados cerca de Omán.
 
-¿Se arregla si hay acuerdo? Solo en parte. Fatih Birol, director de la Agencia Internacional de la Energía, cree probable que el final de la crisis esté cerca. Pero dice que sus consecuencias durarán décadas. Los países ya no buscan al proveedor más barato, sino al más fiable.
+En España, la CNMV no muestra información privilegiada en los últimos tres días. En startups, me quedo con una de Barcelona. Telara Pharma ha captado algo más de medio millón de euros para un colirio contra el glaucoma. Quiere proteger las neuronas de la retina, y espera empezar su primer ensayo en personas en primavera. Es una ronda modesta, pero con ciencia detrás.
 
-Para una empresa, yo lo traduciría así. Aunque llegue la paz, no contaría con que transporte y energía vuelvan pronto a los costes de antes.
+Para hoy, yo estaría atento sobre todo a La Habana, por si se abre una negociación o llega otro ataque. Londres vuelve a abrir después de Navidad, aunque seguirá habiendo poco volumen. Y mañana tenemos doble cita: a las nueve, la inflación española de diciembre, y más tarde, las actas de la Reserva Federal.
 
-Vamos con España. Hoy el Rey empieza la ronda de consultas para la investidura. Mañana recibe a Vox, al PSOE y al PP. Feijóo cuenta con el apoyo ya anunciado de Vox, y sitúa su investidura en la semana del once de enero. Falta lo que más interesa a las empresas: el programa. Los dos partidos siguen negociándolo y no dan fechas.
-
-En la bolsa, el nombre pendiente es Grifols. Busca consejero delegado, porque Nacho Abia se marcha a finales de marzo. Según El País, la intención es anunciar al sustituto en enero. Fue quien devolvió la calma tras el ataque del fondo Gotham. Alantra teme que el relevo retrase la salida a bolsa del negocio americano, clave para reducir deuda. La compañía sostiene que ese proyecto no se ve afectado.
-
-En la CNMV no consta información privilegiada de los últimos tres días. Y en startups, semana de Navidad, muy tranquila. Me quedo con Davant, que ha captado unos doscientos mil euros. Prepara un asesor financiero con inteligencia artificial y quiere que lo autorice la CNMV. Es una ronda pequeña, pero la idea es interesante: que alguien responda por lo que aconseja la máquina.
-
-Para hoy, fíjate primero en Pekín, por si contesta a la decisión de Trump. Mira también cómo abren los fabricantes europeos de chips, porque en Asia las bolsas han caído por este asunto. Londres está cerrada, así que habrá poco volumen y los movimientos pueden engañar. Y guarda un hueco el miércoles para las actas de la Reserva Federal.
-
-Hasta aquí el programa de hoy. Gracias por escucharme. Que tengas un buen lunes, y nos oímos mañana.
+Hasta aquí el programa de hoy. Gracias por escucharme. Que tengas un buen martes, y nos oímos mañana.
