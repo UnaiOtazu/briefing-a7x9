@@ -1,71 +1,73 @@
-Buenos días, es miércoles treinta de diciembre.
+Buenos días, es jueves treinta y uno de diciembre.
 
-Hoy el protagonista es el euro. Se despide del año en su nivel más bajo frente al dólar desde marzo del año pasado. Y detrás hay mucho más que un tipo de cambio. Después nos vamos a Google, que ha reconocido un robo de código de su inteligencia artificial en plena Navidad. Y acabamos en casa, con una vivienda que ya cuesta más que en la burbuja.
+Último programa del año, y no llega tranquilo. El gran tema de hoy es el precio del dinero. La Reserva Federal ha dejado claro que no ha terminado de subir los tipos, y eso aprieta justo donde más duele, en la inteligencia artificial. Después, dos firmas de Trump en una sola noche, contra los coches chinos y contra el cobre importado. Y cerramos en casa, con una inflación mejor de lo previsto y unos Presupuestos que se prorrogan otra vez.
 
-Empezamos por la moneda. El euro lleva perdido este año más de un nueve por ciento frente al dólar. Es su peor ejercicio desde dos mil quince. Y ayer volvió a marcar mínimos, en una sesión en la que las bolsas europeas apenas se movieron.
+Ayer te decía que las actas de la Fed podían sonar duras. Pues han sonado duras. Casi todos los participantes en la reunión de diciembre creen que harán falta más subidas en dos mil veintisiete. Y hay un detalle que no se conocía. Dos de ellos ya veían motivos para una subida el doble de grande de la que se aprobó.
 
-¿Por qué cae tanto? La razón principal es la diferencia de tipos de interés. Los dos grandes bancos centrales han subido este año, empujados por la inflación que trajo la guerra de Irán. Pero no están en el mismo punto. La Reserva Federal ya supera el cuatro por ciento, y el Banco Central Europeo sigue por debajo del tres.
+¿Por qué tanta firmeza? Porque la inflación americana se ha atascado. Y lo interesante es la explicación que gana peso dentro de la casa. Ya no culpan solo al petróleo o a los aranceles. Miran cada vez más a la fuerza de la propia economía, y sobre todo a la inversión masiva en inteligencia artificial.
 
-Dicho de forma sencilla, hoy te pagan bastante más por tener dólares que por tener euros. Y el dinero va adonde le pagan más. Además, el mercado cree que esa distancia puede crecer. Da por muy probable otra subida americana en enero, mientras espera una pausa en Fráncfort.
+Dicho en sencillo, construir tantos centros de datos a la vez encarece muchas cosas. Y a la Fed le inquieta algo más. Teme que las empresas se estén acostumbrando a subir precios. Sus propios economistas no ven la inflación cerca del objetivo hasta dos mil veintinueve.
 
-Hay un segundo motivo, la energía. Europa importa casi todo el petróleo que consume y lo paga en dólares. Cinco Días lo recordaba ayer. Cuando el crudo está caro, tenemos que comprar más dólares para pagarlo, y eso debilita nuestra moneda.
+Eso sí, no todo apunta en la misma dirección. Reuters recuerda que las empresas americanas destruyeron empleo en noviembre, aunque el paro sigue bajo. Y varios participantes discuten otra idea de fondo. Si la economía crece más deprisa, quizá necesite tipos más altos de forma permanente.
 
-Y ahí el riesgo no ha desaparecido. Los hutíes de Yemen aseguran que anoche atacaron instalaciones energéticas en Arabia Saudí. También piden evacuar los puertos saudíes del mar Rojo. Riad no lo había confirmado, y el petróleo incluso bajó, porque las reservas americanas han aumentado. Pero esa ruta es la gran alternativa al estrecho de Ormuz.
+Y aquí es donde esto choca con la bolsa. Wall Street cayó ayer por tercer día seguido. Si hoy no remonta, el principal índice de Nueva York encadenará cuatro meses de pérdidas. Reuters apunta que no terminaba un año así desde mil novecientos cuarenta y uno.
 
-El tercer motivo se llama Francia. La gestora de bonos Pimco la define como el eslabón más débil de la zona euro. Ve un déficit difícil de recortar, un Parlamento fragmentado y unas elecciones presidenciales en primavera. Eso sí, Pimco no espera otra crisis como la de hace quince años. Cree que el problema es francés y no de toda la eurozona. De España destaca que tiene mejores perspectivas de crecimiento.
+La razón es que la inteligencia artificial se está construyendo con mucha deuda. Cuando el dinero era barato, el mercado perdonaba que los beneficios tardasen en llegar. Con tipos altos, la paciencia se acaba antes.
 
-¿Y ahora qué? Aquí hay matices. Los economistas de ING reconocen que el dólar ya descuenta muchas buenas noticias. Aun así, creen que es pronto para apostar en su contra. En Pepperstone apuntan a la cita de esta tarde, las actas de la Reserva Federal. Si muestran un comité más dividido, algunos inversores podrían recoger beneficios.
+Además, ayer hubo otro sobresalto. The New York Times publicó que ingenieros de SpaceX usaron de forma encubierta modelos de Anthropic para entrenar a Grok, su asistente rival. Anthropic se quejó y el acceso quedó cortado. Elon Musk da otra versión. Dice que fue él quien lo cortó durante un tiempo, por una disputa sobre datos contaminados.
 
-Porque el debate interno existe. elEconomista cuenta que el presidente de la Fed, Kevin Warsh, se ha fijado en un indicador poco habitual para defender que el empleo está fuerte. Es la media de peticiones semanales del subsidio de paro, que está en mínimos de los años sesenta. Varios economistas le responden que ese dato es poco fiable, y más en plenas fiestas.
+¿Se ha roto entonces la historia de la inteligencia artificial? Depende de a quién preguntes. Tim Ghriskey, de Ingalls and Snyder, cree que el impulso sigue ahí. Se siguen levantando centros de datos y se siguen pidiendo chips más potentes.
 
-El dólar fuerte también ha dejado una víctima inesperada, el oro. En un año lleno de guerras, cualquiera habría apostado por él como refugio. Pues va camino de su peor año desde dos mil trece. La explicación es la misma de antes. El oro no paga intereses, y un bono americano a diez años da ya más de un cinco por ciento.
+Armina Rosenberg, de la gestora Minotaur Capital, lo plantea de otra manera. Para ella, la pregunta ya no es si esta tecnología funciona. Es quién gana dinero con ella y quién puede permitirse seguir construyéndola. Por eso vigila el mercado de crédito tanto como las acciones.
 
-¿Qué significa todo esto para una empresa española? Si vendes en Estados Unidos, tus dólares valen más al traerlos a casa. Si compras energía, componentes o software en dólares, tu coste sube sin que el proveedor toque el precio.
+Me parece la mejor pregunta para el año que empieza. Mi lectura es que sirve también para una empresa mediana. Si tienes proyectos de inteligencia artificial en el presupuesto, revisa con qué tipo de interés calculaste su rentabilidad. Lo que salía con dinero barato puede no salir hoy.
 
-Mi lectura es que el momento importa mucho. Mañana se cierra el ejercicio, y los saldos en dólares se convertirán a un cambio muy distinto del de hace un año. Yo separaría bien dos cosas al explicar las cuentas: cuánto ha crecido el negocio y cuánto ha hecho la divisa. Y revisaría si el presupuesto de dos mil veintisiete se hizo con un euro que ya no existe.
+De los tipos pasamos al comercio, porque Trump ha cerrado el año firmando. Anoche convirtió en ley la prohibición de vender coches chinos en Estados Unidos, al menos hasta dos mil cuarenta y dos. Tampoco se podrán fabricar allí, y el Gobierno podrá alargar el veto sin límite.
 
-De la moneda pasamos a la tecnología, porque ayer Wall Street también tenía la cabeza en otro sitio. Google anunció que un atacante entró en sus sistemas entre Nochebuena y Navidad. Se llevó copias del código de dos modelos Gemini lanzados este otoño. Según los expertos consultados por Reuters, es el primer robo de este tipo que reconoce una gran firma de Silicon Valley.
+En la práctica, los aranceles ya mantenían fuera a esas marcas. Entonces, ¿qué cambia? Que deja de ser un impuesto negociable y pasa a ser una puerta cerrada durante una generación. Los legisladores alegan dos motivos. Temen por los datos que recogen los coches conectados, y temen por el empleo de Detroit.
 
-Lo llamativo es cómo entró. No hizo falta nada de película. Aprovechó una vulnerabilidad relacionada con la credencial de un empleado, y con ella accedió a un entorno de pruebas en la nube. Google dice que no hay señales de acceso a datos de clientes, ni de ayuda desde dentro.
+Los grandes fabricantes han apoyado la ley. Los críticos responden que el consumidor pagará la factura, porque se queda sin eléctricos baratos. Y China habla de proteccionismo y de coacción económica. Todo esto cuando los dos países acababan de alargar seis meses su tregua comercial.
 
-¿Es grave? Depende de algo que Google no ha aclarado: qué se llevaron exactamente. Lo explica un investigador de la firma de seguridad SentinelOne. Si es el programa que hace funcionar el modelo, no es demasiado preocupante. Si son los llamados pesos, la cosa cambia.
+¿Y a nosotros qué nos toca? Aquí va una interpretación mía, no un hecho. Si el mercado americano queda cerrado, Europa gana valor para los fabricantes chinos. Eso puede traer más competencia en precios, y también más interés por producir aquí. Para la industria auxiliar española, las dos cosas importan mucho.
 
-Los pesos son lo que el modelo ha aprendido durante su entrenamiento. Piensa en una cocina. Una cosa es que te roben los fogones, y otra que te roben la receta. Entrenar esos modelos cuesta una fortuna, y quien tenga los pesos podría ahorrarse buena parte del camino.
+La segunda firma afecta a más empresas de las que parece. Desde mañana, el cobre refinado que entre en Estados Unidos pagará un arancel del quince por ciento. Dentro de un año será el doble. El objetivo declarado es refinar más en casa y depender menos del exterior.
 
-Alphabet, la matriz, lo ha comunicado al regulador bursátil como un incidente relevante, y sus acciones cayeron. Pero lo que preocupa es que no parece un caso aislado. La francesa Mistral informó el domingo de otro incidente en sus entornos de pruebas. No se sabe si hay relación.
+El mercado llevaba meses esperando esta decisión, pero no sabía si llegaría. El martes, el columnista de Reuters Andy Home escribía que podía anunciarse en enero, o quizá no. Por eso la reacción ha sido tan brusca. En Londres, el contrato de referencia, el de entrega a tres meses, llegó a subir un ocho por ciento esta madrugada.
 
-En España lo estamos viendo de cerca. La Agencia Tributaria reconoció ayer nuevos accesos no autorizados a datos de contribuyentes. Se vieron nombres, domicilios fiscales y fechas de nacimiento. Los intrusos usaron certificados electrónicos válidos, así que Hacienda sostiene que no se rompieron sus propias defensas. No ha dicho cuántas personas están afectadas.
+Para entenderlo hay que mirar dónde está el metal. Bloomberg explica que, durante año y medio, enormes cantidades de cobre han viajado a Estados Unidos, a costa del resto del mundo. Los operadores querían llegar antes que el arancel. Falta ver si ahora ese cobre se queda allí o vuelve a salir.
 
-Y Expansión contaba hace unos días que las brechas anunciadas por empresas españolas en diciembre se han más que duplicado respecto a noviembre. Los especialistas que cita lo atribuyen a la inteligencia artificial, que ayuda a encontrar fallos más deprisa.
+El cobre está en los cables, en los motores, en las obras y en las redes eléctricas. Si tu empresa compra material eléctrico o tiene obras en marcha, yo miraría hoy mismo dos cosas. Una, si tus contratos permiten revisar precios. Y otra, cuánto tiempo te mantiene el proveedor su oferta.
 
-En los mercados ya hay quien piensa en algo mayor. Tony Pasquariello, de Goldman Sachs, dice que es casi imposible no contemplar que se esté gestando una crisis de verdad. No todos llegan tan lejos. Ken Polcari, de SlateStone Wealth, lo ve como una consecuencia del mundo en que vivimos y una prueba de que la tecnología no es infalible.
+Y el cobre no es la única materia prima inquieta. El petróleo vuelve a subir esta mañana, después de haber caído ayer. Varios medios americanos cuentan que Trump estudia nuevos bombardeos masivos contra Irán. Se reunió anoche con su equipo de seguridad en Florida. Según The New York Times, todavía no ha decidido nada.
 
-Yo me quedo con lo que une los casos de Google y de Hacienda. En los dos, el punto débil tuvo que ver con una credencial o un certificado. Mi interpretación es que esto ya es un asunto del departamento financiero, y no solo del informático. Quién puede autorizar un pago, con qué certificado y quién lo comprueba.
+A eso se suma un cambio que ya tiene fecha. Mañana, Europa deja de comprar gas natural licuado ruso también con contratos de largo plazo. Es la última gran excepción que quedaba para el gas que llega en barco. El que llega por tubo a países como Hungría tendrá unos meses más.
 
-Un consejo práctico que da la propia Agencia Tributaria. Si te llega una carta suya reclamando un pago, que tus datos sean correctos no demuestra que sea auténtica. Entra tú en la sede electrónica y cotéjala antes de pagar nada.
+La medida corta ingresos a Moscú, pero llega en pleno invierno y con las reservas europeas en su nivel más bajo desde dos mil veintiuno. España es uno de los países más expuestos, según elEconomista. También es de los mejor preparados. Tiene muchas plantas para recibir barcos y un gasoducto directo con Argelia.
 
-Cambiamos de tercio y volvemos a los tipos de interés, pero a pie de calle. La tasadora Tinsa ha cerrado el año de la vivienda con una cifra enorme. Los precios han subido de media un catorce y medio por ciento. Es el mayor ritmo en veinte años, y el metro cuadrado supera ya el máximo de dos mil siete.
+El riesgo, por tanto, no es tanto quedarse sin gas como pagarlo más caro. Europa tendrá que competir con Asia por los mismos barcos. De momento no hay pánico. El precio europeo bajó la semana pasada, gracias a importaciones récord desde Estados Unidos. Además, el gas ruso no desaparece del mundo. Si acaba en Asia, puede liberar otros cargamentos para nosotros.
 
-Ahora bien, esa comparación tiene letra pequeña. Si descuentas la inflación de todos estos años, las casas siguen casi un treinta por ciento por debajo de aquel pico. Son más caras que nunca en la escritura, pero no en términos reales.
+Y esto enlaza con el dato que esperábamos ayer. La inflación española ha cerrado diciembre en el tres y medio por ciento, medio punto menos que en noviembre. Te contaba que BBVA Research esperaba que repitiera en torno al cuatro. Ha salido bastante mejor.
 
-¿Por qué suben tanto, si las hipotecas se han encarecido y se vende menos? Porque faltan casas. El Banco de España calcula un déficit de unas setecientas cincuenta mil viviendas. Se está construyendo más, pero falta suelo listo, faltan trabajadores y los trámites son largos.
+La explicación principal está en la gasolina. Pero hay algo que me parece más importante. La inflación subyacente, la que quita la energía y los alimentos frescos, sigue bastante más baja y no se ha movido. Es decir, el susto de la guerra de Irán no se ha contagiado al resto de los precios.
 
-Lo interesante es que el mercado empieza a perder fuerza. Barcelona es el mejor ejemplo. Los precios de la ciudad bajaron ligeramente en el último trimestre, aunque siguen por encima de los de hace un año. Tiene lógica. Según Tinsa, comprar allí una vivienda media exigiría a un hogar medio dedicar unos dos tercios de su renta a la hipoteca.
+Raymond Torres, de Funcas, ve además un pequeño giro en los servicios. Cree que la demanda podría estar frenándose, al menos en lo ligado al turismo. Es una buena noticia para los precios, y un aviso para quien vive de ese negocio.
 
-¿Y el año que viene? Tinsa espera que los precios sigan subiendo más que la inflación, aunque con menos fuerza. Los profesionales que consulta la financiera UCI son bastante más fríos, y prevén que casi se queden planos. Coinciden en una cosa: la demanda se está enfriando.
+Ahora, cuidado con relajarse. Parte del alivio viene de las ayudas públicas. Desde mañana, el descuento a la gasolina baja de veinte a quince céntimos, y el del diésel se mantiene. Pero solo durante enero, y tendrá que convalidarlo el nuevo Congreso.
 
-Para una empresa, esto no es solo un problema social. Yo lo miraría como un coste laboral escondido. Si tu gente no puede vivir cerca de la oficina, lo acabas pagando en salarios, en rotación o en puestos que no se cubren.
+Mientras tanto, el dinero también se ha encarecido aquí. El euríbor termina el año por encima del tres por ciento, con su mayor subida desde dos mil veintidós. Si tu empresa tiene préstamos a tipo variable que se revisan una vez al año, lo notará de golpe.
 
-Más cosas de España. Una empresa histórica del Vallès cambia de manos. La vasca Cie Automotive compra Zanini, el fabricante de embellecedores para coches de Parets, por doscientos treinta millones de euros. La operación se anunció el lunes, y lo que me interesa es cómo se paga. Lo hará al contado, con su propia caja, y a cinco veces el beneficio bruto de explotación.
+Y todo esto con las cuentas del Estado en funciones. Mañana se prorrogan por cuarta vez los Presupuestos de dos mil veintitrés. Feijóo, que irá a la investidura los días doce y trece de enero, promete unos nuevos en primavera. Antes quiere una auditoría de las cuentas públicas.
 
-El supermercado Dia, por su parte, ha cerrado su refinanciación. Rebaja mucho su coste financiero y recupera la posibilidad de repartir dividendos, algo que no hace desde dos mil dieciocho. Mi lectura es que, incluso con el dinero caro, un balance saneado todavía encuentra bancos dispuestos.
+Hay un matiz que conviene apuntar. La prórroga elimina de entrada las partidas ligadas a los fondos europeos de recuperación, porque su plazo ha terminado. Mi lectura es que quien dependa de contratos o ayudas públicas debería planificar un primer semestre con poca visibilidad.
 
-Sobre la luz, que comentábamos ayer, hay una buena noticia. Los cargos y los peajes, la parte regulada del recibo, bajarán de media en enero. Y en política, el Rey ya ha propuesto a Feijóo como candidato a la investidura. En la CNMV no aparece información privilegiada en los últimos tres días.
+Más cosas de casa, y esta nos toca cerca. España ha presentado oficialmente a Móra la Nova, en Tarragona, para acoger una de las gigafactorías europeas de inteligencia artificial. Son grandes centros de cálculo para que las empresas europeas dependan menos de fuera.
 
-En startups no hay grandes rondas nuevas, pero sí un balance. El Referente calcula que la inversión del año ronda los cuatro mil cuatrocientos millones de euros, muy por encima de dos mil veinticinco. El número de operaciones, en cambio, apenas ha variado. Es decir, hay mucho más dinero, pero concentrado en unas pocas.
+Detrás están Telefónica, ACS, Santander y la vasca Multiverse, junto al Estado y la Generalitat. La inversión llegaría a los cinco mil millones de euros, entre capital y deuda. Para la Ribera d'Ebre es mucho más que un proyecto tecnológico. La nuclear de Ascó tiene fecha de cierre, y la comarca busca de qué vivir después.
 
-Y un apunte sobre Cuba, solo con lo nuevo. El secretario general de la ONU dice que el ataque violó el derecho internacional, pero el Consejo de Seguridad terminó sin tomar medidas. Trump habla de muy buenas conversaciones con La Habana. Horas antes, el embajador cubano ante la ONU había negado cualquier contacto. La gestora Aberdeen ha doblado la probabilidad que da a nuevas acciones militares, hasta el cuarenta por ciento.
+Que nadie lo dé por hecho. Europa solo elegirá tres centros de ese tamaño, y las ofertas se abren el siete de enero. Yo le añadiría la pregunta de antes: quién puede permitirse construir esto con el dinero a este precio.
 
-Para hoy, dos citas. A las nueve sale la inflación española de diciembre. Funcas espera una ligera mejora, y BBVA Research cree que repetirá en torno al cuatro por ciento. Y a las ocho de la tarde, las actas de la Reserva Federal. Si suenan duras, el euro puede volver a sufrir.
+En startups, una ronda pequeña, pero con una idea muy práctica. Vocals ha captado algo más de un millón de euros, con Abac Nest Ventures al frente. Hace un asistente al que un técnico de mantenimiento llama por teléfono mientras repara una máquina. Es inteligencia artificial para gente con las manos ocupadas. Y en la CNMV, la consulta de información privilegiada de los últimos tres días sale vacía.
 
-Hasta aquí el programa de hoy. Gracias por acompañarme en el paseo. Que tengas un buen miércoles, y nos oímos mañana.
+Para hoy, ten en cuenta que la bolsa española cierra a las dos. Con tan poca gente trabajando, cualquier noticia puede mover los precios más de lo normal. Yo estaría atento a lo que llegue de Irán y a si el cobre mantiene la subida. Y si cierras el ejercicio esta tarde, guarda bien el tipo de cambio de hoy.
+
+Hasta aquí el último programa del año. Gracias por dejarme acompañarte en el paseo. Que tengas una buena Nochevieja y un feliz dos mil veintisiete.
