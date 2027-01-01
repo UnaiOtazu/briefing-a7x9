@@ -1,73 +1,81 @@
-Buenos días, es jueves treinta y uno de diciembre.
+Buenos días y feliz año. Es viernes uno de enero.
 
-Último programa del año, y no llega tranquilo. El gran tema de hoy es el precio del dinero. La Reserva Federal ha dejado claro que no ha terminado de subir los tipos, y eso aprieta justo donde más duele, en la inteligencia artificial. Después, dos firmas de Trump en una sola noche, contra los coches chinos y contra el cobre importado. Y cerramos en casa, con una inflación mejor de lo previsto y unos Presupuestos que se prorrogan otra vez.
+Si has salido a caminar hoy, seguramente no vas a la oficina. Las bolsas están cerradas, pero el año viejo se despidió con un buen susto. El gran tema es Irán, y cómo una reunión en Florida ha sacudido el petróleo, los bonos y Wall Street. Después hablamos de ciberataques, porque lo que le ha pasado a Google y a Tráfico acaba llegando a tu presupuesto. Y cerramos con otro arancel de última hora, y con un año de récords en España.
 
-Ayer te decía que las actas de la Fed podían sonar duras. Pues han sonado duras. Casi todos los participantes en la reunión de diciembre creen que harán falta más subidas en dos mil veintisiete. Y hay un detalle que no se conocía. Dos de ellos ya veían motivos para una subida el doble de grande de la que se aprobó.
+Ayer te decía que había que estar atento a lo que llegara de Irán. Pues llegó, y con fuerza. El petróleo subió cerca de un siete por ciento en el último día del año. El barril de Brent, en el contrato de marzo, acabó en torno a los noventa dólares.
 
-¿Por qué tanta firmeza? Porque la inflación americana se ha atascado. Y lo interesante es la explicación que gana peso dentro de la casa. Ya no culpan solo al petróleo o a los aranceles. Miran cada vez más a la fuerza de la propia economía, y sobre todo a la inversión masiva en inteligencia artificial.
+¿Qué había pasado? Que Trump se reunió el miércoles con su equipo de seguridad para estudiar nuevos ataques. Y el ministro de Exteriores iraní respondió que su país está más preparado que nunca para la guerra.
 
-Dicho en sencillo, construir tantos centros de datos a la vez encarece muchas cosas. Y a la Fed le inquieta algo más. Teme que las empresas se estén acostumbrando a subir precios. Sus propios economistas no ven la inflación cerca del objetivo hasta dos mil veintinueve.
+Esta madrugada, el tono ha bajado un poco. Trump ha dicho, antes de su fiesta de Nochevieja, que no hay nada inminente. Pero enseguida añadió que, si fuera a atacar, tampoco lo contaría. Así que la duda sigue abierta.
 
-Eso sí, no todo apunta en la misma dirección. Reuters recuerda que las empresas americanas destruyeron empleo en noviembre, aunque el paro sigue bajo. Y varios participantes discuten otra idea de fondo. Si la economía crece más deprisa, quizá necesite tipos más altos de forma permanente.
+Para entender por qué el mercado salta así, hay que volver a febrero. La guerra empezó entonces y, en teoría, iba a durar unas semanas. Hubo un acuerdo en junio, pero se rompió. Desde entonces vivimos en una especie de empate armado, con ataques a petroleros y un bloqueo naval americano.
 
-Y aquí es donde esto choca con la bolsa. Wall Street cayó ayer por tercer día seguido. Si hoy no remonta, el principal índice de Nueva York encadenará cuatro meses de pérdidas. Reuters apunta que no terminaba un año así desde mil novecientos cuarenta y uno.
+El punto crítico es el estrecho de Ormuz, por donde pasa una quinta parte del petróleo del mundo. Y hay un segundo frente. Los hutíes de Yemen, aliados de Irán, llevan meses atacando instalaciones energéticas de Arabia Saudí. Ayer mismo apuntaron a una torre de oficinas en Riad, según la coalición saudí.
 
-La razón es que la inteligencia artificial se está construyendo con mucha deuda. Cuando el dinero era barato, el mercado perdonaba que los beneficios tardasen en llegar. Con tipos altos, la paciencia se acaba antes.
+Ahora, un matiz importante. Ole Hansen, de Saxo Bank, recuerda que entre Navidad y Año Nuevo opera muy poca gente. Con tan pocos compradores y vendedores, cualquier noticia exagera el movimiento. Parte de la subida puede ser ruido.
 
-Además, ayer hubo otro sobresalto. The New York Times publicó que ingenieros de SpaceX usaron de forma encubierta modelos de Anthropic para entrenar a Grok, su asistente rival. Anthropic se quejó y el acceso quedó cortado. Elon Musk da otra versión. Dice que fue él quien lo cortó durante un tiempo, por una disputa sobre datos contaminados.
+Pero no toda. Priyanka Sachdeva, analista de Phillip Nova, cree que el petróleo llevará una prima por riesgo político al menos durante medio año. Para ella, el verdadero problema es que el tráfico por Ormuz sigue sin resolverse.
 
-¿Se ha roto entonces la historia de la inteligencia artificial? Depende de a quién preguntes. Tim Ghriskey, de Ingalls and Snyder, cree que el impulso sigue ahí. Se siguen levantando centros de datos y se siguen pidiendo chips más potentes.
+¿Y puede acabar esto en dos mil veintisiete? La cadena CNBC ha preguntado a varios expertos, y no coinciden. Michael O'Hanlon, de la Brookings Institution, ve más probable que improbable un alto el fuego este año. Gregory Brew, de Eurasia Group, cree que hoy un acuerdo parece difícil. Eso sí, tampoco espera una escalada grave.
 
-Armina Rosenberg, de la gestora Minotaur Capital, lo plantea de otra manera. Para ella, la pregunta ya no es si esta tecnología funciona. Es quién gana dinero con ella y quién puede permitirse seguir construyéndola. Por eso vigila el mercado de crédito tanto como las acciones.
+Y aquí está lo interesante para quien trabaja en finanzas. El petróleo no se movió solo. Si sube la energía, el mercado teme más inflación. Si teme más inflación, espera más subidas de tipos. Y eso encarece la deuda.
 
-Me parece la mejor pregunta para el año que empieza. Mi lectura es que sirve también para una empresa mediana. Si tienes proyectos de inteligencia artificial en el presupuesto, revisa con qué tipo de interés calculaste su rentabilidad. Lo que salía con dinero barato puede no salir hoy.
+Así que el bono americano a diez años ha cerrado el ejercicio por encima del cinco por ciento. No terminaba un año así desde dos mil uno. Es la referencia con la que se comparan muchas inversiones del mundo, y por eso importa también aquí.
 
-De los tipos pasamos al comercio, porque Trump ha cerrado el año firmando. Anoche convirtió en ley la prohibición de vender coches chinos en Estados Unidos, al menos hasta dos mil cuarenta y dos. Tampoco se podrán fabricar allí, y el Gobierno podrá alargar el veto sin límite.
+Con ese panorama, Wall Street volvió a caer. Y se cumplió lo que te contaba ayer. Cuatro meses seguidos de pérdidas para cerrar el año, algo que no ocurría desde mil novecientos cuarenta y uno.
 
-En la práctica, los aranceles ya mantenían fuera a esas marcas. Entonces, ¿qué cambia? Que deja de ser un impuesto negociable y pasa a ser una puerta cerrada durante una generación. Los legisladores alegan dos motivos. Temen por los datos que recogen los coches conectados, y temen por el empleo de Detroit.
+Aun así, conviene no perder la perspectiva. El año completo ha sido positivo, aunque el más flojo desde dos mil veintidós. Y hay quien ve una oportunidad en tanto pesimismo. Jeff Weniger, de Corgi Invest, piensa que un ánimo tan hundido puede ser buena señal para quien compra a contracorriente.
 
-Los grandes fabricantes han apoyado la ley. Los críticos responden que el consumidor pagará la factura, porque se queda sin eléctricos baratos. Y China habla de proteccionismo y de coacción económica. Todo esto cuando los dos países acababan de alargar seis meses su tregua comercial.
+Mi lectura es que a una empresa española esto le llega por dos vías a la vez. El euro ha tenido su peor año frente al dólar desde dos mil quince. Y el petróleo se paga en dólares. Es decir, la energía sube, y además la compramos con una moneda más débil.
 
-¿Y a nosotros qué nos toca? Aquí va una interpretación mía, no un hecho. Si el mercado americano queda cerrado, Europa gana valor para los fabricantes chinos. Eso puede traer más competencia en precios, y también más interés por producir aquí. Para la industria auxiliar española, las dos cosas importan mucho.
+Por eso, si estás cerrando previsiones, yo no me quedaría con un solo precio de la energía. Haría un escenario con el barril donde está y otro con el barril bastante más arriba. Y miraría qué parte de ese coste puedes pasar a tus clientes.
 
-La segunda firma afecta a más empresas de las que parece. Desde mañana, el cobre refinado que entre en Estados Unidos pagará un arancel del quince por ciento. Dentro de un año será el doble. El objetivo declarado es refinar más en casa y depender menos del exterior.
+Cambiamos de tercio, aunque no de preocupación. Esta Navidad ha dejado un robo poco habitual. Google ha reconocido que un atacante entró en uno de sus entornos de pruebas en la nube. Se llevó código de dos de sus modelos de inteligencia artificial más avanzados.
 
-El mercado llevaba meses esperando esta decisión, pero no sabía si llegaría. El martes, el columnista de Reuters Andy Home escribía que podía anunciarse en enero, o quizá no. Por eso la reacción ha sido tan brusca. En Londres, el contrato de referencia, el de entrega a tres meses, llegó a subir un ocho por ciento esta madrugada.
+La puerta de entrada no fue nada futurista. Aprovechó un fallo relacionado con las credenciales de un empleado. Google dice que no ha encontrado indicios de acceso a datos de clientes, y el FBI participa en la investigación.
 
-Para entenderlo hay que mirar dónde está el metal. Bloomberg explica que, durante año y medio, enormes cantidades de cobre han viajado a Estados Unidos, a costa del resto del mundo. Los operadores querían llegar antes que el arancel. Falta ver si ahora ese cobre se queda allí o vuelve a salir.
+¿Por qué es tan delicado? Los expertos distinguen dos cosas. Una es el código, que es como los planos de la máquina. Otra son los llamados pesos, que son la máquina ya entrenada. John Watters, antiguo presidente de la firma de seguridad Mandiant, explica que con los pesos se pueden quitar todas las protecciones.
 
-El cobre está en los cables, en los motores, en las obras y en las redes eléctricas. Si tu empresa compra material eléctrico o tiene obras en marcha, yo miraría hoy mismo dos cosas. Una, si tus contratos permiten revisar precios. Y otra, cuánto tiempo te mantiene el proveedor su oferta.
+De momento, lo confirmado es el robo de código. Anthropic, la empresa que desarrolla Claude, también sufrió intentos de intrusión esos días, y dice que no lo consiguieron. Su consejero delegado, Dario Amodei, admite que resistir un ataque depende en parte de la suerte. Promete dar prioridad a la seguridad, aunque eso frene sus nuevos modelos.
 
-Y el cobre no es la única materia prima inquieta. El petróleo vuelve a subir esta mañana, después de haber caído ayer. Varios medios americanos cuentan que Trump estudia nuevos bombardeos masivos contra Irán. Se reunió anoche con su equipo de seguridad en Florida. Según The New York Times, todavía no ha decidido nada.
+La misma compañía tuvo que disculparse ayer por otro asunto. Ha reconocido dos incidentes de privacidad en una semana y va a auditar cómo recoge los datos. No se ha establecido ninguna conexión entre los casos de Google y de Anthropic.
 
-A eso se suma un cambio que ya tiene fecha. Mañana, Europa deja de comprar gas natural licuado ruso también con contratos de largo plazo. Es la última gran excepción que quedaba para el gas que llega en barco. El que llega por tubo a países como Hungría tendrá unos meses más.
+Y esto enlaza con lo que hemos vivido aquí en diciembre. Renfe, Aena, Iberia, la Agencia Tributaria, la pasarela de pagos Redsys. La lista es larga. La Agencia de Protección de Datos recibió en dos mil veintiséis más del triple de avisos de brechas que un año antes.
 
-La medida corta ingresos a Moscú, pero llega en pleno invierno y con las reservas europeas en su nivel más bajo desde dos mil veintiuno. España es uno de los países más expuestos, según elEconomista. También es de los mejor preparados. Tiene muchas plantas para recibir barcos y un gasoducto directo con Argelia.
+El caso que mejor enseña el coste real es el de Tráfico. El ataque bloqueó las matriculaciones justo al final del ejercicio. Había coches vendidos que no se podían entregar, y clientes pendientes de ayudas fiscales con fecha límite. Según elEconomista, habrá un procedimiento especial para que esas matriculaciones cuenten estadísticamente en dos mil veintiséis.
 
-El riesgo, por tanto, no es tanto quedarse sin gas como pagarlo más caro. Europa tendrá que competir con Asia por los mismos barcos. De momento no hay pánico. El precio europeo bajó la semana pasada, gracias a importaciones récord desde Estados Unidos. Además, el gas ruso no desaparece del mundo. Si acaba en Asia, puede liberar otros cargamentos para nosotros.
+Fíjate en la lección. El atacado era un organismo público, pero el problema de cierre lo tuvieron los concesionarios. Tu riesgo no está solo en tus sistemas. Está también en los de aquellos de quienes dependes.
 
-Y esto enlaza con el dato que esperábamos ayer. La inflación española ha cerrado diciembre en el tres y medio por ciento, medio punto menos que en noviembre. Te contaba que BBVA Research esperaba que repitiera en torno al cuatro. Ha salido bastante mejor.
+¿Y quién paga todo esto? Cada vez más, los seguros. La consultora WTW calcula subidas de hasta el sesenta por ciento para las empresas que ya han sufrido un ataque. Es un giro brusco, porque en Europa estas pólizas llevaban tres años abaratándose.
 
-La explicación principal está en la gasolina. Pero hay algo que me parece más importante. La inflación subyacente, la que quita la energía y los alimentos frescos, sigue bastante más baja y no se ha movido. Es decir, el susto de la guerra de Irán no se ha contagiado al resto de los precios.
+Además, hay mucho hueco sin cubrir. La última encuesta de la Cámara de Comercio decía que apenas una de cada cuatro empresas españolas tenía este seguro. Y queda pendiente una norma europea que obligará a avisar en un día de los ataques graves. España va con retraso, y le tocará al próximo Gobierno.
 
-Raymond Torres, de Funcas, ve además un pequeño giro en los servicios. Cree que la demanda podría estar frenándose, al menos en lo ligado al turismo. Es una buena noticia para los precios, y un aviso para quien vive de ese negocio.
+Lo que yo haría la semana que viene es muy sencillo. Buscar la fecha de renovación de la póliza y leer las exclusiones con calma. Y preguntar qué pasaría con la facturación si un proveedor clave se queda parado dos semanas.
 
-Ahora, cuidado con relajarse. Parte del alivio viene de las ayudas públicas. Desde mañana, el descuento a la gasolina baja de veinte a quince céntimos, y el del diésel se mantiene. Pero solo durante enero, y tendrá que convalidarlo el nuevo Congreso.
+Volvemos a Washington, porque Trump no había terminado de firmar. Ayer te hablaba de los coches chinos y del cobre. Horas después les tocó a los coches canadienses. Su arancel sube del veinticinco al treinta y cinco por ciento, y también afecta a las piezas principales.
 
-Mientras tanto, el dinero también se ha encarecido aquí. El euríbor termina el año por encima del tres por ciento, con su mayor subida desde dos mil veintidós. Si tu empresa tiene préstamos a tipo variable que se revisan una vez al año, lo notará de golpe.
+Esto viene de agosto, cuando se rompieron las negociaciones entre los dos países. Trump amenazó entonces con llegar al cincuenta. Se ha quedado a medio camino, y además dice que probablemente habrá acuerdo. El primer ministro canadiense, Mark Carney, lo considera una violación del tratado comercial que comparten con México.
 
-Y todo esto con las cuentas del Estado en funciones. Mañana se prorrogan por cuarta vez los Presupuestos de dos mil veintitrés. Feijóo, que irá a la investidura los días doce y trece de enero, promete unos nuevos en primavera. Antes quiere una auditoría de las cuentas públicas.
+Hay una letra pequeña que cambia mucho las cosas. Si el coche cumple las reglas de ese tratado, solo paga por la parte que no es americana. Aun así, el golpe es serio. Una pieza puede cruzar la frontera varias veces antes de que el coche se venda.
 
-Hay un matiz que conviene apuntar. La prórroga elimina de entrada las partidas ligadas a los fondos europeos de recuperación, porque su plazo ha terminado. Mi lectura es que quien dependa de contratos o ayudas públicas debería planificar un primer semestre con poca visibilidad.
+Por eso protesta también la industria de Estados Unidos, a la que en teoría se quiere proteger. Reuters señala a Toyota y Honda como las más expuestas. El consultor Patrick Anderson, de Michigan, calcula que estos aranceles al automóvil los acaban pagando sobre todo los propios americanos.
 
-Más cosas de casa, y esta nos toca cerca. España ha presentado oficialmente a Móra la Nova, en Tarragona, para acoger una de las gigafactorías europeas de inteligencia artificial. Son grandes centros de cálculo para que las empresas europeas dependan menos de fuera.
+La Casa Blanca lo ve de otra manera. Sostiene que Canadá respondió con represalias sin sentido y que así se iguala el terreno de juego. Y Kelly Ann Shaw, que trabajó en el primer Gobierno de Trump, añade otra clave. Cuanto más se acerque Canadá a China, más difícil será el arreglo.
 
-Detrás están Telefónica, ACS, Santander y la vasca Multiverse, junto al Estado y la Generalitat. La inversión llegaría a los cinco mil millones de euros, entre capital y deuda. Para la Ribera d'Ebre es mucho más que un proyecto tecnológico. La nuclear de Ascó tiene fecha de cierre, y la comarca busca de qué vivir después.
+Mi interpretación es que el mensaje va más allá de Canadá. Ni siquiera un tratado firmado te protege del todo. Si tu empresa decidió producir en un país por su acceso a Estados Unidos, esa ventaja merece una revisión.
 
-Que nadie lo dé por hecho. Europa solo elegirá tres centros de ese tamaño, y las ofertas se abren el siete de enero. Yo le añadiría la pregunta de antes: quién puede permitirse construir esto con el dinero a este precio.
+Y terminamos en casa, con mejores noticias. La bolsa española ha cerrado su cuarto año seguido de subidas, y en ese tiempo ha más que doblado su valor. En dos mil veintiséis ganó casi un trece por ciento, más que Alemania o Francia.
 
-En startups, una ronda pequeña, pero con una idea muy práctica. Vocals ha captado algo más de un millón de euros, con Abac Nest Ventures al frente. Hace un asistente al que un técnico de mantenimiento llama por teléfono mientras repara una máquina. Es inteligencia artificial para gente con las manos ocupadas. Y en la CNMV, la consulta de información privilegiada de los últimos tres días sale vacía.
+Tiene su gracia el motivo. El Ibex apenas tiene empresas de inteligencia artificial, y eso, que antes parecía un defecto, esta vez lo ha protegido. Los bancos han perdido fuelle, y el relevo lo ha tomado la energía. Repsol, por ejemplo, ha firmado el mejor ejercicio de su historia.
 
-Para hoy, ten en cuenta que la bolsa española cierra a las dos. Con tan poca gente trabajando, cualquier noticia puede mover los precios más de lo normal. Yo estaría atento a lo que llegue de Irán y a si el cobre mantiene la subida. Y si cierras el ejercicio esta tarde, guarda bien el tipo de cambio de hoy.
+También hay récord en las startups. Según El Referente, captaron el año pasado más de cinco mil millones de euros, por encima del máximo de dos mil veintiuno. Pero mira el detalle. Hubo menos operaciones que en dos mil veinticinco, y solo diez compañías se llevaron más de la mitad del dinero.
 
-Hasta aquí el último programa del año. Gracias por dejarme acompañarte en el paseo. Que tengas una buena Nochevieja y un feliz dos mil veintisiete.
+Es decir, hay más capital, pero mucho más concentrado. El propio medio se pregunta qué queda para las empresas que están empezando. Y en una de cada cuatro operaciones participó algún organismo público, así que el papel del Estado pesa bastante.
+
+Un último cambio, que empieza hoy mismo. La edad legal de jubilación llega por fin a los sesenta y siete años. Quien tenga al menos treinta y ocho años y medio cotizados podrá seguir retirándose a los sesenta y cinco. Se completa así la reforma pactada en dos mil once. Si llevas presupuestos de personal, es un dato para revisar las salidas previstas.
+
+En la CNMV, por cierto, la consulta de información privilegiada de los últimos tres días vuelve a salir vacía.
+
+¿Qué conviene vigilar? Sobre todo, el domingo. Según el medio Axios, varios ministros de Exteriores de la región planean viajar a Teherán para intentar rebajar la tensión. Lo que salga de ahí puede marcar el petróleo cuando los mercados reabran el lunes. Y estaría atento también a si Canadá responde, porque ha prometido proteger a sus empresas.
+
+Hasta aquí el primer programa del año. Disfruta del festivo, descansa y que dos mil veintisiete te trate bien. Nos escuchamos el lunes.
